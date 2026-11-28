@@ -4,7 +4,7 @@
   "caso": "Gustavo Petro: siete hechos perturbadores, verificados",
   "titulo_trabajo": "Top 7 hechos perturbadores de Gustavo Petro",
   "titulo_nota": "Título de trabajo elegido por el creador el 28 de noviembre de 2026. Opción para la prueba A/B: «7 hechos perturbadores de Gustavo Petro: lo confirmado y lo que es pura carreta».",
-  "angulo": "Siete hechos de su vida pública contados desde los documentos: lo que confirmaron autoridades y jueces, lo que sigue en debate y lo falso que circula. Cada hecho lleva su ficha de verificación y la versión de Petro.",
+  "angulo": "Siete hechos de toda su vida, de la captura de 1985 a las denuncias de 2026, contados desde los documentos: lo que confirmaron autoridades y jueces, lo que sigue en debate y lo falso que circula. Cada hecho lleva su ficha de verificación y la versión de Petro.",
   "duracion_objetivo_min": 15,
   "formato": "Top 7 de unos 15 minutos: gancho de 1 minuto, siete hechos con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y la respuesta de Petro en cada uno, y cierre.",
   "demanda": "Pendiente de medir en vidIQ.",
@@ -14,7 +14,7 @@
       "estado": "en_curso",
       "plan": "2026-11-28",
       "real": null,
-      "nota": "El creador eligió el tema el 28 de noviembre. Falta aprobar la lista de los siete hechos y el título."
+      "nota": "El creador eligió el tema el 28 de noviembre y pidió ir más allá de la presidencia, hacia lo personal de toda su vida. Lista larga de 13 hechos propuesta; falta que el creador apruebe los siete y el título."
     },
     "2": {
       "estado": "pendiente",
@@ -134,6 +134,56 @@
       "titulo": "Infobae: el discurso del 19 de noviembre de 2026 y la acusación de incitar un golpe",
       "url": "https://www.infobae.com/colombia/2026/11/19/senalan-a-gustavo-petro-de-presuntamente-haber-incitado-a-un-golpe-de-estado-contra-abelardo-de-la-espriella-estas-fueron-las-polemicas-palabras-del-expresidente/",
       "nota": "Por leer; falta la versión de Petro"
+    },
+    {
+      "titulo": "La Silla Vacía (Detector): la captura de octubre de 1985 en Zipaquirá",
+      "url": "https://www.lasillavacia.com/?p=50069",
+      "nota": "Registro de la detención con armas y bombas caseras"
+    },
+    {
+      "titulo": "Blu Radio: Petro dice que lo torturaron cuatro días en la Escuela de Caballería",
+      "url": "https://www.bluradio.com/114987/fui-torturado-por-el-ejercito-petro-en-conmemoracion-de-holocausto-de-palacio",
+      "nota": "Versión de Petro; contrastar con el dictamen médico de la Procuraduría"
+    },
+    {
+      "titulo": "La FM: la Corte cierra la indagación del «petrovideo» por prescripción",
+      "url": "https://www.lafm.com.co/judicial/petrovideo-corte-cierra-indagacion-contra-gustavo-petro",
+      "nota": "Por leer"
+    },
+    {
+      "titulo": "La FM: Petro explica el dinero del video (Simón Vélez, por medio de Juan Carlos Montes)",
+      "url": "https://www.lafm.com.co/judicial/petro-dice-que-la-fiscalia-filtro-video-donde-aparece-recibiendo-dinero",
+      "nota": "Versión de Petro"
+    },
+    {
+      "titulo": "El Colombiano: investigación previa por los audios de «Pipe Tuluá» y Juan Fernando Petro (22 may 2026)",
+      "url": "https://www.elcolombiano.com/colombia/campana-presidencial-gustavo-petro-financiacion-pipe-tulua-extraditado-GP36825461",
+      "nota": "Por leer"
+    },
+    {
+      "titulo": "Primera Hora (AP): la DEA lo designa «objetivo prioritario» (mar 2026)",
+      "url": "https://www.primerahora.com/noticias/estados-unidos/notas/la-dea-designa-al-presidente-colombiano-como-objetivo-prioritario/",
+      "nota": "Fuentes anónimas; incluye las negativas"
+    },
+    {
+      "titulo": "La Silla Vacía: el caso del polígrafo a la niñera, explicado",
+      "url": "https://www.lasillavacia.com/?p=442667",
+      "nota": "Por leer; la muerte del coronel Dávila se nombra de paso"
+    },
+    {
+      "titulo": "Noticias Caracol: la Fiscalía archivó la investigación por la muerte del coronel Dávila",
+      "url": "https://www.noticiascaracol.com/judicial/laura-sarabia-dio-la-instruccion-oficial-mojica-sobre-poligrafo-que-se-practico-a-marelbys-meza-rg10",
+      "nota": "Por leer"
+    },
+    {
+      "titulo": "El Tiempo: la carta de Leyva y la respuesta de Petro sobre París",
+      "url": "https://www.eltiempo.com/politica/gobierno/nueva-respuesta-del-presidente-petro-a-carta-de-leyva-se-volvio-pecado-estar-con-mi-familia-3447317",
+      "nota": "Acusación sin prueba; versión de Petro"
+    },
+    {
+      "titulo": "El Universal: la Fiscalía abre investigación por los presuntos contratos a cambio de favores sexuales (26 oct 2026)",
+      "url": "https://www.eluniversal.com.co/colombia/2026/10/26/fiscalia-investiga-denuncias-sobre-48-mujeres-que-habrian-recibido-contratos-por-su-cercania-intima-con-gustavo-petro/",
+      "nota": "En investigación; sin nombres de mujeres en el video"
     }
   ],
   "enlaces": {},
@@ -142,6 +192,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "Se abrió el video 4: el creador eligió un Top 7 de hechos perturbadores de Gustavo Petro para el jueves 10 de diciembre. Se propusieron siete hechos con su estado de verificación, para aprobar. La investigación arranca el lunes 30 de noviembre."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "Por pedido del creador, la búsqueda se amplió a toda la vida de Petro: lista larga de 13 hechos desde 1985, con su estado de verificación, su versión y el riesgo legal y de anuncios de cada uno; se recomendaron siete."
     }
   ],
   "contexto": "Gustavo Petro fue presidente de 2022 a 2026; desde el 7 de agosto de 2026 gobierna Abelardo de la Espriella. Es un tema político: cada hecho va con su fuente, su estado judicial y la versión de Petro, sin afirmar como probado lo que no lo está."
