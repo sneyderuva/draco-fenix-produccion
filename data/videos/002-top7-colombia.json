@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-02",
       "real": null,
-      "nota": "Tres Shorts programados en YouTube a las 12:00 p. m. (Bogotá), uno por día después del estreno del 29 de noviembre: lunes 30 de noviembre «Lo encontraron por una llamada de cinco minutos | Pablo Escobar» (https://youtube.com/shorts/nCYzHsF5SbU), martes 1 de diciembre «3 esposos, 3 seguros: el error de la Viuda Negra» (https://youtube.com/shorts/gYqN2rqxjdA) y miércoles 2 de diciembre «Lo delató el celular de una de sus víctimas | El Monstruo de la soga» (https://youtube.com/shorts/Yns0XdkIFo8). Solo casos con víctimas adultas. Cada descripción enlaza al video completo; no son para niños y llevan el aviso de IA. Los mismos tres salen como reels de Instagram (@dracofenix_), programados en Meta Business Suite para las mismas fechas y hora, con la invitación al video completo y «Narración con ElevenLabs.». Pendiente: «Video relacionado» cuando el video largo esté público (YouTube solo ofrece videos públicos) y la aprobación del carrusel de 6 imágenes."
+      "nota": "Tres Shorts programados en YouTube a las 12:00 p. m. (Bogotá), uno por día después del estreno del 29 de noviembre: lunes 30 de noviembre «Lo encontraron por una llamada de cinco minutos | Pablo Escobar» (https://youtube.com/shorts/nCYzHsF5SbU), martes 1 de diciembre «3 esposos, 3 seguros: el error de la Viuda Negra» (https://youtube.com/shorts/gYqN2rqxjdA) y miércoles 2 de diciembre «Lo delató el celular de una de sus víctimas | El Monstruo de la soga» (https://youtube.com/shorts/Yns0XdkIFo8). Solo casos con víctimas adultas. Cada descripción enlaza al video completo; no son para niños y llevan el aviso de IA. Los mismos tres salen como reels de Instagram (@dracofenix_), programados en Meta Business Suite para las mismas fechas y hora, con la invitación al video completo y «Narración con ElevenLabs.». Pendiente: «Video relacionado» cuando el video largo esté público (YouTube solo ofrece videos públicos). El carrusel de 6 imágenes quedó programado en Instagram para el domingo 29 de noviembre a las 6:30 p. m., media hora después del estreno."
     },
     "13": {
       "estado": "pendiente",
@@ -236,6 +236,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "Los tres reels del video 2 quedaron programados en Instagram para el 30 de noviembre, el 1 y el 2 de diciembre a las 12:00 p. m., con «Narración con ElevenLabs.» al final del texto."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "Carrusel de Instagram del Top 7 programado para el domingo 29 de noviembre a las 6:30 p. m., aprobado por el creador."
     }
   ],
   "contexto": "Segundo video del canal, una semana después del piloto (caso Pozzetto, 4 de diciembre). El formato de lista busca público amplio y lo lleva al documental largo; cada caso sirve después como Short."
