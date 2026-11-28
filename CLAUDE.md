@@ -86,3 +86,18 @@ Conectado a vidIQ el 25 de noviembre de 2026 (cuenta 29274461912211840): puede p
 - Texto de cada reel: el gancho, «Video completo en YouTube: «<título>» · Draco Fénix (enlace en la biografía).», los hashtags y, al final, «Narración con ElevenLabs.», que dice a la vez que la voz es de IA y con qué herramienta se hizo (decisión del creador del 28 de noviembre de 2026). Los reels salen el mismo día y a la misma hora que su Short de YouTube.
 - Carruseles (decisión del creador del 28 de noviembre de 2026): cada video largo tiene además un carrusel de Instagram de 6 o 7 imágenes de 1080 × 1350 que termina invitando al video completo en YouTube; la última lámina lleva la miniatura del video, la primera de la prueba A/B (decisión del creador del 28 de noviembre de 2026). Se diseñan en el lienzo «Carruseles de Instagram · Draco Fénix» y van en 10_Shorts_y_Reels/carrusel_instagram con su texto sugerido. Mismo criterio de los videos: material de archivo con su rótulo, recreaciones con «RECREACIÓN» y casos con víctimas menores de edad sin detalles.
 - Ningún reel ni carrusel se publica sin que el creador lo apruebe.
+
+## TikTok (@dracofenix_)
+
+Cuenta personal del creador reutilizada el 28 de noviembre de 2026 (antes @morphy_rockband): usuario @dracofenix_ (TikTok no deja cambiarlo otra vez antes del 28 de diciembre de 2026), nombre «Draco Fénix» (próximo cambio posible desde el 5 de diciembre), la misma foto del canal y la presentación «Crimen real contado desde la investigación. Videos completos en YouTube.», sin flecha porque la edición web no ofrece campo de enlace.
+
+- Las 16 publicaciones anteriores (covers musicales) quedaron en «Solo yo»: no se borran ni se vuelven a abrir.
+- Sigue como cuenta personal, no de empresa.
+- Mismo criterio de tono y de texto que los reels de Instagram; nada se publica sin que el creador lo apruebe.
+
+## Facebook (página Draco Fénix)
+
+Página «Draco Fénix» creada el 28 de noviembre de 2026 (facebook.com/dracofenix.oficial; «dracofenix» estaba ocupado), categoría Creador(a) digital, con la foto, la portada y la presentación del canal y el enlace a YouTube. Conectada a Instagram @dracofenix_ el mismo día.
+
+- La administra el perfil personal del creador, con seudónimo y cerrado: publicaciones futuras y lista de amigos en «Solo yo», sin sugerencias por correo ni por teléfono y sin enlace desde buscadores. El nombre real del creador no aparece en público y ese perfil no se usa para publicar.
+- Mismo criterio de tono y de texto que los reels de Instagram; nada se publica sin que el creador lo apruebe.
