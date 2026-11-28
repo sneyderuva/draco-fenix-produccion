@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-02",
       "real": null,
-      "nota": "Tres cortes 9:16 para aprobación en 10_Shorts_y_Reels: S01 «5 minutos al teléfono» (Escobar, 0:57), S02 «3 esposos, 3 seguros» (Esneda Ruiz Cataño, 0:55) y S03 «El celular de una víctima» (Ramírez Maestre, 0:45). Solo casos con víctimas adultas; los de víctimas menores de edad no van en cortes. Se publican uno por día desde el estreno del 29 de noviembre, con aprobación del creador y enlazados al video completo. Carrusel de Instagram de 6 imágenes (1080 × 1350) en 10_Shorts_y_Reels/carrusel_instagram: portada, tres casos, los otros cuatro errores y cierre; espera la aprobación del creador."
+      "nota": "Tres Shorts programados en YouTube a las 12:00 p. m. (Bogotá), uno por día después del estreno del 29 de noviembre: lunes 30 de noviembre «Lo encontraron por una llamada de cinco minutos | Pablo Escobar» (https://youtube.com/shorts/nCYzHsF5SbU), martes 1 de diciembre «3 esposos, 3 seguros: el error de la Viuda Negra» (https://youtube.com/shorts/gYqN2rqxjdA) y miércoles 2 de diciembre «Lo delató el celular de una de sus víctimas | El Monstruo de la soga» (https://youtube.com/shorts/Yns0XdkIFo8). Solo casos con víctimas adultas. Cada descripción enlaza al video completo; no son para niños y llevan el aviso de IA. Pendiente: «Video relacionado» cuando el video largo esté público (YouTube solo ofrece videos públicos), los reels en Instagram y la aprobación del carrusel de 6 imágenes."
     },
     "13": {
       "estado": "pendiente",
@@ -228,6 +228,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "Carrusel de Instagram de 6 imágenes listo para aprobación, con texto sugerido; se edita en el lienzo «Carruseles de Instagram · Draco Fénix»."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "Los tres Shorts del video 2 quedaron programados en YouTube para el 30 de noviembre, el 1 y el 2 de diciembre a las 12:00 p. m., con el enlace al video completo en la descripción."
     }
   ],
   "contexto": "Segundo video del canal, una semana después del piloto (caso Pozzetto, 4 de diciembre). El formato de lista busca público amplio y lo lleva al documental largo; cada caso sirve después como Short."
