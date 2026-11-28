@@ -1,0 +1,148 @@
+{
+  "id": "004-top7-petro",
+  "numero": 4,
+  "caso": "Gustavo Petro: siete hechos perturbadores, verificados",
+  "titulo_trabajo": "Top 7 hechos perturbadores de Gustavo Petro",
+  "titulo_nota": "Título de trabajo elegido por el creador el 28 de noviembre de 2026. Opción para la prueba A/B: «7 hechos perturbadores de Gustavo Petro: lo confirmado y lo que es pura carreta».",
+  "angulo": "Siete hechos de su vida pública contados desde los documentos: lo que confirmaron autoridades y jueces, lo que sigue en debate y lo falso que circula. Cada hecho lleva su ficha de verificación y la versión de Petro.",
+  "duracion_objetivo_min": 15,
+  "formato": "Top 7 de unos 15 minutos: gancho de 1 minuto, siete hechos con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y la respuesta de Petro en cada uno, y cierre.",
+  "demanda": "Pendiente de medir en vidIQ.",
+  "fecha_publicacion_plan": "2026-12-10",
+  "pasos": {
+    "1": {
+      "estado": "en_curso",
+      "plan": "2026-11-28",
+      "real": null,
+      "nota": "El creador eligió el tema el 28 de noviembre. Falta aprobar la lista de los siete hechos y el título."
+    },
+    "2": {
+      "estado": "pendiente",
+      "plan": "2026-12-02",
+      "real": null,
+      "nota": ""
+    },
+    "3": {
+      "estado": "pendiente",
+      "plan": "2026-12-03",
+      "real": null,
+      "nota": ""
+    },
+    "4": {
+      "estado": "pendiente",
+      "plan": "2026-12-03",
+      "real": null,
+      "nota": ""
+    },
+    "5": {
+      "estado": "pendiente",
+      "plan": "2026-12-04",
+      "real": null,
+      "nota": ""
+    },
+    "6": {
+      "estado": "pendiente",
+      "plan": "2026-12-05",
+      "real": null,
+      "nota": ""
+    },
+    "7": {
+      "estado": "pendiente",
+      "plan": "2026-12-06",
+      "real": null,
+      "nota": ""
+    },
+    "8": {
+      "estado": "pendiente",
+      "plan": "2026-12-06",
+      "real": null,
+      "nota": ""
+    },
+    "9": {
+      "estado": "pendiente",
+      "plan": "2026-12-06",
+      "real": null,
+      "nota": ""
+    },
+    "10": {
+      "estado": "pendiente",
+      "plan": "2026-12-08",
+      "real": null,
+      "nota": ""
+    },
+    "11": {
+      "estado": "pendiente",
+      "plan": "2026-12-10",
+      "real": null,
+      "nota": ""
+    },
+    "12": {
+      "estado": "pendiente",
+      "plan": "2026-12-11",
+      "real": null,
+      "nota": ""
+    },
+    "13": {
+      "estado": "pendiente",
+      "plan": "2026-12-17",
+      "real": null,
+      "nota": ""
+    }
+  },
+  "fuentes": [
+    {
+      "titulo": "Noticias RCN: Petro sigue en la lista OFAC (6 oct 2026)",
+      "url": "https://www.noticiasrcn.com/internacional/petro-sigue-en-la-lista-ofac-de-ee-uu-tampoco-fueron-excluidos-alcocer-benedetti-y-nicolas-petro-1069161",
+      "nota": "Por leer"
+    },
+    {
+      "titulo": "Vanguardia: Petro dice que la lista OFAC sirve para «perseguir oposiciones» (4 abr 2026)",
+      "url": "https://www.vanguardia.com/colombia/2026/04/04/petro-asegura-que-la-lista-de-sancionados-de-estados-unidos-solo-sirve-para-perseguir-oposiciones/",
+      "nota": "Versión de Petro"
+    },
+    {
+      "titulo": "CNN Chile (EFE): EE. UU. revoca la visa de Petro (27 sep 2025)",
+      "url": "https://www.cnnchile.com/mundo/estados-unidos-revoca-la-visa-a-petro-por-instar-a-soldados-estadounidenses-a-desobedecer-a-trump_20250927/",
+      "nota": "Por leer"
+    },
+    {
+      "titulo": "Portafolio: el CNE ratifica la sanción a la campaña de 2022 por topes",
+      "url": "https://www.portafolio.co/economia/gobierno/campana-de-petro-si-excedio-topes-cne-ratifica-sancion-por-violacion-de-limites-492983",
+      "nota": "Por leer"
+    },
+    {
+      "titulo": "Vanguardia: Petro rechaza la sanción del CNE (28 nov 2025)",
+      "url": "https://www.vanguardia.com/colombia/2025/11/28/petro-rechaza-sancion-del-cne-y-anticipa-nueva-disputa-electoral/",
+      "nota": "Versión de Petro"
+    },
+    {
+      "titulo": "El Colombiano: el expediente de Nicolás Petro (8 jul 2026)",
+      "url": "https://www.elcolombiano.com/colombia/cambio-de-fiscal-nicolas-petro-lucy-laborde-tres-anos-sin-juicio-EM38616389",
+      "nota": "Por leer"
+    },
+    {
+      "titulo": "El Espectador: Bonilla y Velasco, llamados a juicio por la UNGRD",
+      "url": "https://www.elespectador.com/judicial/fiscalia-llama-a-juicio-a-los-exministros-bonilla-y-velasco-por-caso-de-la-ungrd/",
+      "nota": "Por leer"
+    },
+    {
+      "titulo": "La Silla Vacía (Detector): Petro estaba preso durante la toma del Palacio de Justicia",
+      "url": "https://www.lasillavacia.com/?p=50528",
+      "nota": "Para la ficha ¿PURA CARRETA?"
+    },
+    {
+      "titulo": "Infobae: el discurso del 19 de noviembre de 2026 y la acusación de incitar un golpe",
+      "url": "https://www.infobae.com/colombia/2026/11/19/senalan-a-gustavo-petro-de-presuntamente-haber-incitado-a-un-golpe-de-estado-contra-abelardo-de-la-espriella-estas-fueron-las-polemicas-palabras-del-expresidente/",
+      "nota": "Por leer; falta la versión de Petro"
+    }
+  ],
+  "enlaces": {},
+  "metricas": null,
+  "bitacora": [
+    {
+      "fecha": "2026-11-28",
+      "texto": "Se abrió el video 4: el creador eligió un Top 7 de hechos perturbadores de Gustavo Petro para el jueves 10 de diciembre. Se propusieron siete hechos con su estado de verificación, para aprobar. La investigación arranca el lunes 30 de noviembre."
+    }
+  ],
+  "contexto": "Gustavo Petro fue presidente de 2022 a 2026; desde el 7 de agosto de 2026 gobierna Abelardo de la Espriella. Es un tema político: cada hecho va con su fuente, su estado judicial y la versión de Petro, sin afirmar como probado lo que no lo está."
+}
