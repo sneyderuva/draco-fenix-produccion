@@ -81,7 +81,7 @@ Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves
 
 Perfil de creador («Creador(a) digital») configurado el 25 de noviembre de 2026: nombre «Draco Fénix», la misma foto del canal de YouTube y la presentación «Crimen real contado desde la investigación. Videos completos en YouTube ↓». El enlace a YouTube solo se agrega desde la app del celular.
 
-Conectado a vidIQ el 25 de noviembre de 2026 (cuenta 29274461912211840): puede publicar reels y leer estadísticas.
+Conectado a la cuenta de vidIQ que usa Claude el 28 de noviembre de 2026 (cuenta de Instagram 29274461912211840): puede publicar reels y leer estadísticas. En esa misma cuenta de vidIQ están el canal de YouTube y TikTok; el 28 de noviembre había otra cuenta de vidIQ abierta en el navegador, y lo que se conecte allí Claude no lo ve.
 
 - Reels propios, con el mismo criterio de tono: casos en 60 segundos (otros casos, con el error que los delató), datos macabros (un detalle verificado, con su fuente en pantalla), expedientes abiertos (casos sin resolver y desaparecidos) y tragedias o catástrofes con su investigación.
 - Ganchos: cada video de YouTube tiene uno o más reels que terminan invitando al video completo.
@@ -95,11 +95,12 @@ Cuenta personal del creador reutilizada el 28 de noviembre de 2026 (antes @morph
 
 - Las 16 publicaciones anteriores (covers musicales) quedaron en «Solo yo»: no se borran ni se vuelven a abrir.
 - Sigue como cuenta personal, no de empresa.
+- Conectada a vidIQ el 28 de noviembre de 2026: los Shorts se programan desde ahí, a la misma hora que en YouTube e Instagram. El nombre «Draco Fénix», la foto y la presentación quedaron en revisión de TikTok ese día.
 - Mismo criterio de tono y de texto que los reels de Instagram; nada se publica sin que el creador lo apruebe.
 
 ## Facebook (página Draco Fénix)
 
-Página «Draco Fénix» creada el 28 de noviembre de 2026 (facebook.com/dracofenix.oficial; «dracofenix» estaba ocupado), categoría Creador(a) digital, con la foto, la portada y la presentación del canal y el enlace a YouTube. Conectada a Instagram @dracofenix_ el mismo día.
+Página «Draco Fénix» creada el 28 de noviembre de 2026 (facebook.com/dracofenix.oficial; «dracofenix» estaba ocupado), categoría Creador(a) digital, con la foto, la portada y la presentación del canal y el enlace a YouTube. Conectada a Instagram @dracofenix_ el mismo día. vidIQ no puede conectarla porque la página quedó en el portafolio comercial de Meta que usa Business Suite: sus reels se programan en Meta Business Suite.
 
 - La administra el perfil personal del creador, con seudónimo y cerrado: publicaciones futuras y lista de amigos en «Solo yo», sin sugerencias por correo ni por teléfono y sin enlace desde buscadores. El nombre real del creador no aparece en público y ese perfil no se usa para publicar.
 - Mismo criterio de tono y de texto que los reels de Instagram; nada se publica sin que el creador lo apruebe.
