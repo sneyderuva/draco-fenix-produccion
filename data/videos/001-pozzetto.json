@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-05",
       "real": null,
-      "nota": "Dos Shorts programados en YouTube a las 12:00 p. m. (Bogotá), después del estreno del 4 de diciembre: sábado 5 de diciembre «Pasó el día despidiéndose | Caso Pozzetto» (https://youtube.com/shorts/qcAFTDgbT_I) y lunes 7 de diciembre «¿Veterano de Vietnam? La carta que no cuadra | Caso Pozzetto» (https://youtube.com/shorts/yvRGbUCO75o), con el enlace al video completo en la descripción y el aviso de que la carta de 2019 no está verificada. El corte del «superespía» sigue en 99_Archivo_de_trabajo/cortes_descartados_v1. Pendiente: «Video relacionado» cuando el video largo esté público, los reels en Instagram y la aprobación del carrusel de 7 imágenes."
+      "nota": "Dos Shorts programados en YouTube a las 12:00 p. m. (Bogotá), después del estreno del 4 de diciembre: sábado 5 de diciembre «Pasó el día despidiéndose | Caso Pozzetto» (https://youtube.com/shorts/qcAFTDgbT_I) y lunes 7 de diciembre «¿Veterano de Vietnam? La carta que no cuadra | Caso Pozzetto» (https://youtube.com/shorts/yvRGbUCO75o), con el enlace al video completo en la descripción y el aviso de que la carta de 2019 no está verificada. Los mismos dos salen como reels de Instagram (@dracofenix_), programados en Meta Business Suite para las mismas fechas y hora, con «Narración con ElevenLabs.». El corte del «superespía» sigue en 99_Archivo_de_trabajo/cortes_descartados_v1. Pendiente: «Video relacionado» cuando el video largo esté público y la aprobación del carrusel de 7 imágenes."
     },
     "13": {
       "estado": "pendiente",
@@ -266,6 +266,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "Los dos Shorts de Pozzetto quedaron programados en YouTube para el 5 y el 7 de diciembre a las 12:00 p. m., con el enlace al video completo en la descripción."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "Los dos reels de Pozzetto quedaron programados en Instagram para el 5 y el 7 de diciembre a las 12:00 p. m."
     }
   ],
   "contexto": "El 4 de diciembre de 2026 se cumplen 40 años del caso. Netflix estrenó una serie inspirada en él en diciembre de 2025."

@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-07",
       "real": null,
-      "nota": "Cuatro Shorts programados en YouTube a las 12:00 p. m. (Bogotá), después del estreno del 6 de diciembre: martes 8 «4 veces detenido, 4 veces libre | El Chapo Isidro» (https://youtube.com/shorts/lXiD-c0AssE), miércoles 9 «5.000 pesos contra 5 millones de dólares | El Chapo Isidro» (https://youtube.com/shorts/btJnt_yu3KI), viernes 11 «La noche del 20 de noviembre en Guasave | El Chapo Isidro» (https://youtube.com/shorts/Ao9vpGGy1hw) y sábado 12 de diciembre «¿Dónde nació el Chapo Isidro? Cuatro versiones» (https://youtube.com/shorts/BZ_8TnJVwyw). Pendiente: agregar a cada descripción el enlace del video completo cuando se suba, «Video relacionado» cuando esté público, los reels en Instagram y la aprobación del carrusel de 6 imágenes."
+      "nota": "Cuatro Shorts programados en YouTube a las 12:00 p. m. (Bogotá), después del estreno del 6 de diciembre: martes 8 «4 veces detenido, 4 veces libre | El Chapo Isidro» (https://youtube.com/shorts/lXiD-c0AssE), miércoles 9 «5.000 pesos contra 5 millones de dólares | El Chapo Isidro» (https://youtube.com/shorts/btJnt_yu3KI), viernes 11 «La noche del 20 de noviembre en Guasave | El Chapo Isidro» (https://youtube.com/shorts/Ao9vpGGy1hw) y sábado 12 de diciembre «¿Dónde nació el Chapo Isidro? Cuatro versiones» (https://youtube.com/shorts/BZ_8TnJVwyw). Los mismos cuatro salen como reels de Instagram (@dracofenix_), programados en Meta Business Suite para las mismas fechas y hora, con «Narración con ElevenLabs.». Pendiente: agregar a cada descripción de YouTube el enlace del video completo cuando se suba, «Video relacionado» cuando esté público y la aprobación del carrusel de 6 imágenes."
     },
     "13": {
       "estado": "pendiente",
@@ -277,6 +277,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "Los cuatro Shorts del video 3 quedaron programados en YouTube del 8 al 12 de diciembre a las 12:00 p. m.; el enlace al video completo se agrega cuando se suba."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "Los cuatro reels del video 3 quedaron programados en Instagram del 8 al 12 de diciembre a las 12:00 p. m."
     }
   ],
   "contexto": "Tercer video del canal y primero fuera de Colombia. El caso sigue abierto (juicio en México y extradición pedida por EE. UU.), así que el video lleva fecha de corte."
