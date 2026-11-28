@@ -6,6 +6,8 @@ App de seguimiento del canal de YouTube Draco Fénix (crimen real narrado desde 
 - Todo el texto visible va en español de Colombia, con tildes.
 - El avance de un video se registra con `node scripts/avance.mjs <id> <paso> <estado> "nota"`, seguido de commit y push a `main`. El flujo de GitHub Actions `desplegar.yml` copia cada cambio al VPS.
 - Un video nuevo es un archivo `data/videos/NNN-slug.json` con la misma estructura que `001-pozzetto.json`.
+- Metas de monetización por plataforma: `metas_plataformas` en `data/canal.json` (seguidores con su fecha, y cada programa con requisitos, disponibilidad en Colombia y fuente). Se ven en «Canal y metas» y la primera meta de cada red, en el tablero.
+- Diseño del tablero (28 de noviembre de 2026): archivo de casos, con cada video como carpeta de manila; tipografías Big Shoulders Display e IBM Plex Sans; colores del avatar (azul tinta, oro y rojo sangre). Lo terminado se pliega: pasos hechos, casos cerrados, hitos cumplidos y, en el cronograma, lo hecho se oculta hasta pedirlo.
 - Nunca subir `.env` ni contraseñas. No guardar guiones completos ni datos personales de víctimas en este repositorio; solo enlaces y resúmenes.
 
 ## Orden de trabajo

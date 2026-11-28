@@ -110,5 +110,135 @@
       "tema": "El secuestro de 84 personas en Cartagena",
       "nota": "Guardada para después. Antes de escribirlo hay que precisar el caso: fecha y una fuente que confirme la cifra."
     }
-  ]
+  ],
+  "metas_plataformas": {
+    "actualizado": "2026-11-28",
+    "nota": "Requisitos publicados por cada plataforma o por medios especializados en noviembre de 2026. La elegibilidad final la confirma el panel de monetización de cada app.",
+    "plataformas": [
+      {
+        "id": "tiktok",
+        "nombre": "TikTok",
+        "cuenta": "@dracofenix_",
+        "url": "https://www.tiktok.com/@dracofenix_",
+        "seguidores": 6,
+        "medida": "seguidores",
+        "fecha_dato": "2026-11-28",
+        "programas": [
+          {
+            "nombre": "Regalos en LIVE",
+            "meta": 1000,
+            "colombia": "si",
+            "requisitos": "1.000 seguidores y 18 años o más para transmitir en vivo y recibir regalos.",
+            "fuente": {
+              "titulo": "Hotmart, con el Centro de ayuda de TikTok (nov. 2026)",
+              "url": "https://hotmart.com/en/blog/how-to-go-live-on-tiktok"
+            }
+          },
+          {
+            "nombre": "Incentivos LIVE en Colombia",
+            "meta": 20000,
+            "colombia": "si",
+            "requisitos": "20.000 seguidores y 10.000 visualizaciones en los últimos 30 días, según la prensa colombiana (mayo de 2025); se confirma en TikTok Studio.",
+            "fuente": {
+              "titulo": "Publimetro Colombia",
+              "url": "https://www.publimetro.co/noticias/2025/05/16/tiktok-comienza-a-monetizar-a-creadores-en-colombia-esto-es-lo-que-debe-hacer-para-cobrar/"
+            }
+          },
+          {
+            "nombre": "Programa de recompensas (pago por vistas)",
+            "meta": 10000,
+            "colombia": "no",
+            "requisitos": "10.000 seguidores, 100.000 visualizaciones en 30 días, 18 años, cuenta personal y videos de más de un minuto.",
+            "nota": "Hoy no está disponible en Colombia: en Latinoamérica solo funciona en Brasil y México.",
+            "fuente": {
+              "titulo": "TikTok Newsroom y Bloomberg Línea",
+              "url": "https://newsroom.tiktok.com/introducing-the-new-creator-rewards-program"
+            }
+          }
+        ]
+      },
+      {
+        "id": "instagram",
+        "nombre": "Instagram",
+        "cuenta": "@dracofenix_",
+        "url": "https://www.instagram.com/dracofenix_/",
+        "seguidores": 0,
+        "medida": "seguidores",
+        "fecha_dato": "2026-11-28",
+        "programas": [
+          {
+            "nombre": "Regalos en reels",
+            "meta": 500,
+            "colombia": "si",
+            "requisitos": "500 seguidores, cuenta profesional y 18 años o más.",
+            "fuente": {
+              "titulo": "Centro de ayuda de Instagram (oct. 2026), vía Lilach Bullock",
+              "url": "https://www.lilachbullock.com/instagram-creator-monetization-by-the-numbers/"
+            }
+          },
+          {
+            "nombre": "Creator Marketplace (marcas)",
+            "meta": 1000,
+            "colombia": "si",
+            "requisitos": "1.000 seguidores en una cuenta profesional y pública; las marcas encuentran y contratan al creador.",
+            "fuente": {
+              "titulo": "Centro de ayuda de Instagram (oct. 2026), vía Lilach Bullock",
+              "url": "https://www.lilachbullock.com/instagram-creator-monetization-by-the-numbers/"
+            }
+          },
+          {
+            "nombre": "Suscripciones",
+            "meta": 10000,
+            "colombia": "por_confirmar",
+            "requisitos": "10.000 seguidores, cuenta profesional y 18 años o más, en un país de la lista de Instagram.",
+            "fuente": {
+              "titulo": "Centro de ayuda de Instagram (oct. 2026), vía Lilach Bullock",
+              "url": "https://www.lilachbullock.com/instagram-creator-monetization-by-the-numbers/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "facebook",
+        "nombre": "Facebook",
+        "cuenta": "Página Draco Fénix",
+        "url": "https://www.facebook.com/dracofenix.oficial",
+        "seguidores": 0,
+        "medida": "seguidores",
+        "fecha_dato": "2026-11-28",
+        "programas": [
+          {
+            "nombre": "Estrellas",
+            "meta": 500,
+            "colombia": "si",
+            "requisitos": "500 seguidores durante 30 días seguidos y 18 años o más.",
+            "fuente": {
+              "titulo": "Facebook for Creators",
+              "url": "https://creators.facebook.com/tools/stars"
+            }
+          },
+          {
+            "nombre": "Suscripciones",
+            "meta": 10000,
+            "colombia": "si",
+            "requisitos": "10.000 seguidores (o 250 espectadores recurrentes) y 50.000 interacciones o 180.000 minutos vistos en 60 días.",
+            "fuente": {
+              "titulo": "Buffer",
+              "url": "https://buffer.com/resources/how-to-make-money-on-facebook/"
+            }
+          },
+          {
+            "nombre": "Monetización de contenido (anuncios)",
+            "meta": null,
+            "colombia": "invitacion",
+            "requisitos": "Solo por invitación de Meta; Colombia y el español están admitidos.",
+            "fuente": {
+              "titulo": "Servicio de ayuda de Meta (oct. 2026), vía Lilach Bullock",
+              "url": "https://www.lilachbullock.com/?p=175363"
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

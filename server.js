@@ -97,6 +97,7 @@ const server = http.createServer((req, res) => {
   if (url.pathname === '/salud') return send(res, 200, 'ok');
 
   if (url.pathname === '/estilos.css') return serveStatic(res, 'estilos.css');
+  if (url.pathname === '/marca.jpg') return serveStatic(res, 'marca.jpg');
   if (LOCAL && (url.pathname === '/login' || url.pathname === '/salir')) return send(res, 302, '', { Location: '/' });
   if (url.pathname === '/login' && req.method === 'GET') return serveStatic(res, 'login.html');
 

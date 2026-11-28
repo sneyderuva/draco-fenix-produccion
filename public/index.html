@@ -4,25 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#121826">
 <title>Draco Fénix · Producción</title>
+<link rel="icon" href="marca.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-<header>
-  <div>
-    <div class="marca">DRACO <span>FÉNIX</span></div>
-    <div class="lema" id="lema"></div>
-  </div>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabecera">
+  <a class="marca" href="#tablero" aria-label="Draco Fénix, ir al tablero">
+    <img src="marca.jpg" alt="" width="44" height="44">
+    <span class="marca-texto"><b>Draco Fénix</b><small id="lema">Producción del canal</small></span>
+  </a>
   <nav role="tablist" aria-label="Secciones">
     <button role="tab" data-vista="tablero">Tablero</button>
     <button role="tab" data-vista="cronograma">Cronograma</button>
     <button role="tab" data-vista="videos">Videos</button>
-    <button role="tab" data-vista="canal">Canal</button>
-    <a class="btn" id="salir" href="salir">Salir</a>
+    <button role="tab" data-vista="canal">Canal y metas</button>
+    <a class="salir" id="salir" href="salir">Salir</a>
   </nav>
 </header>
-<main id="contenido" aria-live="polite"><p class="sub">Cargando…</p></main>
-<div class="pie" id="pie"></div>
+<main id="contenido" tabindex="-1" aria-live="polite"><p class="sub">Cargando el archivo de casos…</p></main>
+<footer class="pie" id="pie"></footer>
 <script src="app.js"></script>
 </body>
 </html>

@@ -14,6 +14,6 @@ const dirVideos = path.join(raiz, 'data', 'videos');
 const videos = fs.readdirSync(dirVideos).filter((f) => f.endsWith('.json')).sort().map((f) => leer('videos', f));
 const estado = { canal: leer('canal.json'), pasos: leer('pasos.json'), videos, generado: new Date().toISOString() };
 fs.writeFileSync(path.join(salida, 'estado.json'), JSON.stringify(estado));
-for (const f of ['index.html', 'app.js', 'estilos.css']) fs.copyFileSync(path.join(raiz, 'public', f), path.join(salida, f));
+for (const f of ['index.html', 'app.js', 'estilos.css', 'marca.jpg']) fs.copyFileSync(path.join(raiz, 'public', f), path.join(salida, f));
 fs.writeFileSync(path.join(salida, '.nojekyll'), '');
 console.log(`Sitio generado en ${salida} con ${videos.length} video(s).`);

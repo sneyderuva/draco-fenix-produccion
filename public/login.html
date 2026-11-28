@@ -4,18 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#121826">
 <title>Ingreso · Draco Fénix producción</title>
+<link rel="icon" href="/marca.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/estilos.css">
 </head>
 <body>
+<main>
 <form class="login" method="post" action="/login">
-  <div class="marca">DRACO <span>FÉNIX</span></div>
-  <p class="lema">Producción del canal</p>
+  <div class="marca">
+    <img src="/marca.jpg" alt="" width="44" height="44">
+    <span class="marca-texto"><b>Draco Fénix</b><small>Producción del canal</small></span>
+  </div>
   <label for="clave">Contraseña</label>
   <input id="clave" name="clave" type="password" autocomplete="current-password" required autofocus>
   <button type="submit">Ingresar</button>
-  <p class="error" id="error" hidden>Contraseña incorrecta.</p>
+  <p class="error" id="error" hidden>La contraseña no coincide. Revise mayúsculas y vuelva a intentarlo.</p>
 </form>
+</main>
 <script>
 if (new URLSearchParams(location.search).has('error')) document.getElementById('error').hidden = false;
 </script>
