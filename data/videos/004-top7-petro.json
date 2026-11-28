@@ -3,11 +3,11 @@
   "numero": 4,
   "caso": "Gustavo Petro: siete hechos perturbadores, verificados",
   "titulo_trabajo": "Top 7 hechos perturbadores de Gustavo Petro",
-  "titulo_nota": "Título de trabajo elegido por el creador el 28 de noviembre de 2026. Opción para la prueba A/B: «7 hechos perturbadores de Gustavo Petro: lo confirmado y lo que es pura carreta».",
+  "titulo_nota": "Puntajes de vidIQ (28 nov 2026): «La vida secreta de Gustavo Petro: 7 hechos perturbadores», 86 de 100; «Top 7 hechos perturbadores de Gustavo Petro» (título del creador), 80 de 100. Propuesta: el primero como título principal y el segundo en la prueba A/B.",
   "angulo": "Siete hechos de toda su vida, de la captura de 1985 a las denuncias de 2026, contados desde los documentos: lo que confirmaron autoridades y jueces, lo que sigue en debate y lo falso que circula. Cada hecho lleva su ficha de verificación y la versión de Petro.",
   "duracion_objetivo_min": 15,
   "formato": "Top 7 de unos 15 minutos: gancho de 1 minuto, siete hechos con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y la respuesta de Petro en cada uno, y cierre.",
-  "demanda": "Pendiente de medir en vidIQ.",
+  "demanda": "«gustavo petro»: unas 61.300 búsquedas al mes en YouTube (60 % desde Colombia y 20 % desde EE. UU.; −33 % desde que dejó el cargo); «gustavo petro hoy»: unas 14.800 (+81 %). Videos sobre sus escándalos en canales de 400 a 20.000 suscriptores llegaron a entre 12.000 y 42.000 vistas (vidIQ, 28 de noviembre de 2026).",
   "fecha_publicacion_plan": "2026-12-10",
   "pasos": {
     "1": {
@@ -184,6 +184,11 @@
       "titulo": "El Universal: la Fiscalía abre investigación por los presuntos contratos a cambio de favores sexuales (26 oct 2026)",
       "url": "https://www.eluniversal.com.co/colombia/2026/10/26/fiscalia-investiga-denuncias-sobre-48-mujeres-que-habrian-recibido-contratos-por-su-cercania-intima-con-gustavo-petro/",
       "nota": "En investigación; sin nombres de mujeres en el video"
+    },
+    {
+      "titulo": "Blu Radio: Felipe Zuleta lanza el libro «Las mujeres de Petro» (Planeta, 6 nov 2026)",
+      "url": "https://www.bluradio.com/nacion/felipe-zuleta-lanza-el-libro-las-mujeres-de-petro-fiestas-drogas-y-secretos-del-expresidente-so35",
+      "nota": "Acusaciones de un periodista crítico de Petro, basadas en testimonios; va como EN DEBATE y con la respuesta de Petro"
     }
   ],
   "enlaces": {},
@@ -196,6 +201,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "Por pedido del creador, la búsqueda se amplió a toda la vida de Petro: lista larga de 13 hechos desde 1985, con su estado de verificación, su versión y el riesgo legal y de anuncios de cada uno; se recomendaron siete."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "Revisión en vidIQ: «gustavo petro», unas 61.300 búsquedas al mes; videos de escándalos en canales pequeños llegaron a entre 12.000 y 42.000 vistas. Puntajes de título: 86 («La vida secreta de Gustavo Petro: 7 hechos perturbadores») y 80 («Top 7 hechos perturbadores de Gustavo Petro»)."
     }
   ],
   "contexto": "Gustavo Petro fue presidente de 2022 a 2026; desde el 7 de agosto de 2026 gobierna Abelardo de la Espriella. Es un tema político: cada hecho va con su fuente, su estado judicial y la versión de Petro, sin afirmar como probado lo que no lo está."
