@@ -1,20 +1,20 @@
 {
-  "id": "004-top7-petro",
+  "id": "004-top-presidentes",
   "numero": 4,
-  "caso": "Gustavo Petro: siete hechos perturbadores, verificados",
-  "titulo_trabajo": "Top 7 hechos perturbadores de Gustavo Petro",
-  "titulo_nota": "Puntajes de vidIQ (28 nov 2026): «La vida secreta de Gustavo Petro: 7 hechos perturbadores», 86 de 100; «Top 7 hechos perturbadores de Gustavo Petro» (título del creador), 80 de 100. Propuesta: el primero como título principal y el segundo en la prueba A/B.",
-  "angulo": "Siete hechos de toda su vida, de la captura de 1985 a las denuncias de 2026, contados desde los documentos: lo que confirmaron autoridades y jueces, lo que sigue en debate y lo falso que circula. Cada hecho lleva su ficha de verificación y la versión de Petro.",
+  "caso": "Top de los peores presidentes de Colombia",
+  "titulo_trabajo": "Top 7 peores presidentes de Colombia",
+  "titulo_nota": "Tema elegido por el creador el 28 de noviembre de 2026, en lugar del Top 7 de Gustavo Petro (su investigación queda para el segmento de Petro). En vidIQ, «peores presidentes de colombia» tiene menos de 750 búsquedas al mes (competencia 81): la demanda está en los nombres, así que el título debe llevar nombres.",
+  "angulo": "Pendiente de aprobar: ranking con un criterio anunciado (crímenes y escándalos probados por la justicia en cada gobierno y aprobación al final del mandato) o los crímenes más oscuros ocurridos bajo cada presidente. Cada uno con su defensa.",
   "duracion_objetivo_min": 15,
   "formato": "Top 7 de unos 15 minutos: gancho de 1 minuto, siete hechos con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y la respuesta de Petro en cada uno, y cierre.",
-  "demanda": "«gustavo petro»: unas 61.300 búsquedas al mes en YouTube (60 % desde Colombia y 20 % desde EE. UU.; −33 % desde que dejó el cargo); «gustavo petro hoy»: unas 14.800 (+81 %). Videos sobre sus escándalos en canales de 400 a 20.000 suscriptores llegaron a entre 12.000 y 42.000 vistas (vidIQ, 28 de noviembre de 2026).",
+  "demanda": "«peores presidentes de colombia»: menos de 750 búsquedas al mes en YouTube (competencia 81). Los nombres sí se buscan: «petro», unas 576.000; «duque», unas 531.000; «uribe», unas 419.000 (vidIQ, 28 de noviembre de 2026; son palabras sueltas y pueden incluir otros sentidos).",
   "fecha_publicacion_plan": "2026-12-10",
   "pasos": {
     "1": {
       "estado": "en_curso",
       "plan": "2026-11-28",
       "real": null,
-      "nota": "El creador eligió el tema el 28 de noviembre y pidió ir más allá de la presidencia, hacia lo personal de toda su vida. Lista larga de 13 hechos propuesta; falta que el creador apruebe los siete y el título."
+      "nota": "El creador cambió el tema a un top de los peores presidentes de Colombia (28 de noviembre). Falta aprobar el criterio del ranking, los siete presidentes y el título."
     },
     "2": {
       "estado": "pendiente",
@@ -205,7 +205,11 @@
     {
       "fecha": "2026-11-28",
       "texto": "Revisión en vidIQ: «gustavo petro», unas 61.300 búsquedas al mes; videos de escándalos en canales pequeños llegaron a entre 12.000 y 42.000 vistas. Puntajes de título: 86 («La vida secreta de Gustavo Petro: 7 hechos perturbadores») y 80 («Top 7 hechos perturbadores de Gustavo Petro»)."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "El creador cambió el video 4 a un top de los peores presidentes de Colombia. Se propusieron dos enfoques y una lista de candidatos de distintas épocas y partidos, para aprobar."
     }
   ],
-  "contexto": "Gustavo Petro fue presidente de 2022 a 2026; desde el 7 de agosto de 2026 gobierna Abelardo de la Espriella. Es un tema político: cada hecho va con su fuente, su estado judicial y la versión de Petro, sin afirmar como probado lo que no lo está."
+  "contexto": "Tema político: el ranking se apoya en hechos probados por jueces y autoridades, con la defensa de cada presidente o de sus seguidores. Las encuestas no coinciden: CELAG ubicó a Petro como el mejor presidente de la historia (octubre de 2025) y Cifras y Conceptos, a Duque como el peor calificado de su panel."
 }
