@@ -57,6 +57,7 @@ Meta a corto plazo del creador (24 de noviembre de 2026): monetizar pronto, con 
 
 Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves y domingo a las 6:00 p. m. (Bogotá), desde el domingo 29 de noviembre de 2026. Única excepción: Pozzetto sale el viernes 4 de diciembre de 2026, el día de los 40 años de la masacre, en lugar del jueves 3.
 
+- Temporada de vacaciones (decisión del creador del 28 de noviembre de 2026: en esta época la gente tiene más tiempo): los dos videos semanales siguen sin pausa hasta el 20 de enero de 2027, incluidos el jueves 24 (Nochebuena) y el jueves 31 de diciembre (Nochevieja). Son 12 videos, del 4 (jueves 10 de diciembre) al 15 (domingo 17 de enero).
 - Siempre hay dos videos en curso: uno en investigación y verificación, y otro en guion, voz y montaje. Cada video empieza su investigación al menos 10 días antes de su fecha.
 - Cada video largo da de 2 a 4 cortes verticales 9:16 para Shorts y Reels, que terminan invitando al video completo.
 
