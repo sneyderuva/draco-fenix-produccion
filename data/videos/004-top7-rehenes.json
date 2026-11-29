@@ -17,28 +17,28 @@
       "nota": "El creador aprobó el top 7 el 28 de noviembre. El orden de los siete casos queda propuesto y se confirma al cerrar la verificación."
     },
     "2": {
+      "estado": "hecho",
+      "plan": "2026-11-28",
+      "real": "2026-11-28",
+      "nota": "Fuentes de los siete casos en la lista (57). Cada dato del guion tiene al menos una fuente abierta; las cifras que no coinciden van como EN DEBATE."
+    },
+    "3": {
+      "estado": "hecho",
+      "plan": "2026-11-28",
+      "real": "2026-11-28",
+      "nota": "Evidencias de cada caso identificadas en las fuentes: sentencias, comunicados, documentos de la Comisión de la Verdad y prensa."
+    },
+    "4": {
+      "estado": "hecho",
+      "plan": "2026-11-28",
+      "real": "2026-11-28",
+      "nota": "Verificación del 28 de noviembre: se quitaron del guion la cifra exacta de magistrados (11 o 12, según la fuente) y la camioneta «frente a la embajada», que no estaba en la fuente."
+    },
+    "5": {
       "estado": "en_curso",
       "plan": "2026-11-28",
       "real": null,
-      "nota": "Fuentes iniciales del 28 de noviembre en la lista. Falta el documento de fondo de cada caso: informe de la Comisión de la Verdad sobre el Palacio de Justicia y sentencia de la Corte Interamericana (2014); informes del Centro Nacional de Memoria Histórica; JEP (caso 01) para los diputados del Valle; fallos del Consejo de Estado (Fokker y edificio Miraflores); Fiscalía para el Éxito de Cartagena."
-    },
-    "3": {
-      "estado": "pendiente",
-      "plan": "2026-11-28",
-      "real": null,
-      "nota": ""
-    },
-    "4": {
-      "estado": "pendiente",
-      "plan": "2026-11-28",
-      "real": null,
-      "nota": ""
-    },
-    "5": {
-      "estado": "pendiente",
-      "plan": "2026-11-28",
-      "real": null,
-      "nota": ""
+      "nota": "Guion v1 de unos 12 minutos enviado al creador el 28 de noviembre por la noche; voz de ElevenLabs lista para grabar (unos 9.500 caracteres)."
     },
     "6": {
       "estado": "pendiente",
@@ -239,6 +239,131 @@
       "titulo": "Las2orillas: el secuestro del avión de Aires (2002)",
       "url": "https://www.las2orillas.co/?p=331842",
       "nota": "Reserva. 20 de febrero de 2002, vuelo Neiva-Bogotá desviado a la vía Hobo-Gigante."
+    },
+    {
+      "titulo": "Vanguardia: Gaula y francotiradores en el Éxito de Cartagena",
+      "url": "https://www.vanguardia.com/colombia/2026/11/24/toma-de-rehenes-en-un-exito-de-cartagena-reportan-exigencia-de-7000-millones/",
+      "nota": "N.º 7. Despliegue del Gaula, unidades especializadas y francotiradores."
+    },
+    {
+      "titulo": "La FM: minuto a minuto de la toma del Éxito",
+      "url": "https://www.lafm.com.co/actualidad/en-vivo-toma-exito-la-castellana-cartagena-rehenes-bolivar-418152",
+      "nota": "N.º 7. Llegada del presidente al puesto de mando."
+    },
+    {
+      "titulo": "RTVC: el abatido era el jefe de la toma, según el alcalde",
+      "url": "https://www.rtvcnoticias.com/colombia/alcalde-cartagena-confirma-hombre-abatido-exito-jefe-toma-rehenes",
+      "nota": "N.º 7. El captor muerto era el presunto cabecilla; inventario de armas."
+    },
+    {
+      "titulo": "Excélsior: la toma empezó tras un intento de robo a un camión de valores",
+      "url": "https://www.excelsior.com.mx/internacional/toma-rehenes-almacen-exito-castellana-cartagena-colombia",
+      "nota": "N.º 7. Origen de la toma; unas 30 personas retenidas."
+    },
+    {
+      "titulo": "ContraPunto: dudas por el asalto con armas de juguete",
+      "url": "https://www.contrapunto.com.sv/cartagena-dudas-por-el-asalto-con-armas-de-juguete-y-rehenes/",
+      "nota": "N.º 7. Las dudas de montaje y el rechazo del alcalde (EN DEBATE)."
+    },
+    {
+      "titulo": "El Caribe (República Dominicana): el asalto del M-19 a la embajada",
+      "url": "https://www.elcaribe.com.do/gente/cultura/triunfar-o-morir-el-asalto-del-m-19-a-la-embajada-dominicana/",
+      "nota": "N.º 6. Exigencias: 311 detenidos y 50 millones de dólares."
+    },
+    {
+      "titulo": "Semana: la última escala, el piloto del Fokker",
+      "url": "https://www.semana.com/la-ultima-escala/41716-3/",
+      "nota": "N.º 5. 10:32 a. m., nueve minutos después del despegue; hombre con pasamontañas."
+    },
+    {
+      "titulo": "Vanguardia: el día que el ELN secuestró el Fokker 9463",
+      "url": "https://www.vanguardia.com/judicial/2025/03/23/el-dia-que-el-eln-secuestro-el-fokker-9463-de-avianca-en-la-ruta-bucaramanga-bogota/",
+      "nota": "N.º 5. Seis secuestradores sentados de a dos; secuestro inédito."
+    },
+    {
+      "titulo": "Blu Radio: exsecuestrados de La María responden al ELN",
+      "url": "https://www.bluradio.com/blu360/pacifico/desde-cali-exsecuestrados-por-eln-rechazan-declaraciones-de-antonio-garcia-rg10",
+      "nota": "N.º 4. 179 secuestrados por el frente José María Becerra en Pance."
+    },
+    {
+      "titulo": "ACI Prensa: acusación por el secuestro de La María",
+      "url": "https://www.aciprensa.com/noticias/8084/acusan-a-alto-mando-del-eln-como-autor-del-secuestro-de-la-maria",
+      "nota": "N.º 4. Habla de 146 feligreses (EN DEBATE)."
+    },
+    {
+      "titulo": "El País (Cali): 20 años del Kilómetro 18, con el excomisionado de paz",
+      "url": "https://www.elpais.com.co/judicial/eln-no-tiene-hoy-razon-de-existir-excomisionado-camilo-gomez.html",
+      "nota": "N.º 3. Domingo a la hora del almuerzo; 61 personas; 45 días; la negociación de rehenes más compleja."
+    },
+    {
+      "titulo": "Blu Radio: homenaje a las víctimas del Kilómetro 18",
+      "url": "https://www.bluradio.com/blu360/pacifico/sentido-homenaje-a-victimas-por-los-20-anos-del-secuestro-del-kilometro-18-en-cali",
+      "nota": "N.º 3. Tres personas murieron en cautiverio."
+    },
+    {
+      "titulo": "El Tiempo (archivo): proceso por la muerte de dos soldados en los Farallones",
+      "url": "https://www.eltiempo.com/archivo/documento/MAM-4117121",
+      "nota": "N.º 3. Dos soldados murieron en el operativo por el rescate."
+    },
+    {
+      "titulo": "La FM: captura de un exintegrante del ELN por el Kilómetro 18",
+      "url": "https://www.lafm.com.co/judicial/francisco-galan-exintegrante-del-eln-capturado-por-caso-de-secuestro-masivo",
+      "nota": "N.º 3. Frente José María Becerra, el mismo de La María."
+    },
+    {
+      "titulo": "Colombia.com: Uribe y los diputados del Valle (2007)",
+      "url": "https://www.colombia.com/actualidad/autonoticias/politica/2007/06/28/DetalleNoticia30697.asp",
+      "nota": "N.º 2. Entraron fingiendo ser policías, con el argumento de un explosivo."
+    },
+    {
+      "titulo": "Semana: la versión de las FARC y lo que halló la Fiscalía",
+      "url": "https://www.semana.com/on-line/articulo/los-diputados-del-valle-fueron-asesinados-95-disparos-fusil-ak-47-arma-usada-farc/89763-3",
+      "nota": "N.º 2. Comunicado de las FARC sobre un fuego cruzado (¿PURA CARRETA?). No usar detalles de heridas."
+    },
+    {
+      "titulo": "El Universal: 15 años sin los 11 diputados",
+      "url": "https://www.eluniversal.com.co/suplementos/facetas/2022/06/18/colombia-15-anos-sin-los-11-diputados-del-valle-asesinados-por-las-farc/",
+      "nota": "N.º 2. El excomandante contó que los mataron al creer que el Ejército los emboscaba."
+    },
+    {
+      "titulo": "El Heraldo: un exjefe de las FARC reconoce el secuestro y el asesinato",
+      "url": "https://www.elheraldo.co/colombia/2020/12/08/exjefe-de-farc-reconoce-secuestro-y-asesinato-de-los-11-diputados-del-valle-778814/",
+      "nota": "N.º 2. Reconocimiento ante la JEP en diciembre de 2020."
+    },
+    {
+      "titulo": "Comisión de la Verdad: caso Palacio de Justicia",
+      "url": "https://www.comisiondelaverdad.co/sites/default/files/2022-08/Caso%20Palacio%20de%20Justicia-pdf-676kb.pdf",
+      "nota": "N.º 1. La operación empezó a las 11:35 a. m.; los planes se conocían 18 días antes."
+    },
+    {
+      "titulo": "Rama Judicial, Memoria Viva: toma y retoma del Palacio",
+      "url": "https://www.ramajudicial.gov.co/web/memoriaviva/inicio",
+      "nota": "N.º 1. Retiro de la protección policial; tanques por el sótano y la puerta principal."
+    },
+    {
+      "titulo": "Rama Judicial, Memoria Viva: la escasa vigilancia",
+      "url": "https://www.ramajudicial.gov.co/web/memoriaviva",
+      "nota": "N.º 1. Siete guerrilleros vestidos de civil entraron entre las 10:30 y las 11:00."
+    },
+    {
+      "titulo": "El Heraldo: las 28 horas de la toma del Palacio",
+      "url": "https://www.elheraldo.co/nacional/las-28-horas-de-la-toma-del-palacio-226842",
+      "nota": "N.º 1. Comando de 35 guerrilleros; vehículos al sótano hacia las 11:30."
+    },
+    {
+      "titulo": "Corte Suprema de Justicia: holocausto del Palacio",
+      "url": "https://cortesuprema.gov.co/holocausto-corte-suprema-de-justicia/",
+      "nota": "N.º 1. 94 muertos y 11 desaparecidos (Canal Trece: 98; BBC: al menos 100)."
+    },
+    {
+      "titulo": "Corte Interamericana: sentencia Rodríguez Vera y otros (2014)",
+      "url": "https://www.corteidh.or.cr/docs/casos/articulos/seriec_287_esp.pdf",
+      "nota": "N.º 1. Sentencia del 14 de noviembre de 2014."
+    },
+    {
+      "titulo": "Comisión Internacional de Juristas: la condena por los desaparecidos",
+      "url": "https://www.icj.org/corte-interamericana-de-derechos-humanos-condena-a-colombia-por-los-desaparecidos-del-palacio-de-justicia/",
+      "nota": "N.º 1. Desaparición forzada de 11 personas y de un magistrado auxiliar."
     },
     {
       "titulo": "YouTube: búsqueda «tomas de rehenes en colombia» (28 nov 2026)",
