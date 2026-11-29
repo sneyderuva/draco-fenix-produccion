@@ -74,7 +74,7 @@
       "estado": "en_curso",
       "plan": "2026-12-06",
       "real": null,
-      "nota": "Descripción con capítulos, fuentes, aviso y créditos (4.823 caracteres) y comentario fijado en 09_Publicacion. Subida y programación el 5 de diciembre; publicación el domingo 6 a las 6:00 p. m. (Bogotá)."
+      "nota": "Subido y programado el 29 de noviembre: público el domingo 6 de diciembre a las 6:00 p. m. (Bogotá), sin estreno (youtu.be/KRAyAXKNpSU). Título, descripción v2, prueba A/B de miniaturas A, B y C, etiquetas, español (Latinoamérica), Noticias y política, no es para niños y uso de IA declarado. Verificaciones de YouTube sin problemas. Falta: subtítulos (.srt), pantalla final y comentario fijado al publicarse"
     },
     "12": {
       "estado": "en_curso",
@@ -293,6 +293,10 @@
     {
       "fecha": "2026-11-29",
       "texto": "29 nov: el creador pidió cerrar el video 3. Audiencia confirmada (FGR vía EFE, Animal Político y Milenio): vinculado a proceso por armas de uso exclusivo y metanfetamina; cuatro meses de investigación. Frase insertada en 16:42."
+    },
+    {
+      "fecha": "2026-11-29",
+      "texto": "29 nov: el creador subió el video 3 v2 y se configuró y programó en YouTube Studio."
     }
   ],
   "contexto": "Tercer video del canal y primero fuera de Colombia. El caso sigue abierto (juicio en México y extradición pedida por EE. UU.), así que el video lleva fecha de corte."
