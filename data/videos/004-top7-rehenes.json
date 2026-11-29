@@ -53,10 +53,10 @@
       "nota": "65 clips de Canva sin repetir, 46 gráficos del tablero, 4 fotos reales con licencia y 2 documentos"
     },
     "8": {
-      "estado": "hecho",
+      "estado": "en_curso",
       "plan": "2026-11-29",
-      "real": "2026-11-29",
-      "nota": "Corte v1 aprobado por el creador el 29 de noviembre a las 12:54 a. m."
+      "real": null,
+      "nota": "Corte v2 en curso: el creador rechazó el v1 por falta de material real. Gancho y n.º 7 rehechos con video oficial de Cartagena (Policía, Mindefensa, presidente y alcalde); faltan los otros seis casos"
     },
     "9": {
       "estado": "hecho",
@@ -422,6 +422,10 @@
     {
       "fecha": "2026-11-29",
       "texto": "El creador cambió la tercera miniatura: sale la J (30 en vidIQ) y entra la P, con la foto real de la máquina de escribir del Palacio (77). La recreación R (60) queda descartada (2:37 a. m.)."
+    },
+    {
+      "fecha": "2026-11-29",
+      "texto": "29 nov: el creador pidió priorizar el material real sobre el de archivo. Se descargaron 9 videos oficiales de Cartagena y se armó el corte v2 parcial (gancho y n.º 7). El v1 no se sube."
     }
   ],
   "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla."
