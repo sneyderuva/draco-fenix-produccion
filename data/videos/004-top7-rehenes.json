@@ -62,7 +62,7 @@
       "estado": "en_curso",
       "plan": "2026-11-29",
       "real": null,
-      "nota": "Miniaturas elegidas por el creador para la prueba A/B: C («Nadie los revisó») y F («Las 7 peores tomas de rehenes · ¿Cuál fue la n.º 1?»). Falta elegir el título"
+      "nota": "Miniaturas elegidas por el creador para la prueba A/B: F («Las 7 peores tomas de rehenes · ¿Cuál fue la n.º 1?»), C («Nadie los revisó») y J («En plena misa»). Falta confirmar el título"
     },
     "10": {
       "estado": "pendiente",
@@ -410,6 +410,10 @@
     {
       "fecha": "2026-11-29",
       "texto": "El creador eligió las miniaturas C y F (1:16 a. m.)."
+    },
+    {
+      "fecha": "2026-11-29",
+      "texto": "El creador eligió la miniatura J como tercera de la prueba (1:19 a. m.)."
     }
   ],
   "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla."
