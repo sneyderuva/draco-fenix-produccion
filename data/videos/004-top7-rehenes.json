@@ -5,10 +5,10 @@
   "titulo_trabajo": "Las 7 peores tomas de rehenes de Colombia y la falla que las permitió",
   "titulo_nota": "Elegido por el creador el 28 de noviembre de 2026. Sin puntaje de vidIQ: los créditos están en cero hasta el 26 de diciembre.",
   "angulo": "Siete tomas de rehenes en cuenta regresiva, de la menos a la más grave según las vidas perdidas: cómo empezó cada una, cómo terminó y la falla que la permitió, según fallos judiciales, la Comisión de la Verdad, la JEP, el Centro Nacional de Memoria Histórica y la prensa. Orden propuesto: 7 Éxito de Cartagena (2026), 6 Embajada de República Dominicana (1980), 5 avión Fokker de Avianca (1999), 4 iglesia La María (1999), 3 Kilómetro 18 (2000), 2 diputados del Valle (2002) y 1 Palacio de Justicia (1985). De reserva: edificio Miraflores de Neiva (2001) y avión de Aires (2002).",
-  "duracion_objetivo_min": 15,
-  "formato": "Top 7 en cuenta regresiva, del 7 al 1: gancho de 1 minuto, casos de 1 min 20 s a 2 min 10 s con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre de 1 minuto; voz con documentos, prensa de la época, material real con rótulo y material de apoyo.",
+  "duracion_objetivo_min": 11,
+  "formato": "Top 7 en cuenta regresiva, del 7 al 1: gancho de 1 minuto, casos de 1 min 10 s a 1 min 40 s con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre de 1 minuto; voz con documentos, prensa de la época, material real con rótulo y material de apoyo.",
   "demanda": "«rehenes»: unas 268.600 búsquedas al mes, +240 % (vidIQ, 28 nov 2026). YouTube, 28 nov: los 10 primeros resultados de «tomas de rehenes en colombia» y de «peores secuestros de colombia» suman 1,8 millones de vistas cada uno (los más vistos, noticieros del caso de Cartagena); «toma del palacio de justicia», 3,9 millones, con un video de un canal narrativo en 1,4 millones.",
-  "fecha_publicacion_plan": "2026-12-10",
+  "fecha_publicacion_plan": "2026-11-29",
   "pasos": {
     "1": {
       "estado": "hecho",
@@ -18,73 +18,73 @@
     },
     "2": {
       "estado": "en_curso",
-      "plan": "2026-12-02",
+      "plan": "2026-11-28",
       "real": null,
       "nota": "Fuentes iniciales del 28 de noviembre en la lista. Falta el documento de fondo de cada caso: informe de la Comisión de la Verdad sobre el Palacio de Justicia y sentencia de la Corte Interamericana (2014); informes del Centro Nacional de Memoria Histórica; JEP (caso 01) para los diputados del Valle; fallos del Consejo de Estado (Fokker y edificio Miraflores); Fiscalía para el Éxito de Cartagena."
     },
     "3": {
       "estado": "pendiente",
-      "plan": "2026-12-03",
+      "plan": "2026-11-28",
       "real": null,
       "nota": ""
     },
     "4": {
       "estado": "pendiente",
-      "plan": "2026-12-03",
+      "plan": "2026-11-28",
       "real": null,
       "nota": ""
     },
     "5": {
       "estado": "pendiente",
-      "plan": "2026-12-04",
+      "plan": "2026-11-28",
       "real": null,
       "nota": ""
     },
     "6": {
       "estado": "pendiente",
-      "plan": "2026-12-05",
+      "plan": "2026-11-29",
       "real": null,
       "nota": ""
     },
     "7": {
       "estado": "pendiente",
-      "plan": "2026-12-06",
+      "plan": "2026-11-29",
       "real": null,
       "nota": ""
     },
     "8": {
       "estado": "pendiente",
-      "plan": "2026-12-06",
+      "plan": "2026-11-29",
       "real": null,
       "nota": ""
     },
     "9": {
       "estado": "pendiente",
-      "plan": "2026-12-06",
+      "plan": "2026-11-29",
       "real": null,
       "nota": ""
     },
     "10": {
       "estado": "pendiente",
-      "plan": "2026-12-08",
+      "plan": "2026-11-29",
       "real": null,
       "nota": ""
     },
     "11": {
       "estado": "pendiente",
-      "plan": "2026-12-10",
+      "plan": "2026-11-29",
       "real": null,
       "nota": ""
     },
     "12": {
       "estado": "pendiente",
-      "plan": "2026-12-11",
+      "plan": "2026-12-02",
       "real": null,
       "nota": ""
     },
     "13": {
       "estado": "pendiente",
-      "plan": "2026-12-17",
+      "plan": "2026-12-06",
       "real": null,
       "nota": ""
     }
@@ -257,6 +257,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "El creador aprobó como video 4 (jueves 10 de diciembre) el top 7 de las peores tomas de rehenes de Colombia. Quedan el orden propuesto de los siete casos y 32 fuentes iniciales; la investigación sigue hasta el 2 de diciembre."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "8:08 p. m.: el creador adelanta el video 4 al domingo 29 a las 6:00 p. m., para aprovechar el aumento de búsquedas de «rehenes». Versión de unos 11 minutos. El video 2 queda programado como respaldo hasta que el 4 esté subido; después pasa, con sus Shorts, al jueves 10 de diciembre o a la fecha que diga el creador."
     }
   ],
   "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla."
