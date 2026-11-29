@@ -1,0 +1,263 @@
+{
+  "id": "004-top7-rehenes",
+  "numero": 4,
+  "caso": "Las 7 peores tomas de rehenes de Colombia",
+  "titulo_trabajo": "Las 7 peores tomas de rehenes de Colombia y la falla que las permitió",
+  "titulo_nota": "Elegido por el creador el 28 de noviembre de 2026. Sin puntaje de vidIQ: los créditos están en cero hasta el 26 de diciembre.",
+  "angulo": "Siete tomas de rehenes en cuenta regresiva, de la menos a la más grave según las vidas perdidas: cómo empezó cada una, cómo terminó y la falla que la permitió, según fallos judiciales, la Comisión de la Verdad, la JEP, el Centro Nacional de Memoria Histórica y la prensa. Orden propuesto: 7 Éxito de Cartagena (2026), 6 Embajada de República Dominicana (1980), 5 avión Fokker de Avianca (1999), 4 iglesia La María (1999), 3 Kilómetro 18 (2000), 2 diputados del Valle (2002) y 1 Palacio de Justicia (1985). De reserva: edificio Miraflores de Neiva (2001) y avión de Aires (2002).",
+  "duracion_objetivo_min": 15,
+  "formato": "Top 7 en cuenta regresiva, del 7 al 1: gancho de 1 minuto, casos de 1 min 20 s a 2 min 10 s con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre de 1 minuto; voz con documentos, prensa de la época, material real con rótulo y material de apoyo.",
+  "demanda": "«rehenes»: unas 268.600 búsquedas al mes, +240 % (vidIQ, 28 nov 2026). YouTube, 28 nov: los 10 primeros resultados de «tomas de rehenes en colombia» y de «peores secuestros de colombia» suman 1,8 millones de vistas cada uno (los más vistos, noticieros del caso de Cartagena); «toma del palacio de justicia», 3,9 millones, con un video de un canal narrativo en 1,4 millones.",
+  "fecha_publicacion_plan": "2026-12-10",
+  "pasos": {
+    "1": {
+      "estado": "hecho",
+      "plan": "2026-11-28",
+      "real": "2026-11-28",
+      "nota": "El creador aprobó el top 7 el 28 de noviembre. El orden de los siete casos queda propuesto y se confirma al cerrar la verificación."
+    },
+    "2": {
+      "estado": "en_curso",
+      "plan": "2026-12-02",
+      "real": null,
+      "nota": "Fuentes iniciales del 28 de noviembre en la lista. Falta el documento de fondo de cada caso: informe de la Comisión de la Verdad sobre el Palacio de Justicia y sentencia de la Corte Interamericana (2014); informes del Centro Nacional de Memoria Histórica; JEP (caso 01) para los diputados del Valle; fallos del Consejo de Estado (Fokker y edificio Miraflores); Fiscalía para el Éxito de Cartagena."
+    },
+    "3": {
+      "estado": "pendiente",
+      "plan": "2026-12-03",
+      "real": null,
+      "nota": ""
+    },
+    "4": {
+      "estado": "pendiente",
+      "plan": "2026-12-03",
+      "real": null,
+      "nota": ""
+    },
+    "5": {
+      "estado": "pendiente",
+      "plan": "2026-12-04",
+      "real": null,
+      "nota": ""
+    },
+    "6": {
+      "estado": "pendiente",
+      "plan": "2026-12-05",
+      "real": null,
+      "nota": ""
+    },
+    "7": {
+      "estado": "pendiente",
+      "plan": "2026-12-06",
+      "real": null,
+      "nota": ""
+    },
+    "8": {
+      "estado": "pendiente",
+      "plan": "2026-12-06",
+      "real": null,
+      "nota": ""
+    },
+    "9": {
+      "estado": "pendiente",
+      "plan": "2026-12-06",
+      "real": null,
+      "nota": ""
+    },
+    "10": {
+      "estado": "pendiente",
+      "plan": "2026-12-08",
+      "real": null,
+      "nota": ""
+    },
+    "11": {
+      "estado": "pendiente",
+      "plan": "2026-12-10",
+      "real": null,
+      "nota": ""
+    },
+    "12": {
+      "estado": "pendiente",
+      "plan": "2026-12-11",
+      "real": null,
+      "nota": ""
+    },
+    "13": {
+      "estado": "pendiente",
+      "plan": "2026-12-17",
+      "real": null,
+      "nota": ""
+    }
+  },
+  "fuentes": [
+    {
+      "titulo": "Infobae: fin de la toma del Éxito de Cartagena",
+      "url": "https://www.infobae.com/colombia/2026/11/24/hombres-armados-y-encapuchados-asaltaron-un-supermercado-exito-en-cartagena-la-policia-tiene-rodeado-el-almacen/",
+      "nota": "N.º 7. Terminó a la 1:30 a. m. del 25 de noviembre, tras más de 17 horas; cerca de 30 rehenes (10 liberados durante el día y 20 hasta el final)."
+    },
+    {
+      "titulo": "Canal 1: así avanzó la toma del Éxito de La Castellana",
+      "url": "https://canal1.com.co/noticias/nacional/toma-de-rehenes-en-exito-de-cartagena-asi-avanza-el-operativo-y-las-liberaciones/",
+      "nota": "N.º 7. Empezó hacia las 8:30 a. m. del 24 de noviembre en el Éxito Contadora."
+    },
+    {
+      "titulo": "El Tiempo: 11 hechos curiosos de la toma del Éxito",
+      "url": "https://eltiempo.com/colombia/otras-ciudades/secuestro-con-rehenes-en-el-exito-de-cartagena-los-11-hechos-mas-curiosos-e-inverosimiles-del-frustrado-robo-con-dos-capturados-y-un-abatido-3604778",
+      "nota": "N.º 7. Habla de 87 retenidos (Infobae, de unos 30: EN DEBATE). Armas traumáticas y prendas con la palabra «Policía»."
+    },
+    {
+      "titulo": "El Tiempo: lo que reveló la Fiscalía sobre el abatido y las armas",
+      "url": "https://www.eltiempo.com/amp/justicia/delitos/los-tres-datos-que-revelo-la-fiscalia-sobre-el-abatido-las-armas-y-los-explosivos-simulados-contra-87-rehenes-en-el-exito-de-cartagena-3604433",
+      "nota": "N.º 7. Las armas van a balística; pista de la banda La Terraza; dos rehenes habrían sido confundidos con secuestradores."
+    },
+    {
+      "titulo": "El País (Cali): qué armas usaron los captores, según la Fiscalía",
+      "url": "https://www.elpais.com.co/judicial/fiscalia-revela-que-armas-utilizaron-los-secuestradores-del-exito-de-cartagena-durante-la-toma-de-rehenes-2541.html",
+      "nota": "N.º 7. Armas traumáticas, pistolas de juguete y explosivos simulados."
+    },
+    {
+      "titulo": "CNN en Español: rescate de todos los rehenes",
+      "url": "https://cnnespanol.cnn.com/2026/11/24/colombia/hombres-armados-supermercado-cartagena-rehenes-efe",
+      "nota": "N.º 7. El presidente confirmó el rescate de todos los rehenes con vida, un delincuente muerto y capturas."
+    },
+    {
+      "titulo": "Infobae: el alcalde de Cartagena niega el montaje",
+      "url": "https://infobae.com/colombia/2026/11/26/alcalde-de-cartagena-respondio-a-los-rumores-sobre-un-montaje-en-la-toma-de-rehenes-en-almacen-exito-les-recomendaria-visitar-a-especialista-en-psiquiatria",
+      "nota": "N.º 7. Versión oficial frente a las acusaciones de montaje (ficha ¿PURA CARRETA?)."
+    },
+    {
+      "titulo": "Semana: hace 30 años el M-19 se tomó la Embajada",
+      "url": "https://www.semana.com/nacion/conflicto-armado/articulo/hace-30-anos-m-19-tomo-embajada/113618-3/",
+      "nota": "N.º 6. 61 días; 16 diplomáticos; salida de rehenes y guerrilleros a La Habana."
+    },
+    {
+      "titulo": "Corte Suprema de Justicia: la Embajada y el Palacio",
+      "url": "https://cortesuprema.gov.co/?p=57368",
+      "nota": "N.º 6 y n.º 1. Cerca de 57 secuestrados en la Embajada, 16 de ellos diplomáticos. Sobre el Palacio: ese día se había retirado la seguridad."
+    },
+    {
+      "titulo": "Universidad Externado: estudio de caso de la Operación Libertad y Democracia",
+      "url": "https://uexternado.edu.co/wp-content/uploads/2020/12/toma-embajada.pdf",
+      "nota": "N.º 6. Jefes de misión retenidos y exigencias del M-19."
+    },
+    {
+      "titulo": "El Tiempo: el ELN y el secuestro del Fokker 50",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/capturan-a-diez-presuntos-miembros-del-eln-en-arauca-95372",
+      "nota": "N.º 5. 46 a bordo: 35 pasajeros, 5 tripulantes y 6 secuestradores."
+    },
+    {
+      "titulo": "El Universal: el secuestro del avión de Avianca en 1999",
+      "url": "https://www.eluniversal.com.co/sucesos/2020/05/15/las-acciones-de-mocho-tierra-en-el-sur-de-bolivar-y-antioquia/",
+      "nota": "N.º 5. Un secuestrado murió en cautiverio; liberaciones entre junio de 1999 y el 22 de noviembre de 2000."
+    },
+    {
+      "titulo": "Colombia.com: condenan a la Nación por el secuestro del Fokker",
+      "url": "https://www.colombia.com/actualidad/nacionales/sdi/58118/condenan-a-la-nacion-por-secuestro-de-avion-de-avianca-en-el-99",
+      "nota": "N.º 5. La falla: el tribunal concluyó que el Estado, la Aerocivil, Avianca, la Policía y el DAS no garantizaron la seguridad. Falta el fallo original."
+    },
+    {
+      "titulo": "Amnistía Internacional: los rehenes del vuelo de Avianca (1999)",
+      "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/amr230351999en.pdf",
+      "nota": "N.º 5. 32 retenidos (27 pasajeros y 5 tripulantes) tras las primeras liberaciones."
+    },
+    {
+      "titulo": "El Espectador: las víctimas de los secuestros del ELN en Cali",
+      "url": "https://www.elespectador.com/colombia2020/justicia/verdad/victimas-de-secuestros-del-eln-se-resisten-al-olvido/",
+      "nota": "N.º 4 y n.º 3. 194 fieles en La María, el secuestro masivo más grande del país; todos pagaron; última liberación el 11 de diciembre de 1999."
+    },
+    {
+      "titulo": "El País (Cali): el ELN dice que La María fue un gran error",
+      "url": "https://www.elpais.com.co/cali/el-eln-dice-que-el-secuestro-masivo-en-la-maria-fue-un-gran-error.html",
+      "nota": "N.º 4. Reconocimiento del ELN, 20 años después."
+    },
+    {
+      "titulo": "Blu Radio: 20 años del secuestro de La María",
+      "url": "https://www.bluradio.com/nacion/se-cumplen-20-anos-del-secuestro-en-la-iglesia-la-maria-el-mas-grande-de-colombia",
+      "nota": "N.º 4. Había niños entre los rehenes (solo el hecho y la cifra). Un escolta murió al comienzo: se dice sin detalles."
+    },
+    {
+      "titulo": "El Tiempo: crímenes e intentos de paz con el ELN",
+      "url": "https://www.eltiempo.com/especiales/crimenes-e-intentos-de-paz-con-el-eln-39539",
+      "nota": "N.º 4 y n.º 3. Habla de 180 personas en La María y de más de 70 en el Kilómetro 18 (EN DEBATE)."
+    },
+    {
+      "titulo": "El Tiempo: 20 años del secuestro del Kilómetro 18",
+      "url": "https://www.eltiempo.com/colombia/cali/viuda-de-una-de-las-victimas-del-secuestro-del-kilometro-18-en-cali-recuerda-el-plagio-538598",
+      "nota": "N.º 3. 64 secuestrados el 17 de septiembre de 2000 en la vía Cali-Buenaventura; tres víctimas mortales."
+    },
+    {
+      "titulo": "Unidad para las Víctimas: el caso de los diputados del Valle",
+      "url": "https://www.unidadvictimas.gov.co/wp-content/uploads/2019/07/notao-15diputados-del-valle.pdf",
+      "nota": "N.º 2. Once de los doce asesinados el 18 de junio de 2007; las FARC vigilaron la Asamblea durante ocho meses."
+    },
+    {
+      "titulo": "Noticias RCN: 20 años del secuestro de los diputados",
+      "url": "https://www.noticiasrcn.com/colombia/se-cumplen-20-anos-del-secuestro-de-los-diputados-del-valle-del-cauca-415709",
+      "nota": "N.º 2. Fecha, cifra y un subintendente de la Policía muerto en la huida."
+    },
+    {
+      "titulo": "El Espectador: la JEP imputará a ocho exguerrilleros",
+      "url": "https://www.elespectador.com/judicial/ocho-exguerrilleros-seran-imputados-por-el-secuestro-de-los-diputados-del-valle/",
+      "nota": "N.º 2. Estado del caso en la JEP: confirmar en qué va hoy."
+    },
+    {
+      "titulo": "Radio Ambulante: La noche más larga",
+      "url": "https://www.npr.org/transcripts/664336448",
+      "nota": "N.º 1. 28 horas de toma y retoma."
+    },
+    {
+      "titulo": "Semana: decisiones fatales",
+      "url": "https://www.semana.com/decisiones-fatales/58098-3/",
+      "nota": "N.º 1. Más de 100 muertos, entre ellos 11 magistrados."
+    },
+    {
+      "titulo": "El Heraldo: dos días que estremecieron a Colombia",
+      "url": "https://www.elheraldo.co/nacional/dos-dias-que-estremecieron-colombia-226785",
+      "nota": "N.º 1. Corte Interamericana (2014): el Estado es responsable por los desaparecidos y por las torturas a rehenes después de la retoma."
+    },
+    {
+      "titulo": "Canal Trece: qué pasó en la toma del Palacio de Justicia",
+      "url": "https://canaltrece.com.co/noticias/toma-palacio-de-justicia-holocausto-6-noviembre-1985/",
+      "nota": "N.º 1. La Comisión de la Verdad señaló como responsables al M-19, al presidente Belisario Betancur y al Ejército."
+    },
+    {
+      "titulo": "Cambio: la historia de la toma del Palacio",
+      "url": "https://cambiocolombia.com/pais/articulo/2024/11/palacio-justicia-toma-m19-betancur-corte-guerrilla-magistrados",
+      "nota": "N.º 1. Unas 100 personas murieron, entre ellas el presidente de la Corte Suprema."
+    },
+    {
+      "titulo": "La Silla Vacía: el Bloque Sur de las FARC y el edificio Miraflores",
+      "url": "https://www.lasillavacia.com/?p=47094",
+      "nota": "Reserva. Edificio Miraflores de Neiva, 26 de julio de 2001: 15 secuestrados."
+    },
+    {
+      "titulo": "Consejo de Estado: fallo por el secuestro del edificio Miraflores",
+      "url": "https://www.consejodeestado.gov.co/documentos/boletines/PDF/41001-23-31-000-2005-00044-01(42098).pdf",
+      "nota": "Reserva. Falla del servicio: el ataque era previsible por la cercanía a la zona de distensión."
+    },
+    {
+      "titulo": "Las2orillas: el secuestro del avión de Aires (2002)",
+      "url": "https://www.las2orillas.co/?p=331842",
+      "nota": "Reserva. 20 de febrero de 2002, vuelo Neiva-Bogotá desviado a la vía Hobo-Gigante."
+    },
+    {
+      "titulo": "YouTube: búsqueda «tomas de rehenes en colombia» (28 nov 2026)",
+      "url": "https://www.youtube.com/results?search_query=tomas+de+rehenes+en+colombia",
+      "nota": "Demanda. 10 primeros resultados: 1,8 millones de vistas; los más vistos, noticieros del caso de Cartagena."
+    },
+    {
+      "titulo": "YouTube: búsqueda «toma del palacio de justicia» (28 nov 2026)",
+      "url": "https://www.youtube.com/results?search_query=toma+del+palacio+de+justicia",
+      "nota": "Demanda. 10 primeros resultados: 3,9 millones de vistas; un canal narrativo, en 1,4 millones."
+    }
+  ],
+  "enlaces": {},
+  "metricas": null,
+  "bitacora": [
+    {
+      "fecha": "2026-11-28",
+      "texto": "El creador aprobó como video 4 (jueves 10 de diciembre) el top 7 de las peores tomas de rehenes de Colombia. Quedan el orden propuesto de los siete casos y 32 fuentes iniciales; la investigación sigue hasta el 2 de diciembre."
+    }
+  ],
+  "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla."
+}
