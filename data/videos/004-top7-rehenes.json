@@ -35,16 +35,16 @@
       "nota": "Verificación del 28 de noviembre: se quitaron del guion la cifra exacta de magistrados (11 o 12, según la fuente) y la camioneta «frente a la embajada», que no estaba en la fuente."
     },
     "5": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-11-28",
-      "real": null,
-      "nota": "Guion v1 de unos 12 minutos enviado al creador el 28 de noviembre por la noche; voz de ElevenLabs lista para grabar (unos 9.500 caracteres)."
+      "real": "2026-11-28",
+      "nota": "Guion v1 aprobado por el creador el 28 de noviembre a las 9:45 p. m."
     },
     "6": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-11-29",
       "real": null,
-      "nota": ""
+      "nota": "Voz en ElevenLabs (David, Eleven v4), sección por sección"
     },
     "7": {
       "estado": "pendiente",
@@ -386,6 +386,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "8:08 p. m.: el creador adelanta el video 4 al domingo 29 a las 6:00 p. m., para aprovechar el aumento de búsquedas de «rehenes». Versión de unos 11 minutos. El video 2 queda programado como respaldo hasta que el 4 esté subido; después pasa, con sus Shorts, al jueves 10 de diciembre o a la fecha que diga el creador."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "El creador aprobó el guion v1 (9:45 p. m.). Sigue la voz en ElevenLabs."
     }
   ],
   "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla."
