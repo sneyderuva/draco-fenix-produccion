@@ -96,7 +96,7 @@ Cuenta personal del creador reutilizada el 28 de noviembre de 2026 (antes @morph
 
 - Las 16 publicaciones anteriores (covers musicales) quedaron en «Solo yo»: no se borran ni se vuelven a abrir.
 - Sigue como cuenta personal, no de empresa.
-- Conectada a vidIQ el 28 de noviembre de 2026: los Shorts se programan desde ahí, a la misma hora que en YouTube e Instagram. El nombre «Draco Fénix», la foto y la presentación quedaron en revisión de TikTok ese día.
+- Conectada a vidIQ el 28 de noviembre de 2026: los Shorts se programan desde ahí, a la misma hora que en YouTube e Instagram. El nombre «Draco Fénix», la foto y la presentación quedaron en revisión de TikTok ese día y ya se ven en público desde la noche del 28 (verificado a las 8:00 p. m.; la foto coincide con la del canal de YouTube).
 - Mismo criterio de tono y de texto que los reels de Instagram; nada se publica sin que el creador lo apruebe.
 
 ## Facebook (página Draco Fénix)
