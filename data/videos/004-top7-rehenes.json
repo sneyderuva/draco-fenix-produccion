@@ -47,16 +47,16 @@
       "nota": "Voz grabada el 28 de noviembre: 9 secciones, 10:50, David · Eleven v4; revisada palabra por palabra contra el guion"
     },
     "7": {
+      "estado": "hecho",
+      "plan": "2026-11-29",
+      "real": "2026-11-28",
+      "nota": "65 clips de Canva sin repetir, 46 gráficos del tablero, 4 fotos reales con licencia y 2 documentos"
+    },
+    "8": {
       "estado": "en_curso",
       "plan": "2026-11-29",
       "real": null,
-      "nota": "Gráficos del tablero diseñados (46 piezas); material de Canva por exportar"
-    },
-    "8": {
-      "estado": "pendiente",
-      "plan": "2026-11-29",
-      "real": null,
-      "nota": ""
+      "nota": "Primer corte v1 (11:40) en 07_Exportados; en revisión del creador"
     },
     "9": {
       "estado": "pendiente",
@@ -394,6 +394,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "Voz grabada (10:50) y copiada a 03_Voz. Quedan 7.346 caracteres de ElevenLabs hasta el 26 de diciembre."
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "Primer corte v1 armado (11:40, −14 LUFS): revisar_planos sin errores, 0 clips repetidos. Falta revisión del creador, Filmora, miniaturas y título."
     }
   ],
   "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla."
