@@ -19,8 +19,20 @@ App de seguimiento del canal de YouTube Draco Fénix (crimen real narrado desde 
 
 Referencia del creador: el canal Fusgo. Se mezclan imágenes reales con material de apoyo, según lo que diga la voz.
 
+### El material real va siempre primero (decisión del creador del 29 de noviembre de 2026, desde el video 4)
+
+Sin material real el video queda sin evidencias ni pruebas y parece falso. El material de archivo («stock») es solo el apoyo para cuando no exista material real.
+
+- Antes de buscar material de archivo, se busca y se descarga todo el material real del caso: videos y fotos de los hechos, de los lugares reales, de las personas y de los documentos. Se guarda en 05_Evidencias con su archivo de créditos (fuente, cuenta o autor, fecha y enlace).
+- Orden de búsqueda: publicaciones oficiales (Policía, Fiscalía, Ministerio de Defensa, Presidencia, alcaldías, cortes y comisiones), material con licencia libre (Wikimedia Commons, informes con licencia abierta) y prensa mostrada como evidencia citada (página o titular en pantalla, con medio y fecha). El video de un medio con su marca solo se usa si el creador lo decide.
+- El gancho (primeros 30 segundos) se arma con material real del caso más reciente o más fuerte; nunca todo de archivo.
+- Cada frase sobre una persona, un lugar, un documento o un hecho concreto lleva material real. Un plano de archivo solo entra si se buscó material real para esa frase y no existe; en ese caso lleva su rótulo «IMAGEN DE ARCHIVO».
+- Cada toma real lleva su rótulo de lugar, fecha y fuente. Las caras de víctimas, rehenes, familiares y capturados van difuminadas, salvo que la fuente oficial ya las difumine.
+- Si una toma real es más corta que su frase, se ralentiza un poco o se parte la frase en más planos; no se repite ni se rellena con archivo.
+- En la revisión de cada corte se informa cuántos segundos son de material real, de archivo y de gráficos, por bloque. Referencia: el corte v1 del video 4 tenía 30 segundos reales en 11:40 y el creador lo rechazó.
+
 - Persona, lugar, documento o hecho concreto del caso: foto o video real, con fuente y licencia.
-- Idea general o contexto (problemas de plata, soledad, una ciudad de noche, un trámite): foto o video de archivo («stock») acorde al tema, o una recreación sin personas.
+- Idea general o contexto (problemas de plata, soledad, una ciudad de noche, un trámite): foto o video de archivo («stock») acorde al tema, o una recreación sin personas, solo cuando no haya material real.
 - Menos diapositivas de texto y nada de pantallas en negro largas: cada frase del guion debe tener una imagen que la acompañe.
 - Las evidencias (cartas, páginas de prensa, pasaportes, sellos) no se tapan ni se reemplazan.
 - Material real de baja resolución (menos de 1280 px de ancho, como el video de cámaras corporales de Defensa del video 3): no va a pantalla completa. Se enmarca y se centra, a no más de 2,5 veces su tamaño original, con su rótulo de fuente, lugar y fecha (decisión del creador del 26 de noviembre de 2026).
