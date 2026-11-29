@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-02",
       "real": null,
-      "nota": "Tres Shorts programados en YouTube a las 12:00 p. m. (Bogotá), uno por día después del estreno del 29 de noviembre: lunes 30 de noviembre «Lo encontraron por una llamada de cinco minutos | Pablo Escobar» (https://youtube.com/shorts/nCYzHsF5SbU), martes 1 de diciembre «3 esposos, 3 seguros: el error de la Viuda Negra» (https://youtube.com/shorts/gYqN2rqxjdA) y miércoles 2 de diciembre «Lo delató el celular de una de sus víctimas | El Monstruo de la soga» (https://youtube.com/shorts/Yns0XdkIFo8). Solo casos con víctimas adultas. Cada descripción enlaza al video completo; no son para niños y llevan el aviso de IA. Los mismos tres salen como reels de Instagram (@dracofenix_), programados en Meta Business Suite para las mismas fechas y hora, con la invitación al video completo y «Narración con ElevenLabs.». Pendiente: «Video relacionado» cuando el video largo esté público (YouTube solo ofrece videos públicos). El carrusel de 6 imágenes quedó programado en Instagram para el domingo 29 de noviembre a las 6:30 p. m., media hora después del estreno. También programados en TikTok (@dracofenix_) con vidIQ, a la misma hora: 30 de noviembre, 1 y 2 de diciembre, para todo el mundo, con comentarios y «Narración con ElevenLabs.». También programados en la página de Facebook Draco Fénix con Meta Business Suite, a la misma hora: 30 de noviembre, 1 y 2 de diciembre, en público, en el feed y en Reels."
+      "nota": "Video 2 público desde el 29 de noviembre a las 6:00 p. m. Los tres Shorts (nCYzHsF5SbU, gYqN2rqxjdA y Yns0XdkIFo8) ya tienen como «Video relacionado» el video completo «Los 7 asesinos más peligrosos de Colombia y el error que los delató». Siguen programados a las 12:00 p. m.: lunes 30 de noviembre, martes 1 y miércoles 2 de diciembre"
     },
     "13": {
       "estado": "pendiente",
@@ -252,6 +252,10 @@
     {
       "fecha": "2026-11-28",
       "texto": "El creador adelanta el video 4 al domingo 29. Este video sigue programado para el 29 como respaldo; cuando el video 4 esté subido, pasa con sus tres Shorts al jueves 10 de diciembre, salvo otra fecha del creador."
+    },
+    {
+      "fecha": "2026-11-29",
+      "texto": "29 nov, 6:15 p. m.: video 2 publicado a su hora; «Video relacionado» puesto y guardado en los tres Shorts."
     }
   ],
   "contexto": "Segundo video del canal, una semana después del piloto (caso Pozzetto, 4 de diciembre). El formato de lista busca público amplio y lo lleva al documental largo; cada caso sirve después como Short."
