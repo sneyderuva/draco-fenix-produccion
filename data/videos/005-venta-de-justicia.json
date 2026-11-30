@@ -17,28 +17,28 @@
       "nota": "Tema elegido por el creador el 30 de noviembre de 2026, a partir de una primera búsqueda. Título de trabajo provisional."
     },
     "2": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-04",
-      "real": null,
-      "nota": "Investigación del 30 de noviembre: 15 fuentes anotadas. Caso 1 (Villavicencio) con desenlace oficial de la Corte Suprema. Caso 3 (hábeas corpus) con cronología, cargos, defensa y medida de aseguramiento. Faltan: el desenlace del caso 2 (red de la Dijín y el CTI) en 2026, la fecha exacta de la medida de aseguramiento del caso 3, abrir el comunicado de la Fiscalía de 2017 y leer completas las dos notas de la Corte Suprema."
+      "real": "2026-11-30",
+      "nota": "Investigación cerrada el 30 de noviembre con fuentes oficiales: las dos sentencias de la Corte Suprema, siete boletines de la Fiscalía y un comunicado de la Corte. Los tres expedientes quedan con cronología, cómo se descubrieron y en qué terminaron."
     },
     "3": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-05",
-      "real": null,
-      "nota": ""
+      "real": "2026-11-30",
+      "nota": "Material real en 05_Evidencias con su archivo de créditos (67 piezas): 3 videos oficiales de la Fiscalía, 2 audios, 2 sentencias con 12 páginas clave en imagen, 28 capturas de páginas oficiales y de prensa, 6 publicaciones oficiales de X y 7 fotos de lugares reales con licencia libre. Falta: fotos de Paloquemao y del Tribunal de Villavicencio."
     },
     "4": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-06",
-      "real": null,
-      "nota": ""
+      "real": "2026-11-30",
+      "nota": "Tabla de 52 datos: confirmados con documento oficial o dos fuentes; en debate con su atribución (los 100 millones de la tutela, 3.000 o 2.000 millones, 13 o 14 de junio y cuatro datos de una sola fuente). Corregidas dos cifras frente a lo publicado. Revisar el estado de los procesos el día antes de grabar."
     },
     "5": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-07",
       "real": null,
-      "nota": ""
+      "nota": "Guion v1 escrito: 2.000 palabras de voz, unos 15 minutos, gancho con la interceptación real. Espera la aprobación del creador."
     },
     "6": {
       "estado": "pendiente",
@@ -164,6 +164,76 @@
       "titulo": "Noticias RCN: jueza habría negociado $1.200 millones (29 oct 2026)",
       "url": "https://www.noticiasrcn.com/colombia/jueza-habria-negociado-millonaria-suma-para-liberar-a-sujeto-pedido-en-extradicion-por-narcotrafico-1076573",
       "nota": "Caso 3. Coincide en montos y fechas."
+    },
+    {
+      "titulo": "Corte Suprema: sentencia SP278-2026 (6 de mayo de 2026, radicado 69019)",
+      "url": "https://archivodigitalapi.cortesuprema.gov.co/share/2026/5/Sentencias/SP278-2026.pdf",
+      "nota": "Fuente principal del expediente 1: el anónimo de 2014, la tutela de 2013, la promesa de 2.000 millones, las frases «venta simoníaca» y «total desprecio por el orden jurídico» y la pena que se cumple en la residencia."
+    },
+    {
+      "titulo": "Corte Suprema: sentencia SEP 037-2025 (26 de marzo de 2025, radicación 51580)",
+      "url": "https://archivodigitalapi.cortesuprema.gov.co/share/2025/3/Sentencias/51580%20SEP%20037-2025%20DEL%2026-03-2025.pdf",
+      "nota": "Penas exactas de primera instancia (128 y 120 meses y un día) y prescripción del concierto para delinquir. Corrige el resumen del comunicado."
+    },
+    {
+      "titulo": "Corte Suprema: la Sala Penal interpone tutela contra el hábeas corpus (16 jun 2026)",
+      "url": "https://cortesuprema.gov.co/sala-de-casacion-penal-interpone-tutela-para-proteger-el-debido-proceso-en-tramite-de-extradicion/",
+      "nota": "Fecha de captura, solicitud traducida y legalizada el 26 de abril y la expresión «aparentemente ilegal»."
+    },
+    {
+      "titulo": "Fiscalía, boletín 61006: presunto acuerdo de 1.200 millones (28 oct 2026)",
+      "url": "https://www.fiscalia.gov.co/noticias/un-juez-un-funcionario-judicial-y-una-abogada-investigados-por-presunto-acuerdo-de-1-200-millones-de-pesos-para-dejar-en-libertad-a-ciudadano-requerido-en-extradicion/",
+      "nota": "Cronología oficial del expediente 3: 4 y 5 de junio, el reparto de fin de semana, los 109 días y la revocatoria del 18 de junio."
+    },
+    {
+      "titulo": "Fiscalía, boletín 61064: medida de aseguramiento para los tres (5 nov 2026)",
+      "url": "https://www.fiscalia.gov.co/noticias/medida-de-aseguramiento-contra-tres-personas-por-presunto-acuerdo-para-liberar-a-un-extranjero-requerido-en-extradicion/",
+      "nota": "Cárcel para los tres, cargos y que ninguno los aceptó. Da el 14 de junio como día del hábeas corpus (el boletín anterior dice 13)."
+    },
+    {
+      "titulo": "Fiscalía en X: videos oficiales con la interceptación y la videollamada (5 nov 2026)",
+      "url": "https://x.com/FiscaliaCol/status/2118444522879258639",
+      "nota": "Dos videos en 1080p. Material real del gancho y del expediente 3."
+    },
+    {
+      "titulo": "Fiscalía, boletín 58053: red de direccionamiento de procesos (29 dic 2025)",
+      "url": "https://www.fiscalia.gov.co/noticias/descubierta-red-delictiva-involucrada-en-el-cobro-de-dinero-para-el-direccionamiento-de-procesos-judiciales/",
+      "nota": "Fuente principal del expediente 2: nueve capturados, exigencias de 400 a 1.000 millones, hechos de 2014, 2015, 2024 y 2025 y ocho delitos."
+    },
+    {
+      "titulo": "Fiscalía en X: video de las capturas (29 dic 2025) y medidas de aseguramiento (9 ene 2026)",
+      "url": "https://x.com/FiscaliaCol/status/2005691267297038594",
+      "nota": "Video oficial de 164 segundos en 848 × 480. El 9 de enero de 2026: ocho a la cárcel y uno en su residencia."
+    },
+    {
+      "titulo": "Fiscalía, boletines 5203 (2014) y 23577 (2018): la domiciliaria de «Cesarín»",
+      "url": "https://www.fiscalia.gov.co/seccionales/tribunal-condeno-a-juez-en-meta-por-prevaricato/",
+      "nota": "El origen del expediente 1: domiciliaria de diciembre de 2013, fuga, recaptura y condena del juez."
+    },
+    {
+      "titulo": "Fiscalía, boletín 43120: acusación por otras 16 decisiones (25 mar 2022)",
+      "url": "https://www.fiscalia.gov.co/noticias/fiscalia-acuso-a-dos-magistrados-y-a-un-exmagistrado-que-habrian-otorgado-irregularmente-beneficios-a-integrantes-de-redes-delincuenciales-y-organizaciones-criminales/",
+      "nota": "Segundo proceso contra los tres exmagistrados. No se encontró sentencia."
+    },
+    {
+      "titulo": "Fiscalía, boletín 24056: 205 investigados por corrupción en la justicia (2 oct 2018)",
+      "url": "https://www.fiscalia.gov.co/lucha-contra-corrupcion/resultados-en-investigaciones-por-presuntos-hechos-de-corrupcion-en-la-justicia/",
+      "nota": "Cifra del cierre: 205 personas, 107 de la propia Fiscalía."
+    },
+    {
+      "titulo": "CAMBIO: los audios y la foto de 600 millones (29 oct 2026)",
+      "url": "https://cambiocolombia.com/pais/articulo/2026/10/los-audios-y-la-foto-de-600-millones-que-revelarian-presunto-soborno-para-liberar-a-un-neerlandes-pedido-en-extradicion",
+      "nota": "Pruebas mostradas en la audiencia: fecha del audio, la foto de las 10:42 p. m. y los registros de ubicación."
+    },
+    {
+      "titulo": "Semana: la amenaza a funcionarios de la Fiscalía (24 feb 2026)",
+      "url": "https://www.semana.com/nacion/articulo/tenemos-oficina-de-sicarios-la-amenaza-a-funcionarios-de-la-fiscalia-de-parte-de-los-implicados-en-el-escandalo-de-la-venta-de-expedientes/202614/",
+      "nota": "Una sola fuente para la frase de la amenaza, la memoria USB y la servilleta: va con ficha EN DEBATE."
+    },
+    {
+      "titulo": "Blu Radio: el Juzgado 43 Penal del Circuito revoca el hábeas corpus (jun 2026)",
+      "url": "https://www.bluradio.com/judicial/juez-revoco-habeas-corpus-y-ordeno-mantener-detenido-a-neerlandes-que-habia-quedado-en-libertad-rg10",
+      "nota": "Confirma qué juzgado revocó la decisión."
     }
   ],
   "enlaces": {},
@@ -184,7 +254,11 @@
     {
       "fecha": "2026-11-30",
       "texto": "Investigación a fondo: el caso de Meta sí tiene final documentado (condena de tres exmagistrados, confirmada por la Corte Suprema el 11 de mayo de 2026). El caso de 2026 ya tiene imputación y cárcel para los tres. Pendientes de verificación anotados en el paso 2. EN DEBATE: la grafía del nombre de la jueza varía entre medios (Miryam, Miryan, Myriam) y las fechas de los pagos de 2017 no cuadran en El Tiempo."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Investigación, evidencias y verificación cerradas (aprobación automática del creador). Hallazgo: la Fiscalía publicó la interceptación telefónica y la videollamada del caso del hábeas corpus; abren el video. Guion v1 entregado para aprobar. No se descargaron videos de YouTube con marca de un medio: quedan listados para que el creador decida."
     }
   ],
-  "contexto": "Quinto video. Casos en curso: todas las personas son presuntas responsables hasta que haya sentencia; no se usan nombres de capturados sin fuente oficial y sus caras van difuminadas. Material real: comunicados y videos oficiales de la Fiscalía. Revisar el estado de cada proceso el día antes de grabar la voz. Corrección del 30 de noviembre: solo el caso del hábeas corpus es de 2026; el de Meta es de 2017 y el de la red de expedientes, de diciembre de 2025. El video los cuenta como una línea de tiempo y debe decir en qué terminó cada proceso."
+  "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."
 }
