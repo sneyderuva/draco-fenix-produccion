@@ -53,10 +53,10 @@
       "nota": "Aprobado por el creador el 30 de noviembre a las 6:23 a. m.: 50 clips de Canva Pro sin repetir, uno por frase (04_Material_de_apoyo/clips_canva y diseño de Canva del creador), 9 pistas de Kevin MacLeod (CC BY 4.0), 21 efectos nuevos de Mixkit, plan de sonido y lista de gráficos. Los gráficos se dibujan cuando esté la voz. Sin foto con licencia libre de Paloquemao ni del Tribunal de Villavicencio."
     },
     "8": {
-      "estado": "espera",
+      "estado": "en_curso",
       "plan": "2026-12-10",
       "real": null,
-      "nota": "Grabación aprobada por el creador el 30 de noviembre. Lienzo de ElevenLabs listo con las cinco secciones (David, Eleven v4, ajustes del piloto), sin grabar. La voz cuesta 12.239 créditos y en la cuenta quedan 7.182 (plan Starter; se renueva el 26 de diciembre): faltan 5.057. Espera la decisión del creador sobre los créditos."
+      "nota": "Grabados el 30 de noviembre el gancho (0:46) y el expediente 1 (4:51) con David · Eleven v4, revisados palabra por palabra contra el guion; en el expediente 1 se corrigió con un parche la palabra «imputación». Están en 03_Voz. Faltan los expedientes 2 y 3 y el cierre (7.166 créditos): en la cuenta quedan 1.988 y el creador está consiguiendo más."
     },
     "9": {
       "estado": "pendiente",
@@ -270,6 +270,10 @@
     {
       "fecha": "2026-11-30",
       "texto": "Video 5: el creador aprobó los insumos y la grabación de la voz. Los créditos de ElevenLabs no alcanzan para el video completo (12.239 necesarios, 7.182 disponibles)."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Video 5, voz: grabados y revisados el gancho y el expediente 1 (5:37 en total). El resto espera créditos de ElevenLabs."
     }
   ],
   "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."
