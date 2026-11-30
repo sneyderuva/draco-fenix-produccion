@@ -71,10 +71,10 @@
       "nota": "Corte v1 aprobado por el creador el 30 de noviembre a las 12:23 p. m., con las animaciones tal como están. Dura 14:35 en 172 planos: 462 s de material real (87 s de fotos y videos y 375 s de documentos y prensa en pantalla), 144 s de archivo y 268 s de gráficos; en los primeros 30 s, 21 s reales y nada de archivo. Revisión de planos sin errores: 44 clips de Canva Pro, ninguno repetido. Por pedido del creador, se monta en Filmora para revisarlo y exportarlo en calidad completa; esa exportación es la que se sube."
     },
     "11": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-12",
-      "real": null,
-      "nota": "Programado en YouTube Studio para el domingo 13 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno: https://youtu.be/Rn-FhJ9nA24. Archivo: video5_los_que_vendian_la_justicia_4k.mp4 (imagen 4K de Filmora con la mezcla aprobada, -14,1 LUFS; la exportación de Filmora salió a -35 LUFS y no se usó). Configurado: título V1, descripción, prueba A/B de título y miniatura en tres versiones, subtítulos en español, pantalla final, uso de IA declarado y ajustes del video 3. Carga en curso."
+      "real": "2026-11-30",
+      "nota": "Subido y programado el 30 de noviembre: público el domingo 13 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno: https://youtu.be/Rn-FhJ9nA24. Archivo: video5_los_que_vendian_la_justicia_4k.mp4 (imagen 4K de Filmora con la mezcla aprobada, -14,1 LUFS; verificado contra el corte v1). Título V1, descripción con capítulos, fuentes y créditos, prueba A/B de título y miniatura en tres versiones (arranca al publicarse), subtítulos en español publicados, pantalla final importada del video 4, uso de IA declarado y ajustes del video 3. En YouTube Studio quedó «Programado» y sin avisos. Pendiente el 13 de diciembre: fijar el comentario."
     },
     "12": {
       "estado": "pendiente",
@@ -300,6 +300,10 @@
     {
       "fecha": "2026-11-30",
       "texto": "30 nov, 5:05 p. m.: video 5 programado para el 13 de diciembre a las 6:00 p. m. con la prueba A/B de título y miniatura; se subió la imagen 4K de Filmora con el sonido aprobado porque la exportación de Filmora salió 21 dB más baja (efecto de volumen de -20,9 dB heredado de la plantilla, corregido para los siguientes videos)."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "30 nov, 5:25 p. m.: carga terminada; el video 5 quedó «Programado» para el 13 de diciembre a las 6:00 p. m., sin avisos en YouTube Studio."
     }
   ],
   "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."
