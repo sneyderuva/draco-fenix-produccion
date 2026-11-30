@@ -2,9 +2,9 @@
   "id": "005-venta-de-justicia",
   "numero": 5,
   "caso": "Los que vendían la justicia (2017-2026)",
-  "titulo_trabajo": "Los que vendían la justicia: tres redes dentro de los juzgados",
+  "titulo_trabajo": "Los que vendían la justicia: del tribunal de Villavicencio a la jueza del hábeas corpus",
   "titulo_nota": "Provisional. Falta calificarlo en vidIQ y que el creador lo apruebe.",
-  "angulo": "Tres investigaciones de la Fiscalía por presunta venta de decisiones e información judicial, en tres momentos: las 24 capturas de funcionarios y exfuncionarios judiciales en Meta (2017), la red de policías judiciales y agentes del CTI que cobraba por filtrar expedientes (capturas de diciembre de 2025) y el presunto pago de 1.200 millones de pesos por un hábeas corpus para un pedido en extradición (octubre de 2026). Cómo operaba cada una, según la Fiscalía, cómo las descubrieron y en qué terminó cada proceso.",
+  "angulo": "Tres expedientes de venta de decisiones e información judicial, en línea de tiempo. 1) Villavicencio, 2017: 24 funcionarios y exfuncionarios judiciales capturados y tres magistrados del Tribunal Superior, condenados en 2025 por la Corte Suprema y con condena confirmada en mayo de 2026. 2) Diciembre de 2025: nueve capturados, entre policías de la Dijín, agentes del CTI y exfuncionarios, por cobrar entre 400 y 1.000 millones para filtrar expedientes y frenar decisiones. 3) Bogotá, 2026: la jueza de garantías, el funcionario de reparto y la abogada enviados a la cárcel por el presunto pago de 1.200 millones para liberar con un hábeas corpus a un neerlandés pedido en extradición. En cada caso: cómo operaba, cómo lo descubrieron y en qué terminó.",
   "duracion_objetivo_min": 15,
   "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
   "demanda": "Pendiente de medir.",
@@ -20,7 +20,7 @@
       "estado": "en_curso",
       "plan": "2026-12-04",
       "real": null,
-      "nota": "Investigación abierta el 30 de noviembre: tres casos (hábeas corpus de 1.200 millones, 24 capturas en Meta y red que filtraba expedientes). Falta el comunicado oficial de la Fiscalía de cada uno."
+      "nota": "Investigación del 30 de noviembre: 15 fuentes anotadas. Caso 1 (Villavicencio) con desenlace oficial de la Corte Suprema. Caso 3 (hábeas corpus) con cronología, cargos, defensa y medida de aseguramiento. Faltan: el desenlace del caso 2 (red de la Dijín y el CTI) en 2026, la fecha exacta de la medida de aseguramiento del caso 3, abrir el comunicado de la Fiscalía de 2017 y leer completas las dos notas de la Corte Suprema."
     },
     "3": {
       "estado": "pendiente",
@@ -91,24 +91,79 @@
   },
   "fuentes": [
     {
-      "titulo": "Noticias RCN: jueza habría negociado $1.200 millones para liberar a un pedido en extradición",
-      "url": "https://www.noticiasrcn.com/colombia/jueza-habria-negociado-millonaria-suma-para-liberar-a-sujeto-pedido-en-extradicion-por-narcotrafico-1076573",
-      "nota": "Caso 3 (octubre de 2026). Leída el 30 nov: publicada el 29 de octubre de 2026; jueza de garantías, servidor judicial de reparto y abogada capturados; hábeas corpus del 13 de junio, revocado a los tres días; 1.200 millones pactados y 600 presuntamente entregados. No dice ciudad, juzgado ni delitos: falta el comunicado de la Fiscalía."
+      "titulo": "Corte Suprema: Sala Penal confirma la condena a tres exmagistrados de Villavicencio (11 may 2026)",
+      "url": "https://cortesuprema.gov.co/actuaron-con-total-desprecio-por-el-orden-juridico-y-emitieron-decisiones-para-favorecer-a-vinculados-a-graves-delitos-sala-penal-al-confirmar-la-condena-a-tres-exmagistrados-de-villavicencio/",
+      "nota": "Caso 1, fuente oficial del desenlace. Penas confirmadas: 128 meses y 1 día para uno (prevaricato por acción en concurso) y 120 meses y 1 día para los otros dos (cohecho propio y prevaricato). Compulsa de copias por un fallo de tutela. Por leer completa: es la base del bloque."
     },
     {
-      "titulo": "Diario del Sur: capturan a jueza, abogada y funcionario judicial por presunto soborno",
-      "url": "https://diariodelsur.com.co/noticias/capturan-a-jueza-abogada-y-funcionario-judicial-por-presunto-soborno-de-1-200-millones",
-      "nota": "Caso 3. Coincide con RCN en monto y fecha del hábeas corpus (13 de junio de 2026). Por leer completo."
+      "titulo": "Corte Suprema: Sala Especial de Primera Instancia impone 10 años a tres exmagistrados (27 mar 2025)",
+      "url": "https://cortesuprema.gov.co/sala-especial-de-primera-instancia-impuso-penas-de-10-anos-de-carcel-a-tres-exmagistrados-del-tribunal-de-villavicencio/",
+      "nota": "Caso 1, primera instancia. Menciona la sustitución de la ejecución de la pena: confirmar en qué condiciones."
     },
     {
-      "titulo": "La FM: capturan a 24 funcionarios judiciales en Meta",
+      "titulo": "Fiscalía: resultados de la jornada anticorrupción en Meta (15 sep 2017)",
+      "url": "https://www.fiscalia.gov.co/colombia/fiscal-general-de-la-nacion/resultados-de-la-jornada-anticorrupcion-realizada-en-meta/",
+      "nota": "Caso 1, fuente oficial: entre el 1 y el 20 de julio de 2017, imputación y medida de aseguramiento contra 24 personas (magistrados, jueces, empleados de juzgados, fiscales, CTI y otros). No abrió desde la nube el 30 nov: abrirla desde el navegador."
+    },
+    {
+      "titulo": "El Tiempo: «Magistrados aceptaron $ 3.000 millones de bandas del Meta»: Fiscalía (10 jul 2017)",
+      "url": "https://www.eltiempo.com/justicia/investigacion/fiscalia-les-imputa-cargos-a-tres-magistrados-del-tribunal-superior-de-villavicencio-por-corrupcion-107418",
+      "nota": "Caso 1. Imputación: concierto para delinquir, prevaricato y cohecho; no aceptaron cargos. Promesa de 3.000 millones según la Fiscalía y consignaciones a familiares. EN DEBATE: las fechas de los pagos no cuadran dentro de la misma nota."
+    },
+    {
+      "titulo": "El Tiempo: el escándalo de corrupción judicial que sacude al Meta (jul 2017)",
+      "url": "https://www.eltiempo.com/justicia/investigacion/escandalo-de-corrupcion-judicial-sacude-al-meta-104572",
+      "nota": "Caso 1. Operativo de las 24 capturas. Por leer completa."
+    },
+    {
+      "titulo": "La FM: capturan a 24 funcionarios judiciales en Meta (30 jun 2017)",
       "url": "https://www.lafm.com.co/judicial/capturan-a-24-funcionarios-judiciales-en-meta",
-      "nota": "Caso 1. OJO: la nota es del 30 de junio de 2017, no de 2026. 24 funcionarios y exfuncionarios (dos jueces, un exjuez, un médico de Medicina Legal, un asesor jurídico de la cárcel de Villavicencio, dos investigadores del CTI y un exfuncionario de la Fiscalía); presuntas maniobras para entorpecer procesos contra bandas criminales; operativo de la Dijín. Falta saber en qué terminó: condenas o absoluciones."
+      "nota": "Caso 1. Cargos de los capturados (dos jueces, un exjuez, un médico de Medicina Legal, un asesor jurídico de la cárcel, dos investigadores del CTI, un exfuncionario de la Fiscalía). Operativo de la Dijín."
     },
     {
-      "titulo": "El Tiempo: desarticulan red de funcionarios judiciales que filtraba expedientes",
+      "titulo": "Alcaldía de Bogotá: descubierta red de direccionamiento de procesos judiciales (29 dic 2025)",
+      "url": "https://bogota.gov.co/mi-ciudad/seguridad/capturados-integrantes-red-direccionamiento-procesos-judiciales-bogota",
+      "nota": "Caso 2, fuente oficial. Nueve capturados. Por leer completa."
+    },
+    {
+      "titulo": "El Tiempo: desarticulan red que cobraba hasta $1.000 millones por filtrar expedientes (29 dic 2025)",
       "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/desarticulan-red-de-funcionarios-judiciales-que-cobraba-hasta-1-000-millones-por-filtrar-expedientes-de-procesos-de-lavado-de-activos-3520513",
-      "nota": "Caso 2. Leída el 30 nov: publicada el 29 de diciembre de 2025. Nueve capturados (policías de la Dijín, agentes del CTI y exfuncionarios; no hay jueces); cobros de 400 a 1.000 millones a un ciudadano que cumplió condena en EE. UU. y a su familia; hechos de 2014, 2015, 2024 y 2025; lo descubrió un grupo de tareas especiales de la propia Fiscalía. Falta saber si hubo imputación y medida de aseguramiento."
+      "nota": "Caso 2. Capturas en Bogotá, Chiquinquirá, Pereira y Granada; cobros de 400 a 1.000 millones a un hombre que cumplió condena en EE. UU. y a su familia; hechos de 2014, 2015, 2024 y 2025; lo destapó un Grupo de Tareas Especiales de la Fiscalía; ocho delitos anunciados. FALTA: si hubo imputación, medida de aseguramiento y en qué va en 2026."
+    },
+    {
+      "titulo": "Infobae: Fiscalía detuvo a funcionarios de la Dijín y del CTI (29 dic 2025)",
+      "url": "https://www.infobae.com/colombia/2025/12/29/fiscalia-desarticulo-a-banda-que-cobraba-millonadas-por-hacerle-conejo-a-la-justicia-alterando-procesos-judiciales/",
+      "nota": "Caso 2. Detalle: memorias USB con documentos reservados, según la Fiscalía. Por leer completa."
+    },
+    {
+      "titulo": "Infobae: habló la jueza acusada (30 oct 2026)",
+      "url": "https://www.infobae.com/colombia/2026/10/30/hablo-jueza-acusada-de-recibir-un-soborno-de-1200-millones-para-liberar-a-un-neerlandes-pedido-en-extradicion-tenemos-un-deber/",
+      "nota": "Caso 3. Cronología según la Fiscalía: 4 de junio, presunta entrega de 600 millones; 5 de junio, foto de un formato de libertad; 13 de junio, hábeas corpus; 18 de junio, revocatoria. Imputación el 29 de octubre de 2026 por cohecho propio y falsedad ideológica; ninguno aceptó cargos. Incluye la defensa de la jueza: va en el guion."
+    },
+    {
+      "titulo": "Semana: así se pactó el soborno (28 oct 2026)",
+      "url": "https://www.semana.com/nacion/articulo/asi-se-pacto-el-soborno-para-que-una-jueza-dejara-libre-a-ciudadano-neerlandes-requerido-en-extradicion/202622/",
+      "nota": "Caso 3. Captura del neerlandés el 15 de febrero de 2026 por circular roja de Interpol, a pedido de Países Bajos. Por leer completa."
+    },
+    {
+      "titulo": "Semana: «Es una traición a la justicia»: Fiscalía pide cárcel (29 oct 2026)",
+      "url": "https://www.semana.com/nacion/articulo/es-una-traicion-a-la-justicia-fiscalia-pide-carcel-para-la-jueza-que-dejo-en-libertad-a-extraditable/202655/",
+      "nota": "Caso 3. Pruebas que cita la Fiscalía: audios, videos y registros de seguimiento. Capturas en Bogotá y Cota por la Dirección Antinarcóticos de la Policía."
+    },
+    {
+      "titulo": "Q’hubo Bogotá: medida de aseguramiento en cárcel para los tres (nov 2026)",
+      "url": "https://www.qhubobogota.com/judiciales/judicial-libera-extranjero-extradicio/",
+      "nota": "Caso 3, desenlace por ahora: un juez los envió a la cárcel. FALTA la fecha exacta de la decisión y una segunda fuente (Mundo Noticias la confirma)."
+    },
+    {
+      "titulo": "Infobae: él es «Baco» (31 oct 2026)",
+      "url": "https://www.infobae.com/colombia/2026/10/31/el-es-bako-el-neerlandes-requerido-por-narcotrafico-que-fue-liberado-por-una-jueza-de-bogota-habria-pagado-1200-millones/",
+      "nota": "Caso 3. Juzgado 77 Penal Municipal con Función de Control de Garantías de Bogotá; revocó el Juzgado 43 Penal del Circuito. Dos solicitudes anteriores habían sido rechazadas por otros despachos (lo dice otra nota: confirmar)."
+    },
+    {
+      "titulo": "Noticias RCN: jueza habría negociado $1.200 millones (29 oct 2026)",
+      "url": "https://www.noticiasrcn.com/colombia/jueza-habria-negociado-millonaria-suma-para-liberar-a-sujeto-pedido-en-extradicion-por-narcotrafico-1076573",
+      "nota": "Caso 3. Coincide en montos y fechas."
     }
   ],
   "enlaces": {},
@@ -125,6 +180,10 @@
     {
       "fecha": "2026-11-30",
       "texto": "Primera verificación: se leyeron tres de las cuatro fuentes. El caso de Meta resultó ser de 2017 y la red de expedientes, de diciembre de 2025; el ángulo se ajustó a una línea de tiempo 2017-2026. Faltan los comunicados oficiales de la Fiscalía y el desenlace de los dos casos antiguos."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Investigación a fondo: el caso de Meta sí tiene final documentado (condena de tres exmagistrados, confirmada por la Corte Suprema el 11 de mayo de 2026). El caso de 2026 ya tiene imputación y cárcel para los tres. Pendientes de verificación anotados en el paso 2. EN DEBATE: la grafía del nombre de la jueza varía entre medios (Miryam, Miryan, Myriam) y las fechas de los pagos de 2017 no cuadran en El Tiempo."
     }
   ],
   "contexto": "Quinto video. Casos en curso: todas las personas son presuntas responsables hasta que haya sentencia; no se usan nombres de capturados sin fuente oficial y sus caras van difuminadas. Material real: comunicados y videos oficiales de la Fiscalía. Revisar el estado de cada proceso el día antes de grabar la voz. Corrección del 30 de noviembre: solo el caso del hábeas corpus es de 2026; el de Meta es de 2017 y el de la red de expedientes, de diciembre de 2025. El video los cuenta como una línea de tiempo y debe decir en qué terminó cada proceso."
