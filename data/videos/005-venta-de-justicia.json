@@ -35,10 +35,10 @@
       "nota": "Tabla de 52 datos: confirmados con documento oficial o dos fuentes; en debate con su atribución (los 100 millones de la tutela, 3.000 o 2.000 millones, 13 o 14 de junio y cuatro datos de una sola fuente). Corregidas dos cifras frente a lo publicado. Revisar el estado de los procesos el día antes de grabar."
     },
     "5": {
-      "estado": "espera",
+      "estado": "hecho",
       "plan": "2026-12-07",
-      "real": null,
-      "nota": "Guion v1 con el gancho ajustado el 30 de noviembre por pedido del creador: después de la interceptación real, la voz dice «Soy Draco Fénix, y esto no es un top: son tres casos…» y el título del video. 2.006 palabras de voz, unos 15 minutos. Espera la aprobación del creador."
+      "real": "2026-11-30",
+      "nota": "Guion v1 aprobado por el creador el 30 de noviembre a las 5:27 a. m., tal como está, con el gancho «Soy Draco Fénix, y esto no es un top…» y el título. 2.006 palabras de voz, unos 15 minutos."
     },
     "6": {
       "estado": "pendiente",
@@ -53,10 +53,10 @@
       "nota": ""
     },
     "8": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-10",
       "real": null,
-      "nota": ""
+      "nota": "Copia de voz lista en cinco secciones (unos 12.200 caracteres). La grabación con ElevenLabs espera el visto bueno del creador."
     },
     "9": {
       "estado": "pendiente",
@@ -258,6 +258,10 @@
     {
       "fecha": "2026-11-30",
       "texto": "Investigación, evidencias y verificación cerradas (aprobación automática del creador). Hallazgo: la Fiscalía publicó la interceptación telefónica y la videollamada del caso del hábeas corpus; abren el video. Guion v1 entregado para aprobar. No se descargaron videos de YouTube con marca de un medio: quedan listados para que el creador decida."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Guion aprobado por el creador. Copia limpia para la voz lista en 03_Voz (cinco secciones). Antes de grabar: oír la interceptación y revisar en qué va cada proceso."
     }
   ],
   "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."
