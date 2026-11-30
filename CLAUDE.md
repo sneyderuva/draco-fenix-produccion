@@ -91,6 +91,10 @@ Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves
 
 - Nada de swoosh ni whoosh: suenan burlescos y le quitan seriedad al video (decisión del creador del 26 de noviembre de 2026). Las entradas y las transiciones suenan a papel: pasar hoja, papel que se desliza o acetato. La cortinilla v3 ya va así.
 
+## Doblaje automático de YouTube
+
+Decisión del creador del 29 de noviembre de 2026: doblaje automático activado en todos los videos (Configuración → Canal → Configuración avanzada → «Permitir el doblaje automático»), sin revisión manual antes de publicar. YouTube genera la pista en inglés (y las demás que ofrezca para el español) y la muestra según el idioma del espectador. La pista propia en inglés con ElevenLabs y la miniatura por idioma quedan como opción, solo si el creador las pide.
+
 ## Instagram (@dracofenix_)
 
 Perfil de creador («Creador(a) digital») configurado el 25 de noviembre de 2026: nombre «Draco Fénix», la misma foto del canal de YouTube y la presentación «Crimen real contado desde la investigación. Videos completos en YouTube ↓». El enlace a YouTube solo se agrega desde la app del celular.

@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-07",
       "real": null,
-      "nota": "Cuatro Shorts programados en YouTube a las 12:00 p. m. (Bogotá): martes 8 (lXiD-c0AssE), miércoles 9 (btJnt_yu3KI), viernes 11 (Ao9vpGGy1hw) y sábado 12 de diciembre (BZ_8TnJVwyw); sus descripciones ya llevan el enlace del video completo (youtu.be/KRAyAXKNpSU). Los mismos cuatro están programados en Instagram y en Facebook para esas fechas (verificado en Meta Business Suite el 29 de noviembre). TikTok quedó programado con vidIQ el 28, pero no se pudo verificar el 29: el conector de vidIQ quedó en otra cuenta. Pendiente: «Video relacionado» cuando el video salga el domingo 6 (recordatorio a las 6:10 p. m.) y la aprobación del carrusel de 6 imágenes"
+      "nota": "Carrusel de Instagram (6 láminas) aprobado y programado en Meta Business Suite para el domingo 6 de diciembre a las 6:30 p. m. Falta el video relacionado de los Shorts (desde el 6 de diciembre) y verificar TikTok."
     },
     "13": {
       "estado": "pendiente",
@@ -302,6 +302,10 @@
     {
       "fecha": "2026-11-29",
       "texto": "29 nov, 9:45 p. m.: subtítulos publicados y pantalla final guardada en el video 3."
+    },
+    {
+      "fecha": "2026-11-29",
+      "texto": "Carrusel del video 3 aprobado por el creador y programado en Instagram (6 de diciembre, 6:30 p. m.)."
     }
   ],
   "contexto": "Tercer video del canal y primero fuera de Colombia. El caso sigue abierto (juicio en México y extradición pedida por EE. UU.), así que el video lleva fecha de corte."
