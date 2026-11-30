@@ -74,7 +74,7 @@
       "estado": "en_curso",
       "plan": "2026-11-29",
       "real": null,
-      "nota": "Subido y programado el 29 de noviembre: público el jueves 10 de diciembre a las 6:00 p. m. (Bogotá), sin estreno (youtu.be/sQLUVHSI3xU), con el corte v2. Título elegido, descripción con créditos del material real, prueba A/B de miniaturas C, P y F, etiquetas, español (Latinoamérica), Noticias y política, no es para niños y uso de IA declarado. Verificaciones de YouTube sin problemas. Falta: el cierre del video anuncia Pozzetto para el viernes 4 (ya habrá salido), subtítulos (.srt), pantalla final y comentario fijado"
+      "nota": "Subido y programado el 29 de noviembre: público el jueves 10 de diciembre a las 6:00 p. m. (Bogotá), sin estreno (youtu.be/sQLUVHSI3xU), con el corte v2. Decisión del creador (29 nov): el video queda así, sin corte v3; el cierre conserva el anuncio de Pozzetto para el viernes 4 y la descripción ya dice que ese expediente está abierto. Falta: subtítulos (.srt), pantalla final y comentario fijado"
     },
     "12": {
       "estado": "pendiente",
@@ -434,6 +434,10 @@
     {
       "fecha": "2026-11-29",
       "texto": "29 nov, 8:50 p. m.: el creador subió el video 4 v2 y confirmó la fecha del 10 de diciembre; se configuró y programó en YouTube Studio."
+    },
+    {
+      "fecha": "2026-11-29",
+      "texto": "29 nov, 9:21 p. m.: el creador decidió dejar el video 4 como está."
     }
   ],
   "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla."
