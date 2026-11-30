@@ -66,6 +66,10 @@ Meta a corto plazo del creador (24 de noviembre de 2026): monetizar pronto, con 
 - Título, miniatura y primeros segundos: tensión sí, imagen o palabra gráfica no.
 - El asesino nunca es el héroe: la protagonista es la investigación.
 
+## Gancho (dirección del creador del 30 de noviembre de 2026, desde el video 5)
+
+Después de la entrada con material real, la voz dice quién habla, qué formato es y el título del video, para que la serie se recuerde: «Soy Draco Fénix, y esto no es un top: son tres casos…» y, al final del gancho, «Esto es «<título del video>»». Luego sigue la frase del canal y «Abramos el expediente, detective».
+
 ## Calendario de publicación
 
 Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves y domingo a las 6:00 p. m. (Bogotá), desde el domingo 29 de noviembre de 2026. Única excepción: Pozzetto sale el viernes 4 de diciembre de 2026, el día de los 40 años de la masacre, en lugar del jueves 3.
