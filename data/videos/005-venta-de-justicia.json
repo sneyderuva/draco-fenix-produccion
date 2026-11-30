@@ -1,10 +1,10 @@
 {
   "id": "005-venta-de-justicia",
   "numero": 5,
-  "caso": "Los que vendían la justicia (2026)",
+  "caso": "Los que vendían la justicia (2017-2026)",
   "titulo_trabajo": "Los que vendían la justicia: tres redes dentro de los juzgados",
   "titulo_nota": "Provisional. Falta calificarlo en vidIQ y que el creador lo apruebe.",
-  "angulo": "Tres investigaciones recientes de la Fiscalía dentro de la propia Rama Judicial: el presunto pago de 1.200 millones de pesos por un hábeas corpus para un pedido en extradición, las 24 capturas de funcionarios y exfuncionarios judiciales en Meta y la red que filtraba expedientes reservados. Cómo operaba cada una, según la Fiscalía, y cómo las descubrieron.",
+  "angulo": "Tres investigaciones de la Fiscalía por presunta venta de decisiones e información judicial, en tres momentos: las 24 capturas de funcionarios y exfuncionarios judiciales en Meta (2017), la red de policías judiciales y agentes del CTI que cobraba por filtrar expedientes (capturas de diciembre de 2025) y el presunto pago de 1.200 millones de pesos por un hábeas corpus para un pedido en extradición (octubre de 2026). Cómo operaba cada una, según la Fiscalía, cómo las descubrieron y en qué terminó cada proceso.",
   "duracion_objetivo_min": 15,
   "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
   "demanda": "Pendiente de medir.",
@@ -93,22 +93,22 @@
     {
       "titulo": "Noticias RCN: jueza habría negociado $1.200 millones para liberar a un pedido en extradición",
       "url": "https://www.noticiasrcn.com/colombia/jueza-habria-negociado-millonaria-suma-para-liberar-a-sujeto-pedido-en-extradicion-por-narcotrafico-1076573",
-      "nota": "Caso 1. Fuente de partida; falta el comunicado de la Fiscalía."
+      "nota": "Caso 3 (octubre de 2026). Leída el 30 nov: publicada el 29 de octubre de 2026; jueza de garantías, servidor judicial de reparto y abogada capturados; hábeas corpus del 13 de junio, revocado a los tres días; 1.200 millones pactados y 600 presuntamente entregados. No dice ciudad, juzgado ni delitos: falta el comunicado de la Fiscalía."
     },
     {
       "titulo": "Diario del Sur: capturan a jueza, abogada y funcionario judicial por presunto soborno",
       "url": "https://diariodelsur.com.co/noticias/capturan-a-jueza-abogada-y-funcionario-judicial-por-presunto-soborno-de-1-200-millones",
-      "nota": "Caso 1. Dice que el hábeas corpus se concedió el 13 de junio de 2026. Por verificar."
+      "nota": "Caso 3. Coincide con RCN en monto y fecha del hábeas corpus (13 de junio de 2026). Por leer completo."
     },
     {
       "titulo": "La FM: capturan a 24 funcionarios judiciales en Meta",
       "url": "https://www.lafm.com.co/judicial/capturan-a-24-funcionarios-judiciales-en-meta",
-      "nota": "Caso 2. Falta la fecha exacta y el comunicado oficial."
+      "nota": "Caso 1. OJO: la nota es del 30 de junio de 2017, no de 2026. 24 funcionarios y exfuncionarios (dos jueces, un exjuez, un médico de Medicina Legal, un asesor jurídico de la cárcel de Villavicencio, dos investigadores del CTI y un exfuncionario de la Fiscalía); presuntas maniobras para entorpecer procesos contra bandas criminales; operativo de la Dijín. Falta saber en qué terminó: condenas o absoluciones."
     },
     {
       "titulo": "El Tiempo: desarticulan red de funcionarios judiciales que filtraba expedientes",
       "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/desarticulan-red-de-funcionarios-judiciales-que-cobraba-hasta-1-000-millones-por-filtrar-expedientes-de-procesos-de-lavado-de-activos-3520513",
-      "nota": "Caso 3. Por leer completo y fechar."
+      "nota": "Caso 2. Leída el 30 nov: publicada el 29 de diciembre de 2025. Nueve capturados (policías de la Dijín, agentes del CTI y exfuncionarios; no hay jueces); cobros de 400 a 1.000 millones a un ciudadano que cumplió condena en EE. UU. y a su familia; hechos de 2014, 2015, 2024 y 2025; lo descubrió un grupo de tareas especiales de la propia Fiscalía. Falta saber si hubo imputación y medida de aseguramiento."
     }
   ],
   "enlaces": {},
@@ -121,7 +121,11 @@
     {
       "fecha": "2026-11-30",
       "texto": "El creador pidió empezar por este: pasa a ser el video 5 (domingo 13 de diciembre)."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Primera verificación: se leyeron tres de las cuatro fuentes. El caso de Meta resultó ser de 2017 y la red de expedientes, de diciembre de 2025; el ángulo se ajustó a una línea de tiempo 2017-2026. Faltan los comunicados oficiales de la Fiscalía y el desenlace de los dos casos antiguos."
     }
   ],
-  "contexto": "Quinto video. Casos en curso: todas las personas son presuntas responsables hasta que haya sentencia; no se usan nombres de capturados sin fuente oficial y sus caras van difuminadas. Material real: comunicados y videos oficiales de la Fiscalía. Revisar el estado de cada proceso el día antes de grabar la voz."
+  "contexto": "Quinto video. Casos en curso: todas las personas son presuntas responsables hasta que haya sentencia; no se usan nombres de capturados sin fuente oficial y sus caras van difuminadas. Material real: comunicados y videos oficiales de la Fiscalía. Revisar el estado de cada proceso el día antes de grabar la voz. Corrección del 30 de noviembre: solo el caso del hábeas corpus es de 2026; el de Meta es de 2017 y el de la red de expedientes, de diciembre de 2025. El video los cuenta como una línea de tiempo y debe decir en qué terminó cada proceso."
 }
