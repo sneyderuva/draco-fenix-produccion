@@ -41,10 +41,10 @@
       "nota": "Guion v1 aprobado por el creador el 30 de noviembre a las 5:27 a. m., tal como está, con el gancho «Soy Draco Fénix, y esto no es un top…» y el título. 2.006 palabras de voz, unos 15 minutos."
     },
     "6": {
-      "estado": "espera",
+      "estado": "hecho",
       "plan": "2026-12-08",
-      "real": null,
-      "nota": "Título elegido con vidIQ: «Los que vendían la justicia: 3 casos de corrupción judicial en Colombia» (88). Miniaturas ajustadas según vidIQ y con la bandera de Colombia (fotos reales de Wikimedia Commons, CC BY 2.0): C2 «CONDENADOS… Y EN SU CASA» 82 (antes 67), A2 «POR UNA ABSOLUCIÓN» con el monto de la sentencia 81 (antes 48) y B2 «¿CUÁNTO CUESTA UN JUEZ?» 65 (antes 63). Prueba A/B de título + miniatura en tres versiones (09_Publicacion/prueba_ab_video5.txt). Falta el visto bueno del creador y configurarla al subir el video."
+      "real": "2026-11-30",
+      "nota": "Aprobado por el creador el 30 de noviembre a la 1:36 p. m.: prueba A/B de YouTube de título y miniatura en tres versiones. V1 (predeterminada): «Los que vendían la justicia: 3 casos de corrupción judicial en Colombia» (vidIQ 88) con la miniatura C2 «CONDENADOS… Y EN SU CASA» (82). V2: «…: 3 casos reales de corrupción judicial en Colombia» (87) con A2 «POR UNA ABSOLUCIÓN» (81). V3: «… | Jueces corruptos en Colombia» (84) con B2 «¿CUÁNTO CUESTA UN JUEZ?» (65). Las tres miniaturas llevan la bandera de Colombia (fotos de Wikimedia Commons, CC BY 2.0). Archivos en 08_Miniatura y 09_Publicacion."
     },
     "7": {
       "estado": "hecho",
@@ -290,6 +290,10 @@
     {
       "fecha": "2026-11-30",
       "texto": "30 nov, 1:20 p. m.: título elegido con vidIQ (88/100) y miniaturas ajustadas con la bandera de Colombia para la prueba A/B de YouTube (título + miniatura, tres versiones). El proyecto de Filmora está completo en el PC; el creador lo abre para exportar en calidad completa."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "30 nov, 1:36 p. m.: el creador aprobó la prueba A/B de título y miniatura (tres versiones) y pidió subir el video. Exportación en 1440p desde Filmora en curso; la ventana de subida de YouTube Studio quedó abierta en Chrome."
     }
   ],
   "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."
