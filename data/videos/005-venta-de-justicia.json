@@ -2,8 +2,8 @@
   "id": "005-venta-de-justicia",
   "numero": 5,
   "caso": "Los que vendían la justicia (2017-2026)",
-  "titulo_trabajo": "Los que vendían la justicia: del tribunal de Villavicencio a la jueza del hábeas corpus",
-  "titulo_nota": "Provisional. Falta calificarlo en vidIQ y que el creador lo apruebe.",
+  "titulo_trabajo": "Los que vendían la justicia: 3 casos de corrupción judicial en Colombia",
+  "titulo_nota": "Elegido con vidIQ el 30 de noviembre (88/100). Va en la prueba A/B de YouTube con «…: 3 casos reales de corrupción judicial en Colombia» (87) y «… | Jueces corruptos en Colombia» (84).",
   "angulo": "Tres expedientes de venta de decisiones e información judicial, en línea de tiempo. 1) Villavicencio, 2017: 24 funcionarios y exfuncionarios judiciales capturados y tres magistrados del Tribunal Superior, condenados en 2025 por la Corte Suprema y con condena confirmada en mayo de 2026. 2) Diciembre de 2025: nueve capturados, entre policías de la Dijín, agentes del CTI y exfuncionarios, por cobrar entre 400 y 1.000 millones para filtrar expedientes y frenar decisiones. 3) Bogotá, 2026: la jueza de garantías, el funcionario de reparto y la abogada enviados a la cárcel por el presunto pago de 1.200 millones para liberar con un hábeas corpus a un neerlandés pedido en extradición. En cada caso: cómo operaba, cómo lo descubrieron y en qué terminó.",
   "duracion_objetivo_min": 15,
   "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
@@ -41,10 +41,10 @@
       "nota": "Guion v1 aprobado por el creador el 30 de noviembre a las 5:27 a. m., tal como está, con el gancho «Soy Draco Fénix, y esto no es un top…» y el título. 2.006 palabras de voz, unos 15 minutos."
     },
     "6": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-08",
       "real": null,
-      "nota": ""
+      "nota": "Título elegido con vidIQ: «Los que vendían la justicia: 3 casos de corrupción judicial en Colombia» (88). Miniaturas ajustadas según vidIQ y con la bandera de Colombia (fotos reales de Wikimedia Commons, CC BY 2.0): C2 «CONDENADOS… Y EN SU CASA» 82 (antes 67), A2 «POR UNA ABSOLUCIÓN» con el monto de la sentencia 81 (antes 48) y B2 «¿CUÁNTO CUESTA UN JUEZ?» 65 (antes 63). Prueba A/B de título + miniatura en tres versiones (09_Publicacion/prueba_ab_video5.txt). Falta el visto bueno del creador y configurarla al subir el video."
     },
     "7": {
       "estado": "hecho",
@@ -286,6 +286,10 @@
     {
       "fecha": "2026-11-30",
       "texto": "30 nov, 12:23 p. m.: el creador aprobó el corte v1 del video 5 sin cambiar las animaciones y pidió montarlo en Filmora para exportarlo en calidad completa y subirlo."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "30 nov, 1:20 p. m.: título elegido con vidIQ (88/100) y miniaturas ajustadas con la bandera de Colombia para la prueba A/B de YouTube (título + miniatura, tres versiones). El proyecto de Filmora está completo en el PC; el creador lo abre para exportar en calidad completa."
     }
   ],
   "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."
