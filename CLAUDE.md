@@ -90,6 +90,9 @@ Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves
 - Modelo Eleven v4 y voz «David - Deep, Attractive, Mysterious», con los mismos ajustes del piloto.
 - El guion de voz va sin códigos: cada sección se copia completa y sale en un solo audio. Las etiquetas de emoción van en inglés y entre corchetes.
 - La base es [serious] y [thoughtful]. [hushed] se usa muy pocas veces, solo en un momento puntual, y [whispers] no se usa.
+- Cuenta: desde el 30 de noviembre de 2026 Claude está conectado a una cuenta nueva de ElevenLabs con plan Creator (121.089 créditos al mes; se renueva el día 30). Los lienzos de los videos 3 y 4 y del gancho y el expediente 1 del video 5 quedaron en la cuenta anterior, que Claude ya no ve.
+- Cada carácter cuesta un crédito, etiquetas incluidas. Se graba una toma por sección; los parches, con dos tomas.
+- Cada audio se revisa palabra por palabra contra el guion con dos transcriptores. Lo que suena mal se corrige con un parche empalmado en las pausas, y el original queda en 99_Archivo_de_trabajo/voz_partes.
 
 ## Efectos de sonido
 
