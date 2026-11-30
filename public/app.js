@@ -34,8 +34,13 @@ function barra(valor, meta, etiqueta) {
 
 function sello(v) {
   const f = v.fecha_publicacion_plan, hoy = hoyIso();
+  if (v.publicado_el) return `<span class="sello publicado">Publicado el ${fmtFecha(v.publicado_el)}</span>`;
   if (!f) return '<span class="sello sin-fecha">Sin fecha</span>';
-  if (f === hoy) return '<span class="sello hoy">Sale hoy</span>';
+  if (f === hoy) {
+    // Los videos salen a las 6:00 p. m. de Bogotá: después de esa hora ya no «sale hoy», ya salió.
+    const hora = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Bogota', hour: '2-digit', hour12: false }).format(new Date()));
+    return hora >= 18 ? '<span class="sello publicado">Publicado hoy</span>' : '<span class="sello hoy">Sale hoy, 6:00 p. m.</span>';
+  }
   return f < hoy ? `<span class="sello publicado">Publicado el ${fmtFecha(f)}</span>` : `<span class="sello">Sale el ${fmtFecha(f)}</span>`;
 }
 
