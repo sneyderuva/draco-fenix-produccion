@@ -84,6 +84,7 @@ Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves
 - Los cortes verticales de cada video van en su carpeta 10_Shorts_y_Reels.
 - Copias al PC: los videos e imágenes viajan dentro de paquetes .tar.gz (enviados sueltos, los MP4 llegan alterados) y se verifican con md5 al desempacar. Los paquetes y partes temporales quedan en `_to_delete` de la carpeta del video hasta que el creador los borre.
 - Cada video lleva su proyecto de Filmora en 06_Edicion_Filmora (planos en orden en Video 1; voz, música y efectos en tres pistas de audio), además del MP4 exportado en 07_Exportados.
+- En el proyecto de Filmora las tres pistas de audio van a 0 dB: la plantilla traía un efecto de volumen de −20,9 dB y la exportación del video 5 salió a −35 LUFS. Ninguna exportación se sube sin revisarla: sonido a −14 LUFS y la imagen comparada con el corte aprobado (`verificar.py` en el PC). Filmora solo entrega el archivo al terminar de exportar; en 4K, el video 5 tardó cerca de tres horas.
 
 ## Voz (ElevenLabs)
 
