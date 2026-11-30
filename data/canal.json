@@ -6,10 +6,10 @@
   "metricas": {
     "suscriptores": 0,
     "horas_reproduccion": 0,
-    "videos_publicados": 0,
-    "videos_90_dias": 0,
+    "videos_publicados": 1,
+    "videos_90_dias": 1,
     "vistas_shorts_90_dias": 1,
-    "actualizado": "2026-11-19",
+    "actualizado": "2026-11-29",
     "fuente": "YouTube Studio, requisitos del Programa de Socios"
   },
   "meta_corto_plazo": {
@@ -58,19 +58,19 @@
       },
       {
         "fecha": "2026-11-29",
-        "texto": "Video 4: las 7 peores tomas de rehenes de Colombia (adelantado por el creador; el video 2 queda de respaldo)"
+        "texto": "Video 2 publicado: los 7 asesinos más peligrosos de Colombia (salió a las 6:00 p. m.; el video 4 pasó al 10 de diciembre)"
       },
       {
         "fecha": "2026-12-04",
-        "texto": "Video 1 publicado: caso Pozzetto, 40 años (excepción: viernes)"
+        "texto": "Video 1: caso Pozzetto, 40 años (excepción: viernes, 6:00 p. m.); programado"
       },
       {
         "fecha": "2026-12-06",
-        "texto": "Video 3: El Chapo Isidro (domingo, 6:00 p. m.); tres videos en 90 días, requisito del nivel 1"
+        "texto": "Video 3: El Chapo Isidro (domingo, 6:00 p. m.); programado. Tres videos en 90 días, requisito del nivel 1"
       },
       {
         "fecha": "2026-12-10",
-        "texto": "Video 2: los 7 asesinos más peligrosos de Colombia (nueva fecha por confirmar con el creador)"
+        "texto": "Video 4: las 7 peores tomas de rehenes de Colombia (jueves, 6:00 p. m.); programado con el corte v2"
       },
       {
         "fecha": "2026-12-13",

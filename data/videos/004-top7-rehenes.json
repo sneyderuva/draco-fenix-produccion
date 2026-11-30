@@ -8,7 +8,7 @@
   "duracion_objetivo_min": 11,
   "formato": "Top 7 en cuenta regresiva, del 7 al 1: gancho de 1 minuto, casos de 1 min 10 s a 1 min 40 s con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre de 1 minuto; voz con documentos, prensa de la época, material real con rótulo y material de apoyo.",
   "demanda": "«rehenes»: unas 268.600 búsquedas al mes, +240 % (vidIQ, 28 nov 2026). YouTube, 28 nov: los 10 primeros resultados de «tomas de rehenes en colombia» y de «peores secuestros de colombia» suman 1,8 millones de vistas cada uno (los más vistos, noticieros del caso de Cartagena); «toma del palacio de justicia», 3,9 millones, con un video de un canal narrativo en 1,4 millones.",
-  "fecha_publicacion_plan": "2026-11-29",
+  "fecha_publicacion_plan": "2026-12-10",
   "pasos": {
     "1": {
       "estado": "hecho",
@@ -376,7 +376,9 @@
       "nota": "Demanda. 10 primeros resultados: 3,9 millones de vistas; un canal narrativo, en 1,4 millones."
     }
   ],
-  "enlaces": {},
+  "enlaces": {
+    "youtube": "https://youtu.be/sQLUVHSI3xU"
+  },
   "metricas": null,
   "bitacora": [
     {
