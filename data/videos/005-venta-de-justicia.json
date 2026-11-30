@@ -47,10 +47,10 @@
       "nota": ""
     },
     "7": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-09",
       "real": null,
-      "nota": ""
+      "nota": "Insumos listos para aprobar en 04_Material_de_apoyo: 50 clips de Canva Pro sin repetir, uno por frase (también en el diseño de Canva del creador, una página por clip); 21 efectos nuevos de Mixkit y 9 pistas de Kevin MacLeod (CC BY 4.0) con sus fuentes; plan de sonido por bloque y por clip, y lista de gráficos por hacer. Los gráficos se dibujan cuando esté la voz, porque van al tiempo de cada frase. No se encontró foto con licencia libre del complejo de Paloquemao ni del Tribunal de Villavicencio. Espera el visto bueno del creador."
     },
     "8": {
       "estado": "espera",
@@ -262,6 +262,10 @@
     {
       "fecha": "2026-11-30",
       "texto": "Guion aprobado por el creador. Copia limpia para la voz lista en 03_Voz (cinco secciones). Antes de grabar: oír la interceptación y revisar en qué va cada proceso."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Video 5, insumos: 50 clips de Canva Pro sin repetir, 21 efectos y 9 pistas de música con sus fuentes, plan de sonido y lista de gráficos. Queda a la espera del visto bueno del creador."
     }
   ],
   "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."
