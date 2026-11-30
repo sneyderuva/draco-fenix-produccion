@@ -91,6 +91,10 @@ Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves
 
 - Nada de swoosh ni whoosh: suenan burlescos y le quitan seriedad al video (decisión del creador del 26 de noviembre de 2026). Las entradas y las transiciones suenan a papel: pasar hoja, papel que se desliza o acetato. La cortinilla v3 ya va así.
 
+## Miniaturas (dirección del creador del 30 de noviembre de 2026, pendiente de desarrollar)
+
+El creador quiere miniaturas más artísticas y menos «plantilla», con la referencia de DrossRotzank: letras raras, una fuente distinta por video, filtros extraños (VHS, ruido, cámara de seguridad, negativo, glitch) y composición creativa. Es una referencia de estilo, no para copiar sus miniaturas. Se mantiene lo del canal: fotos reales del caso con su crédito, nada de caras inventadas por IA, nada gráfico y el texto corto. Las fotos reales de baja resolución (FBI 556 px, Defensa 481 px) encajan con ese tratamiento, porque el filtro disimula la falta de nitidez. Pendiente: proponer dos o tres pruebas de estilo sobre un video ya hecho antes de aplicarlo.
+
 ## Doblaje automático de YouTube
 
 Decisión del creador del 29 de noviembre de 2026: doblaje automático activado en todos los videos (Configuración → Canal → Configuración avanzada → «Permitir el doblaje automático»), sin revisión manual antes de publicar. YouTube genera la pista en inglés (y las demás que ofrezca para el español) y la muestra según el idioma del espectador. La pista propia en inglés con ElevenLabs y la miniatura por idioma quedan como opción, solo si el creador las pide.
