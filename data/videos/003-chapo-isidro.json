@@ -71,10 +71,10 @@
       "nota": "Versión 2 con la audiencia: 07_Exportados/video3_chapo_isidro_v2.mp4 (18:51, 1080p, −14,0 LUFS) y proyecto chapo_isidro_v2.wfp en 06_Edicion_Filmora. La v1 pasó a 99_Archivo_de_trabajo"
     },
     "11": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-06",
-      "real": null,
-      "nota": "Subido y programado el 29 de noviembre: público el domingo 6 de diciembre a las 6:00 p. m. (Bogotá), sin estreno (youtu.be/KRAyAXKNpSU). Título, descripción v2, prueba A/B de miniaturas A, B y C, etiquetas, español (Latinoamérica), Noticias y política, no es para niños y uso de IA declarado. Verificaciones de YouTube sin problemas. Falta: subtítulos (.srt), pantalla final y comentario fijado al publicarse"
+      "real": "2026-11-29",
+      "nota": "Programado: público el domingo 6 de diciembre a las 6:00 p. m. (Bogotá), sin estreno (youtu.be/KRAyAXKNpSU). Título, descripción v2, prueba A/B de miniaturas A, B y C, etiquetas y ajustes puestos. Subtítulos en español publicados (el .srt con sus tiempos) y pantalla final guardada (un video sugerido y botón de suscripción, últimos 20 s). Falta solo el comentario fijado, cuando sea público"
     },
     "12": {
       "estado": "en_curso",
@@ -297,6 +297,10 @@
     {
       "fecha": "2026-11-29",
       "texto": "29 nov: el creador subió el video 3 v2 y se configuró y programó en YouTube Studio."
+    },
+    {
+      "fecha": "2026-11-29",
+      "texto": "29 nov, 9:45 p. m.: subtítulos publicados y pantalla final guardada en el video 3."
     }
   ],
   "contexto": "Tercer video del canal y primero fuera de Colombia. El caso sigue abierto (juicio en México y extradición pedida por EE. UU.), así que el video lleva fecha de corte."
