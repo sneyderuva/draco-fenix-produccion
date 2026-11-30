@@ -1,6 +1,6 @@
 {
-  "id": "005-atentado-das",
-  "numero": 5,
+  "id": "006-atentado-das",
+  "numero": 6,
   "caso": "El atentado al DAS (1989)",
   "titulo_trabajo": "El atentado al DAS: 500 kilos de dinamita y el general que era el blanco",
   "titulo_nota": "Provisional. Falta calificarlo en vidIQ y que el creador lo apruebe.",
@@ -8,7 +8,7 @@
   "duracion_objetivo_min": 15,
   "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
   "demanda": "Pendiente de medir.",
-  "fecha_publicacion_plan": "2026-12-13",
+  "fecha_publicacion_plan": "2026-12-17",
   "pasos": {
     "1": {
       "estado": "hecho",
@@ -18,73 +18,73 @@
     },
     "2": {
       "estado": "pendiente",
-      "plan": "2026-12-04",
+      "plan": "2026-12-08",
       "real": null,
       "nota": ""
     },
     "3": {
       "estado": "pendiente",
-      "plan": "2026-12-05",
+      "plan": "2026-12-09",
       "real": null,
       "nota": ""
     },
     "4": {
       "estado": "pendiente",
-      "plan": "2026-12-06",
+      "plan": "2026-12-10",
       "real": null,
       "nota": ""
     },
     "5": {
       "estado": "pendiente",
-      "plan": "2026-12-07",
+      "plan": "2026-12-11",
       "real": null,
       "nota": ""
     },
     "6": {
       "estado": "pendiente",
-      "plan": "2026-12-08",
+      "plan": "2026-12-12",
       "real": null,
       "nota": ""
     },
     "7": {
       "estado": "pendiente",
-      "plan": "2026-12-09",
+      "plan": "2026-12-13",
       "real": null,
       "nota": ""
     },
     "8": {
       "estado": "pendiente",
-      "plan": "2026-12-10",
+      "plan": "2026-12-14",
       "real": null,
       "nota": ""
     },
     "9": {
       "estado": "pendiente",
-      "plan": "2026-12-11",
+      "plan": "2026-12-15",
       "real": null,
       "nota": ""
     },
     "10": {
       "estado": "pendiente",
-      "plan": "2026-12-12",
+      "plan": "2026-12-16",
       "real": null,
       "nota": ""
     },
     "11": {
       "estado": "pendiente",
-      "plan": "2026-12-12",
+      "plan": "2026-12-16",
       "real": null,
       "nota": ""
     },
     "12": {
       "estado": "pendiente",
-      "plan": "2026-12-13",
+      "plan": "2026-12-17",
       "real": null,
       "nota": ""
     },
     "13": {
       "estado": "pendiente",
-      "plan": "2026-12-20",
+      "plan": "2026-12-24",
       "real": null,
       "nota": ""
     }
@@ -112,7 +112,11 @@
     {
       "fecha": "2026-11-30",
       "texto": "Tema elegido por el creador. Fuentes de partida anotadas; falta abrir y verificar cada una antes del guion."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Pasa a ser el video 6 (jueves 17 de diciembre), porque el creador pidió empezar por «Los que vendían la justicia»."
     }
   ],
-  "contexto": "Quinto video. Caso cerrado y con mucho archivo real; el aniversario (6 de diciembre) cae una semana antes del estreno. Hay víctimas civiles: solo el hecho y la cifra, nada de cuerpos ni heridas en pantalla. Verificar en fuentes judiciales lo que diga la prensa sobre Maza Márquez y sobre los condenados."
+  "contexto": "Sexto video. Caso cerrado y con mucho archivo real; el aniversario (6 de diciembre) cae once días antes del estreno. Hay víctimas civiles: solo el hecho y la cifra, nada de cuerpos ni heridas en pantalla. Verificar en fuentes judiciales lo que diga la prensa sobre Maza Márquez y sobre los condenados."
 }
