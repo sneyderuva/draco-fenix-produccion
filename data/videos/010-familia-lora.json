@@ -1,0 +1,108 @@
+{
+  "id": "010-familia-lora",
+  "numero": 10,
+  "caso": "La masacre de la familia Lora (2024)",
+  "titulo_trabajo": "La masacre de la familia Lora: iban por otra persona",
+  "titulo_nota": "Provisional. Falta calificarlo en vidIQ y que el creador lo apruebe.",
+  "angulo": "Aguachica, Cesar, 29 de diciembre de 2024. Según la Fiscalía, el plan apuntaba a otra mujer y los sicarios terminaron matando a la familia Lora. El expediente reconstruye el error, la reunión previa de los capturados y lo que la investigación ha probado dos años después.",
+  "duracion_objetivo_min": 15,
+  "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+  "demanda": "Pendiente de medir.",
+  "fecha_publicacion_plan": "2026-12-31",
+  "pasos": {
+    "1": {
+      "estado": "hecho",
+      "plan": "2026-11-30",
+      "real": "2026-11-30",
+      "nota": "Tema elegido por el creador el 30 de noviembre de 2026, a partir de una primera búsqueda. Título de trabajo provisional."
+    },
+    "2": {
+      "estado": "pendiente",
+      "plan": "2026-12-22",
+      "real": null,
+      "nota": ""
+    },
+    "3": {
+      "estado": "pendiente",
+      "plan": "2026-12-23",
+      "real": null,
+      "nota": ""
+    },
+    "4": {
+      "estado": "pendiente",
+      "plan": "2026-12-24",
+      "real": null,
+      "nota": ""
+    },
+    "5": {
+      "estado": "pendiente",
+      "plan": "2026-12-25",
+      "real": null,
+      "nota": ""
+    },
+    "6": {
+      "estado": "pendiente",
+      "plan": "2026-12-26",
+      "real": null,
+      "nota": ""
+    },
+    "7": {
+      "estado": "pendiente",
+      "plan": "2026-12-27",
+      "real": null,
+      "nota": ""
+    },
+    "8": {
+      "estado": "pendiente",
+      "plan": "2026-12-28",
+      "real": null,
+      "nota": ""
+    },
+    "9": {
+      "estado": "pendiente",
+      "plan": "2026-12-29",
+      "real": null,
+      "nota": ""
+    },
+    "10": {
+      "estado": "pendiente",
+      "plan": "2026-12-30",
+      "real": null,
+      "nota": ""
+    },
+    "11": {
+      "estado": "pendiente",
+      "plan": "2026-12-30",
+      "real": null,
+      "nota": ""
+    },
+    "12": {
+      "estado": "pendiente",
+      "plan": "2026-12-31",
+      "real": null,
+      "nota": ""
+    },
+    "13": {
+      "estado": "pendiente",
+      "plan": "2027-01-07",
+      "real": null,
+      "nota": ""
+    }
+  },
+  "fuentes": [
+    {
+      "titulo": "Pulzo (Caracol TV): el error que se conoce un año después de la masacre de la familia Lora",
+      "url": "https://www.pulzo.com/nacion/el-error-que-se-conoce-ano-despues-masacre-familia-lora--PP4971150A",
+      "nota": "Hipótesis del fiscal del caso y capturados. Fuente de partida; falta la fuente oficial de la Fiscalía."
+    }
+  ],
+  "enlaces": {},
+  "metricas": null,
+  "bitacora": [
+    {
+      "fecha": "2026-11-30",
+      "texto": "Tema elegido por el creador. Fuentes de partida anotadas; falta abrir y verificar cada una antes del guion."
+    }
+  ],
+  "contexto": "Décimo video, para el aniversario (dos años) y el jueves 31 de diciembre. Antes de escribir, confirmar las edades de las víctimas: si alguna era menor de edad, solo el hecho y la cifra. Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
+}
