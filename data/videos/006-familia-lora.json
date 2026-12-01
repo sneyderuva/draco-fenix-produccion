@@ -3,7 +3,7 @@
   "numero": 6,
   "caso": "La masacre de la familia Lora (2024)",
   "titulo_trabajo": "¿Los confundieron? El caso real de la familia Lora en Colombia",
-  "titulo_nota": "Propuesto el 1 de diciembre de 2026 (vidIQ 95). El anterior, «La masacre de la familia Lora: iban por otra persona», sacó 84. Falta la aprobación del creador.",
+  "titulo_nota": "Aprobado por el creador el 1 de diciembre de 2026 como versión 1 de la prueba A/B (vidIQ 95). Versión 2: «¿Los confundieron? Lo que reveló la Fiscalía del caso Lora». El título de trabajo anterior, con «masacre», sacó 84.",
   "angulo": "Aguachica, Cesar, 29 de diciembre de 2024. Según la Fiscalía, el plan apuntaba a otra mujer y los sicarios terminaron matando a la familia Lora. El expediente reconstruye el error, la reunión previa de los capturados y lo que la investigación ha probado casi dos años después.",
   "duracion_objetivo_min": 15,
   "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
@@ -41,10 +41,10 @@
       "nota": "Guion v1 aprobado por el creador el 1 de diciembre a las 6:35 a. m., con el gancho según la estructura del canal y el título en la voz («¿Los confundieron?»). 1.888 palabras de voz, unos 13 minutos."
     },
     "6": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-12",
-      "real": null,
-      "nota": "Tres versiones de título y miniatura para la prueba A/B, en 08_Miniatura y 09_Publicacion del PC (1 de diciembre): V1 «¿Los confundieron? El caso real de la familia Lora en Colombia» (vidIQ 95) con «¿A QUIÉN BUSCABAN?», cámara de seguridad con allanamientos de la Policía y la foto oficial de la Fiscalía (vidIQ 84); V2 «¿Los confundieron? Lo que reveló la Fiscalía del caso Lora» con «PERSONAS EQUIVOCADAS», palabras del boletín 55350 sobre el Cementerio Central de Aguachica en cinta VHS (85); V3 «¿Los confundieron? El pastor de Aguachica y la mujer de la otra mesa» con «¿UN ERROR?», glitch sobre la foto de la familia con las caras difuminadas (45). Material real con crédito y nada gráfico. Falta la elección del creador: versiones de la prueba y estilo de miniatura."
+      "real": "2026-12-01",
+      "nota": "Elegidos por el creador el 1 de diciembre (9:03 a. m.): prueba A/B de YouTube en modo «Título y miniatura» con dos versiones. V1, predeterminada: «¿Los confundieron? El caso real de la familia Lora en Colombia» (vidIQ 95) con «¿A QUIÉN BUSCABAN?», cámara de seguridad con los allanamientos de la Policía y la foto oficial de la Fiscalía, caras pixeladas (vidIQ 84). V2: «¿Los confundieron? Lo que reveló la Fiscalía del caso Lora» con «PERSONAS EQUIVOCADAS», la línea del boletín 55350 sobre el Cementerio Central de Aguachica en cinta VHS (85). La tercera («¿UN ERROR?», foto de la familia, 45) quedó por fuera. Archivos en 08_Miniatura y 09_Publicacion del PC; la prueba se configura al subir el video."
     },
     "7": {
       "estado": "en_curso",
@@ -176,6 +176,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "Títulos y miniaturas del video 6 propuestos para la prueba A/B (vidIQ 84, 85 y 45) y 26 clips de archivo elegidos en Canva Pro. Decidido con el creador: el video 6 sale el jueves 17 de diciembre y se recorta del cierre del video 5 la frase que anunciaba el atentado al DAS para ese día."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "El creador eligió la prueba A/B del video 6: «¿A QUIÉN BUSCABAN?» (cámara de seguridad) y «PERSONAS EQUIVOCADAS» (cinta VHS), cada una con su título."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recorta en YouTube Studio antes del 13 de diciembre. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
