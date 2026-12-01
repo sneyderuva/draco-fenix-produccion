@@ -50,7 +50,7 @@
       "estado": "en_curso",
       "plan": "2026-12-13",
       "real": null,
-      "nota": "Material de archivo: 26 clips de Canva Pro, uno por frase que no tiene material real y ninguno repetido ni usado en videos anteriores (diseño «Video 6 · ¿Los confundieron? · material de archivo», una página por clip; se guarda cuando el creador lo apruebe). Todos con el rótulo «IMAGEN DE ARCHIVO»; la mesa y la taza nunca se presentan como el restaurante real. Faltan la música, los sonidos de papel, los gráficos y las páginas de El Colombiano (comunicado de la clínica) y Noticias RCN (3 de enero de 2025)."
+      "nota": "Material de archivo aprobado por el creador el 1 de diciembre: 26 clips de Canva Pro, uno por frase que no tiene material real, ninguno repetido ni usado en videos anteriores (6 min 27 s en total). Diseño guardado en Canva («Video 6 · ¿Los confundieron? · material de archivo», una página por clip) y clips a 1080p en 04_Material_de_apoyo/clips_canva del PC, verificados con md5, con la tabla de frase, rótulo y encuadre (00_material_de_archivo_v6.md). Todos con «IMAGEN DE ARCHIVO»; la mesa, la taza, la clínica y el balcón nunca se presentan como los reales. Faltan la música, los sonidos de papel, los gráficos y las páginas de El Colombiano (comunicado de la clínica) y Noticias RCN (3 de enero de 2025)."
     },
     "8": {
       "estado": "hecho",
@@ -180,6 +180,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "El creador eligió la prueba A/B del video 6: «¿A QUIÉN BUSCABAN?» (cámara de seguridad) y «PERSONAS EQUIVOCADAS» (cinta VHS), cada una con su título."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "El creador aprobó el material de archivo del video 6: diseño de Canva guardado y los 26 clips en el PC, listos para el montaje."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recorta en YouTube Studio antes del 13 de diciembre. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
