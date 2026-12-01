@@ -47,10 +47,10 @@
       "nota": "Elegidos por el creador el 1 de diciembre (9:03 a. m.): prueba A/B de YouTube en modo «Título y miniatura» con dos versiones. V1, predeterminada: «¿Los confundieron? El caso real de la familia Lora en Colombia» (vidIQ 95) con «¿A QUIÉN BUSCABAN?», cámara de seguridad con los allanamientos de la Policía y la foto oficial de la Fiscalía, caras pixeladas (vidIQ 84). V2: «¿Los confundieron? Lo que reveló la Fiscalía del caso Lora» con «PERSONAS EQUIVOCADAS», la línea del boletín 55350 sobre el Cementerio Central de Aguachica en cinta VHS (85). La tercera («¿UN ERROR?», foto de la familia, 45) quedó por fuera. Archivos en 08_Miniatura y 09_Publicacion del PC; la prueba se configura al subir el video."
     },
     "7": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-13",
-      "real": null,
-      "nota": "Material de archivo aprobado por el creador el 1 de diciembre: 26 clips de Canva Pro, uno por frase que no tiene material real, ninguno repetido ni usado en videos anteriores (6 min 27 s en total). Diseño guardado en Canva («Video 6 · ¿Los confundieron? · material de archivo», una página por clip) y clips a 1080p en 04_Material_de_apoyo/clips_canva del PC, verificados con md5, con la tabla de frase, rótulo y encuadre (00_material_de_archivo_v6.md). Todos con «IMAGEN DE ARCHIVO»; la mesa, la taza, la clínica y el balcón nunca se presentan como los reales. Faltan la música, los sonidos de papel, los gráficos y las páginas de El Colombiano (comunicado de la clínica) y Noticias RCN (3 de enero de 2025)."
+      "real": "2026-12-01",
+      "nota": "Insumos completos el 1 de diciembre: 26 clips de Canva Pro aprobados por el creador (ninguno repetido), 37 documentos con la frase que dice la voz resaltada (boletines 55350 y 59705 de la Fiscalía, 8 publicaciones en X, el listado de Indepaz y 18 páginas de prensa, sin fotos de víctimas ni de procesados), 29 gráficos del tablero, 7 fichas de verificación, música de Kevin MacLeod (7 pistas nuevas, CC BY 4.0) y efectos de papel de Mixkit."
     },
     "8": {
       "estado": "hecho",
@@ -59,16 +59,16 @@
       "nota": "Voz completa grabada el 1 de diciembre: seis secciones, 12:35, David · Eleven v4 con los ajustes del piloto (12.986 créditos). Revisada palabra por palabra con dos transcriptores; dos correcciones con parche («citó a las autoridades» en el bloque 3 y «Medellín» en el bloque 4). Está en 03_Voz con sus notas, los cuatro puntos de corte para los audios reales y una versión unida para oírla de corrido; originales y parches, en 99_Archivo_de_trabajo/voz_partes. Para oír: «al escolta», que la voz dice «a la escolta» en las tres tomas."
     },
     "9": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-15",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-01",
+      "nota": "Voz limpia a −18 LUFS y audio real de la Gobernación del Cesar y del Ministerio de Defensa a −20,5 LUFS, con su subtítulo donde la fuente no lo trae. Mezcla con música por bloque que baja bajo la voz, papel y acetato en cada cambio de plano, y máster a −14,1 LUFS (pico −2,0 dBTP)."
     },
     "10": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-16",
       "real": null,
-      "nota": ""
+      "nota": "Corte v1 renderizado el 1 de diciembre: 116 planos, 13:48. Material real 431 s (52 %: 156 s de fotos y videos y 275 s de documentos), archivo 117 s y gráficos 280 s; primeros 30 s: 26 s reales. Proyecto de Filmora familia_lora_v1.wfp (tres pistas de audio a 0 dB) y subtítulos en español listos. Falta copiarlos al PC, abrir el proyecto en Filmora y la revisión del creador."
     },
     "11": {
       "estado": "pendiente",
@@ -184,6 +184,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "El creador aprobó el material de archivo del video 6: diseño de Canva guardado y los 26 clips en el PC, listos para el montaje."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "Corte v1 del video 6 listo en la nube; el PC se desconectó antes de la copia."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recorta en YouTube Studio antes del 13 de diciembre. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
