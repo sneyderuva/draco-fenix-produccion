@@ -71,10 +71,10 @@
       "nota": "Corte v1 aprobado por el creador el 1 de diciembre a las 2:38 p. m. Dura 13:48 en 116 planos: 431 s de material real (156 s de fotos y videos y 275 s de documentos y prensa en pantalla), 117 s de archivo y 280 s de gráficos; en los primeros 30 s, 26 s reales y nada de archivo. Revisión de planos sin errores: 26 clips de Canva Pro, ninguno repetido. Exportado en Filmora en 4K (3840 x 2160, 37,5 Mbps) con la mezcla aprobada: -14,1 LUFS y pico -2,0 dBTP; imagen comparada con el corte v1 (SSIM 0,9989 en 1.657 cuadros). Archivo para subir: 07_Exportados/video6_los_confundieron_4k.mp4. Subtítulos en español listos."
     },
     "11": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-16",
-      "real": null,
-      "nota": "Listos para subir: video 4K verificado, descripción con capítulos, fuentes, aviso y créditos (09_Publicacion/descripcion_video6.txt), 15 etiquetas, comentario para fijar, subtítulos y la prueba A/B de título y miniatura con dos versiones. Falta la autorización del creador para subir y programar el jueves 17 de diciembre a las 6:00 p. m."
+      "real": "2026-12-01",
+      "nota": "Subido y programado el 1 de diciembre: público el jueves 17 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno: https://youtu.be/YwYix4y4Rx8. Archivo: video6_los_confundieron_4k.mp4 (imagen 4K de Filmora con la mezcla aprobada, -14,1 LUFS, pico -2,0 dBTP; verificado contra el corte v1). Título V1, descripción con capítulos, fuentes, aviso y créditos, prueba A/B de título y miniatura en dos versiones (arranca al publicarse), 15 etiquetas, subtítulos en español publicados, pantalla final importada del video 5 (el botón de suscripción se subió para no tapar los créditos), uso de IA declarado y los ajustes del video 5. Verificación de YouTube sin problemas; en YouTube Studio quedó «Programado» y sin avisos. Pendiente el 17 de diciembre: fijar el comentario y revisar que la prueba A/B haya empezado."
     },
     "12": {
       "estado": "pendiente",
@@ -133,7 +133,8 @@
   ],
   "enlaces": {
     "documento": "https://claude.ai/artifact/9PE6iToU5awe6UqLBbrBku",
-    "guion": "https://claude.ai/artifact/9PE6iToU5awe6UqLBbrBku#4253f91f-31bf"
+    "guion": "https://claude.ai/artifact/9PE6iToU5awe6UqLBbrBku#4253f91f-31bf",
+    "youtube": "https://youtu.be/YwYix4y4Rx8"
   },
   "metricas": null,
   "bitacora": [
@@ -196,6 +197,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "1 dic, 2:38 p. m.: el creador aprobó el corte v1 del video 6. Exportación 4K de Filmora verificada (imagen igual al corte aprobado) y con la mezcla aprobada (-14,1 LUFS, pico -2,0 dBTP)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "1 dic, 4:05 p. m.: carga terminada; el video 6 quedó «Programado» para el 17 de diciembre a las 6:00 p. m., con subtítulos y pantalla final, sin avisos en YouTube Studio."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recorta en YouTube Studio antes del 13 de diciembre. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
