@@ -136,6 +136,7 @@ Conectado a la cuenta de vidIQ que usa Claude el 28 de noviembre de 2026 (cuenta
 
 Cuenta personal del creador reutilizada el 28 de noviembre de 2026 (antes @morphy_rockband): usuario @dracofenix_ (TikTok no deja cambiarlo otra vez antes del 28 de diciembre de 2026), nombre «Draco Fénix» (próximo cambio posible desde el 5 de diciembre), la misma foto del canal y la presentación «Crimen real contado desde la investigación. Videos completos en YouTube.», sin flecha porque la edición web no ofrece campo de enlace.
 
+- Enlace a YouTube (30 de noviembre de 2026, con 6 seguidores): el campo «Sitio web» clicable de TikTok pide 1.000 seguidores en una cuenta personal; una cuenta de empresa lo tiene de una vez, pero pierde la biblioteca completa de música. Mientras tanto, el canal se conecta como red social desde la app del celular (Editar perfil → Enlaces → Agregar → YouTube), con el inicio de sesión de Google que hace el creador; deja un ícono de YouTube en el perfil. Una dirección escrita en la presentación no es clicable.
 - Las 16 publicaciones anteriores (covers musicales) quedaron en «Solo yo»: no se borran ni se vuelven a abrir.
 - Sigue como cuenta personal, no de empresa.
 - Conectada a vidIQ el 28 de noviembre de 2026: los Shorts se programan desde ahí, a la misma hora que en YouTube e Instagram. El nombre «Draco Fénix», la foto y la presentación quedaron en revisión de TikTok ese día y ya se ven en público desde la noche del 28 (verificado a las 8:00 p. m.; la foto coincide con la del canal de YouTube).
