@@ -44,13 +44,13 @@
       "estado": "en_curso",
       "plan": "2026-12-12",
       "real": null,
-      "nota": "Título propuesto: «¿Los confundieron? El caso real de la familia Lora en Colombia» (vidIQ 95; el de trabajo, con «masacre», sacó 84). La miniatura espera las pruebas del estilo nuevo."
+      "nota": "Tres versiones de título y miniatura para la prueba A/B, en 08_Miniatura y 09_Publicacion del PC (1 de diciembre): V1 «¿Los confundieron? El caso real de la familia Lora en Colombia» (vidIQ 95) con «¿A QUIÉN BUSCABAN?», cámara de seguridad con allanamientos de la Policía y la foto oficial de la Fiscalía (vidIQ 84); V2 «¿Los confundieron? Lo que reveló la Fiscalía del caso Lora» con «PERSONAS EQUIVOCADAS», palabras del boletín 55350 sobre el Cementerio Central de Aguachica en cinta VHS (85); V3 «¿Los confundieron? El pastor de Aguachica y la mujer de la otra mesa» con «¿UN ERROR?», glitch sobre la foto de la familia con las caras difuminadas (45). Material real con crédito y nada gráfico. Falta la elección del creador: versiones de la prueba y estilo de miniatura."
     },
     "7": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-13",
       "real": null,
-      "nota": ""
+      "nota": "Material de archivo: 26 clips de Canva Pro, uno por frase que no tiene material real y ninguno repetido ni usado en videos anteriores (diseño «Video 6 · ¿Los confundieron? · material de archivo», una página por clip; se guarda cuando el creador lo apruebe). Todos con el rótulo «IMAGEN DE ARCHIVO»; la mesa y la taza nunca se presentan como el restaurante real. Faltan la música, los sonidos de papel, los gráficos y las páginas de El Colombiano (comunicado de la clínica) y Noticias RCN (3 de enero de 2025)."
     },
     "8": {
       "estado": "hecho",
@@ -172,7 +172,11 @@
     {
       "fecha": "2026-12-01",
       "texto": "El creador aclara que este es el video 6, no el 10. Numeración corregida en el tablero, el documento del caso y el PC (carpeta 06_Familia_Lora). Con la fecha del video 6 (jueves 17 de diciembre), el cierre de la voz pide ajustes: quitar la frase del 31 de diciembre, «Dos años después» pasa a «Casi dos años después» y el próximo video es el domingo 20 de diciembre."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "Títulos y miniaturas del video 6 propuestos para la prueba A/B (vidIQ 84, 85 y 45) y 26 clips de archivo elegidos en Canva Pro. Decidido con el creador: el video 6 sale el jueves 17 de diciembre y se recorta del cierre del video 5 la frase que anunciaba el atentado al DAS para ese día."
     }
   ],
-  "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Por decidir con el creador: el cierre del video 5 anuncia el atentado al DAS para ese día. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
+  "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recorta en YouTube Studio antes del 13 de diciembre. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
 }
