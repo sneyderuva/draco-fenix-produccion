@@ -78,7 +78,7 @@ Estructura obligatoria del gancho (aclarada por el creador el 1 de diciembre de 
 4. La frase del canal: «Aquí no te cuento el cuento: te cuento la historia y la investigación».
 5. «Abramos el expediente, detective». La historia en detalle empieza después.
 
-Ejemplo, video 10: audio real de la Gobernación del Cesar → entrada narrada de contexto («Fin de año en Aguachica…») → audio real del general Triana → «Soy Draco Fénix, y esto no es un top. Es un solo expediente…». Error que no se repite: en la primera versión del gancho del video 10, el narrador contó la escena y el ataque antes de «Soy Draco Fénix».
+Ejemplo, video 6: audio real de la Gobernación del Cesar → entrada narrada de contexto («Fin de año en Aguachica…») → audio real del general Triana → «Soy Draco Fénix, y esto no es un top. Es un solo expediente…». Error que no se repite: en la primera versión del gancho del video 6, el narrador contó la escena y el ataque antes de «Soy Draco Fénix».
 
 ## Calendario de publicación
 
@@ -111,7 +111,7 @@ Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves
 
 ## Miniaturas (dirección del creador del 30 de noviembre de 2026, pendiente de desarrollar)
 
-El creador quiere miniaturas más artísticas y menos «plantilla», con la referencia de DrossRotzank: letras raras, una fuente distinta por video, filtros extraños (VHS, ruido, cámara de seguridad, negativo, glitch) y composición creativa. Es una referencia de estilo, no para copiar sus miniaturas. Se mantiene lo del canal: fotos reales del caso con su crédito, nada de caras inventadas por IA, nada gráfico y el texto corto. Las fotos reales de baja resolución (FBI 556 px, Defensa 481 px) encajan con ese tratamiento, porque el filtro disimula la falta de nitidez. Pruebas propuestas el 1 de diciembre de 2026 sobre el video 3 (03_Chapo_Isidro/08_Miniatura/pruebas_estilo_nuevo): cámara de seguridad con cuatro cámaras (vidIQ 81; con mucho espacio vacío había sacado 20), negativo y glitch (80) y fotocopia (55). Falta que el creador escoja el estilo antes de aplicarlo, empezando por la miniatura del video 10.
+El creador quiere miniaturas más artísticas y menos «plantilla», con la referencia de DrossRotzank: letras raras, una fuente distinta por video, filtros extraños (VHS, ruido, cámara de seguridad, negativo, glitch) y composición creativa. Es una referencia de estilo, no para copiar sus miniaturas. Se mantiene lo del canal: fotos reales del caso con su crédito, nada de caras inventadas por IA, nada gráfico y el texto corto. Las fotos reales de baja resolución (FBI 556 px, Defensa 481 px) encajan con ese tratamiento, porque el filtro disimula la falta de nitidez. Pruebas propuestas el 1 de diciembre de 2026 sobre el video 3 (03_Chapo_Isidro/08_Miniatura/pruebas_estilo_nuevo): cámara de seguridad con cuatro cámaras (vidIQ 81; con mucho espacio vacío había sacado 20), negativo y glitch (80) y fotocopia (55). Falta que el creador escoja el estilo antes de aplicarlo, empezando por la miniatura del video 6.
 
 ## Shorts y Reels en 9:16 verdadero (dirección del creador del 30 de noviembre de 2026, desde el video 6)
 
