@@ -74,7 +74,7 @@
       "estado": "hecho",
       "plan": "2026-12-12",
       "real": "2026-11-30",
-      "nota": "Subido y programado el 30 de noviembre: público el domingo 13 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno: https://youtu.be/Rn-FhJ9nA24. Archivo: video5_los_que_vendian_la_justicia_4k.mp4 (imagen 4K de Filmora con la mezcla aprobada, -14,1 LUFS; verificado contra el corte v1). Título V1, descripción con capítulos, fuentes y créditos, prueba A/B de título y miniatura en tres versiones (arranca al publicarse), subtítulos en español publicados, pantalla final importada del video 4, uso de IA declarado y ajustes del video 3. En YouTube Studio quedó «Programado» y sin avisos. Pendiente el 13 de diciembre: fijar el comentario. El 1 de diciembre a las 4:10 p. m., con la confirmación del creador, se recortó en el editor de YouTube Studio la tarjeta «Próximo expediente» que anunciaba el atentado al DAS para el jueves 17 (de 14:05:19 a 14:15:01, 9,4 s): el video queda de 14:25 y pasa de «Te leo en los comentarios» a la tarjeta final. Cambio permanente en YouTube; el archivo 4K del PC queda como original. Subtítulos ajustados al recorte listos (video5_subtitulos_es_v2_sin_das.srt). Pendiente: cuando YouTube termine de procesar, revisar la duración, la pantalla final y los subtítulos."
+      "nota": "Subido y programado el 30 de noviembre: público el domingo 13 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno: https://youtu.be/Rn-FhJ9nA24. Archivo: video5_los_que_vendian_la_justicia_4k.mp4 (imagen 4K de Filmora con la mezcla aprobada, -14,1 LUFS; verificado contra el corte v1). Título V1, descripción con capítulos, fuentes y créditos, prueba A/B de título y miniatura en tres versiones (arranca al publicarse), subtítulos en español publicados, pantalla final importada del video 4, uso de IA declarado y ajustes del video 3. En YouTube Studio quedó «Programado» y sin avisos. Pendiente el 13 de diciembre: fijar el comentario. El 1 de diciembre a las 4:10 p. m., con la confirmación del creador, se recortó en el editor de YouTube Studio la tarjeta «Próximo expediente» que anunciaba el atentado al DAS para el jueves 17 (de 14:05:19 a 14:15:01, 9,4 s): el video queda de 14:25 y pasa de «Te leo en los comentarios» a la tarjeta final. Cambio permanente en YouTube; el archivo 4K del PC queda como original. Revisado a las 4:40 p. m., ya procesado: dura 14:26, sin rastro de la carpeta del DAS; YouTube corrió sola la pantalla final a los últimos 20 segundos y ajustó los subtítulos (el SRT corregido queda de respaldo en el PC). Sigue «Programado» para el 13 de diciembre, sin avisos."
     },
     "12": {
       "estado": "hecho",
@@ -320,6 +320,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "1 dic, 4:10 p. m.: recortado en YouTube Studio el anuncio del DAS del cierre (de 14:05:19 a 14:15:01), con la confirmación del creador; el video queda de 14:25. YouTube lo está procesando."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "1 dic, 4:40 p. m.: recorte del video 5 procesado y revisado (14:26): pantalla final y subtítulos ajustados por YouTube, sin avisos."
     }
   ],
   "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."
