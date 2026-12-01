@@ -134,3 +134,5 @@ Página «Draco Fénix» creada el 28 de noviembre de 2026 (facebook.com/dracofe
 
 - La administra el perfil personal del creador, con seudónimo y cerrado: publicaciones futuras y lista de amigos en «Solo yo», sin sugerencias por correo ni por teléfono y sin enlace desde buscadores. El nombre real del creador no aparece en público y ese perfil no se usa para publicar.
 - Mismo criterio de tono y de texto que los reels de Instagram; nada se publica sin que el creador lo apruebe.
+- Cómo se programan (video 5, 30 de noviembre de 2026): en «Create reel» de Business Suite, con Facebook e Instagram a la vez. El texto y la hora se llenan desde aquí y el creador escoge cada archivo con «Add Video». La zona horaria America/Atikokan es la misma hora de Bogotá. Si hay varias pestañas abiertas, cada una lleva un aviso visible con su archivo, porque Facebook reinicia el título de la pestaña. En el paso «Share» se elige «Schedule»: el botón azul publica de inmediato si queda «Share now».
+- YouTube: el plan gratuito de vidIQ sube tres videos al día. Si se acaba el cupo, el Short se sube directo en YouTube Studio: el creador escoge el archivo y lo demás se llena desde aquí.
