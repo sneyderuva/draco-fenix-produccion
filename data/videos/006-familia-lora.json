@@ -65,16 +65,16 @@
       "nota": "Voz limpia a −18 LUFS y audio real de la Gobernación del Cesar y del Ministerio de Defensa a −20,5 LUFS, con su subtítulo donde la fuente no lo trae. Mezcla con música por bloque que baja bajo la voz, papel y acetato en cada cambio de plano, y máster a −14,1 LUFS (pico −2,0 dBTP)."
     },
     "10": {
+      "estado": "hecho",
+      "plan": "2026-12-16",
+      "real": "2026-12-01",
+      "nota": "Corte v1 aprobado por el creador el 1 de diciembre a las 2:38 p. m. Dura 13:48 en 116 planos: 431 s de material real (156 s de fotos y videos y 275 s de documentos y prensa en pantalla), 117 s de archivo y 280 s de gráficos; en los primeros 30 s, 26 s reales y nada de archivo. Revisión de planos sin errores: 26 clips de Canva Pro, ninguno repetido. Exportado en Filmora en 4K (3840 x 2160, 37,5 Mbps) con la mezcla aprobada: -14,1 LUFS y pico -2,0 dBTP; imagen comparada con el corte v1 (SSIM 0,9989 en 1.657 cuadros). Archivo para subir: 07_Exportados/video6_los_confundieron_4k.mp4. Subtítulos en español listos."
+    },
+    "11": {
       "estado": "en_curso",
       "plan": "2026-12-16",
       "real": null,
-      "nota": "Corte v1 en el PC el 1 de diciembre, verificado con md5 (123 archivos): proyecto 06_Edicion_Filmora/familia_lora_v1.wfp abierto en Filmora (Video 1: 116 planos; Audio 1 voz, Audio 2 música y Audio 3 efectos, las tres a 0 dB; 13:48), corte de referencia y subtítulos en 07_Exportados. Material real 431 s (52 %), archivo 117 s y gráficos 280 s; primeros 30 s: 26 s reales. Falta la revisión del creador y la exportación."
-    },
-    "11": {
-      "estado": "pendiente",
-      "plan": "2026-12-16",
-      "real": null,
-      "nota": ""
+      "nota": "Listos para subir: video 4K verificado, descripción con capítulos, fuentes, aviso y créditos (09_Publicacion/descripcion_video6.txt), 15 etiquetas, comentario para fijar, subtítulos y la prueba A/B de título y miniatura con dos versiones. Falta la autorización del creador para subir y programar el jueves 17 de diciembre a las 6:00 p. m."
     },
     "12": {
       "estado": "pendiente",
@@ -192,6 +192,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "Corte v1 del video 6 copiado al PC y abierto en Filmora."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "1 dic, 2:38 p. m.: el creador aprobó el corte v1 del video 6. Exportación 4K de Filmora verificada (imagen igual al corte aprobado) y con la mezcla aprobada (-14,1 LUFS, pico -2,0 dBTP)."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recorta en YouTube Studio antes del 13 de diciembre. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
