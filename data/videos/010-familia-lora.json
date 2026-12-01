@@ -17,22 +17,22 @@
       "nota": "Tema elegido por el creador el 30 de noviembre de 2026, a partir de una primera búsqueda. Título de trabajo provisional."
     },
     "2": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-22",
-      "real": null,
-      "nota": ""
+      "real": "2026-11-30",
+      "nota": "Investigación completa en el documento del caso: resumen, línea de tiempo, personas e investigación, con fuentes oficiales (Fiscalía, Policía, Ministerio de Defensa, Gobernación del Cesar) y 20 notas de prensa."
     },
     "3": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-23",
-      "real": null,
-      "nota": ""
+      "real": "2026-11-30",
+      "nota": "Material real en 05_Evidencias del PC, verificado con md5: 4 videos oficiales (5 min 47 s en total), 2 fotos oficiales, 3 páginas de la Fiscalía, 18 páginas de prensa, 9 publicaciones de X y 13 lugares con licencia libre, con su tabla de créditos y sus reglas de montaje."
     },
     "4": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-24",
       "real": null,
-      "nota": ""
+      "nota": "Tabla de verificación en el documento del caso, lista para la aprobación del creador."
     },
     "5": {
       "estado": "pendiente",
@@ -91,17 +91,58 @@
   },
   "fuentes": [
     {
+      "titulo": "Fiscalía, boletín 55350 (4 de marzo de 2025): medida de aseguramiento a los cuatro procesados",
+      "url": "https://www.fiscalia.gov.co/noticias/asegurados-en-centro-carcelario-los-presuntos-responsables-del-crimen-de-un-pastor-religioso-y-tres-integrantes-de-su-familia-en-aguachica-cesar/",
+      "nota": "Fuente oficial de la tesis de la confusión y del papel de cada procesado."
+    },
+    {
+      "titulo": "Fiscalía, boletín 59705 (24 de junio de 2026): preacuerdo de dos procesados",
+      "url": "https://www.fiscalia.gov.co/noticias/implicados-en-crimen-de-pastor-religioso-y-su-familia-en-aguachica-aceptan-responsabilidad-y-seran-condenados-mediante-preacuerdo/",
+      "nota": "Más de 17 años como cómplices. Habla de seguimientos al pastor y no menciona la confusión: dato EN DEBATE."
+    },
+    {
+      "titulo": "Policía Nacional en X (27 de febrero de 2025): capturas en Cúcuta y Villa del Rosario",
+      "url": "https://x.com/DirectorPolicia/status/1895127563451629689",
+      "nota": "Video oficial de los allanamientos."
+    },
+    {
+      "titulo": "Gobernación del Cesar en X (30 de diciembre de 2024): consejo de seguridad y dos retratos hablados",
+      "url": "https://x.com/GobdelCesar/status/1873805845492097455",
+      "nota": "Video oficial, 848 px: se enmarca."
+    },
+    {
+      "titulo": "El Heraldo (4 de marzo de 2025): así fue planeada la masacre",
+      "url": "https://www.elheraldo.co/cesar/2025/03/04/asi-fue-planeada-la-masacre-de-los-pastores-en-aguachica-se-trato-de-una-confusion/",
+      "nota": "Reconstrucción de la audiencia de imputación."
+    },
+    {
+      "titulo": "Noticias Caracol (29 de diciembre de 2025): así se planeó el crimen, un año después",
+      "url": "https://www.noticiascaracol.com/judicial/asi-se-planeo-crimen-contra-la-diabla-que-termino-en-la-fatal-equivocacion-contra-la-familia-lora-rg10",
+      "nota": "Versión del fiscal en audiencia, la banda y la pista del video en Cúcuta."
+    },
+    {
+      "titulo": "Los Informantes (mayo de 2025)",
+      "url": "https://www.noticiascaracol.com/los-informantes/cruel-forma-en-que-la-mama-del-pastor-lora-se-entero-de-la-masacre-en-aguachica-un-video-en-redes-pr30",
+      "nota": "Testimonio de la madre del pastor y cifras de las cámaras revisadas."
+    },
+    {
       "titulo": "Pulzo (Caracol TV): el error que se conoce un año después de la masacre de la familia Lora",
       "url": "https://www.pulzo.com/nacion/el-error-que-se-conoce-ano-despues-masacre-familia-lora--PP4971150A",
-      "nota": "Hipótesis del fiscal del caso y capturados. Fuente de partida; falta la fuente oficial de la Fiscalía."
+      "nota": "Fuente de partida."
     }
   ],
-  "enlaces": {},
+  "enlaces": {
+    "documento": "https://claude.ai/artifact/9PE6iToU5awe6UqLBbrBku"
+  },
   "metricas": null,
   "bitacora": [
     {
       "fecha": "2026-11-30",
       "texto": "Tema elegido por el creador. Fuentes de partida anotadas; falta abrir y verificar cada una antes del guion."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Pasos 2 y 3 terminados: investigación en el documento del caso y material real copiado a 05_Evidencias (caras de procesados y víctimas por difuminar; dos videos de baja resolución, enmarcados)."
     }
   ],
   "contexto": "Décimo video, para el aniversario (dos años) y el jueves 31 de diciembre. Antes de escribir, confirmar las edades de las víctimas: si alguna era menor de edad, solo el hecho y la cifra. Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
