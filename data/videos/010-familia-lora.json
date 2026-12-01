@@ -29,10 +29,10 @@
       "nota": "Material real en 05_Evidencias del PC, verificado con md5: 4 videos oficiales (5 min 47 s en total), 2 fotos oficiales, 3 páginas de la Fiscalía, 18 páginas de prensa, 9 publicaciones de X y 13 lugares con licencia libre, con su tabla de créditos y sus reglas de montaje."
     },
     "4": {
-      "estado": "en_curso",
+      "estado": "espera",
       "plan": "2026-12-24",
       "real": null,
-      "nota": "Tabla de verificación en el documento del caso, lista para la aprobación del creador."
+      "nota": "Verificación lista para la aprobación del creador: 49 datos con su estado y su fuente. Clave: el boletín de la Fiscalía de junio de 2026 habla de seguimientos al pastor y no menciona la confusión (ficha EN DEBATE)."
     },
     "5": {
       "estado": "pendiente",
@@ -143,6 +143,10 @@
     {
       "fecha": "2026-11-30",
       "texto": "Pasos 2 y 3 terminados: investigación en el documento del caso y material real copiado a 05_Evidencias (caras de procesados y víctimas por difuminar; dos videos de baja resolución, enmarcados)."
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Verificación de hechos terminada en el documento del caso (CONFIRMADO, EN DEBATE, DESCARTADO, SIN DATO), copiada a 01_Investigacion del PC. Espera la aprobación del creador antes del guion."
     }
   ],
   "contexto": "Décimo video, para el aniversario (dos años) y el jueves 31 de diciembre. Antes de escribir, confirmar las edades de las víctimas: si alguna era menor de edad, solo el hecho y la cifra. Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
