@@ -35,10 +35,10 @@
       "nota": "Aprobada por el creador el 1 de diciembre a las 5:00 a. m. («Continúa full»): 60 datos con su estado y su fuente (49 de la verificación y 11 que entraron con el guion). Clave: el boletín de la Fiscalía de junio de 2026 habla de seguimientos al pastor y no menciona la confusión (ficha EN DEBATE)."
     },
     "5": {
-      "estado": "espera",
+      "estado": "hecho",
       "plan": "2026-12-25",
-      "real": null,
-      "nota": "Guion v1 para aprobar. Gancho según la estructura del canal: audio real de la Gobernación, entrada narrada de contexto («Fin de año en Aguachica…», sin entrar en el caso), audio real del general Triana y, desde «Soy Draco Fénix», el caso. 1.888 palabras de voz, unos 13 minutos. En la pestaña «Guion v1 para aprobar» del documento del caso y en 02_Guion."
+      "real": "2026-12-01",
+      "nota": "Guion v1 aprobado por el creador el 1 de diciembre a las 6:35 a. m., con el gancho según la estructura del canal y el título en la voz («¿Los confundieron?»). 1.888 palabras de voz, unos 13 minutos."
     },
     "6": {
       "estado": "en_curso",
@@ -53,10 +53,10 @@
       "nota": ""
     },
     "8": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-28",
       "real": null,
-      "nota": ""
+      "nota": "Voz con ElevenLabs (David · Eleven v4, ajustes del piloto), una toma por sección; se revisa palabra por palabra con dos transcriptores."
     },
     "9": {
       "estado": "pendiente",
@@ -160,6 +160,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "Estructura del gancho guardada como regla del canal (aclaración del creador): antes de «Soy Draco Fénix» puede haber voz, solo de introducción y contexto; el caso entra desde «Soy Draco Fénix». Está en CLAUDE.md y en la plantilla de carpetas del PC."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "Guion del video 10 aprobado por el creador. Sigue la voz con ElevenLabs y luego los insumos."
     }
   ],
   "contexto": "Décimo video, para el aniversario (dos años) y el jueves 31 de diciembre. Antes de escribir, confirmar las edades de las víctimas: si alguna era menor de edad, solo el hecho y la cifra. Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
