@@ -38,7 +38,7 @@
       "estado": "espera",
       "plan": "2026-12-25",
       "real": null,
-      "nota": "Guion v1 para aprobar: 1.897 palabras de voz (unos 13 minutos de voz y 14 de video), con dos audios reales (la Policía en el consejo de seguridad y el general Triana) y fichas CONFIRMADO y EN DEBATE. Está en la pestaña «Guion v1 para aprobar» del documento del caso y en 02_Guion."
+      "nota": "Guion v1 para aprobar, con el gancho ajustado el 1 de diciembre según el creador: abre con dos audios reales sin narración (la Gobernación del Cesar y el general Triana) y la voz cuenta el caso solo después de «Soy Draco Fénix». 1.871 palabras de voz, unos 13 minutos. En la pestaña «Guion v1 para aprobar» del documento del caso y en 02_Guion."
     },
     "6": {
       "estado": "en_curso",
@@ -152,6 +152,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "Verificación aprobada por el creador. Guion v1 entregado para aprobación, con título propuesto de 95 en vidIQ. La voz se graba cuando el guion esté aprobado."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "Gancho del video 10 rehecho según el creador: solo material real antes de «Soy Draco Fénix»; el contexto del caso va después. La versión anterior quedó en 99_Archivo_de_trabajo."
     }
   ],
   "contexto": "Décimo video, para el aniversario (dos años) y el jueves 31 de diciembre. Antes de escribir, confirmar las edades de las víctimas: si alguna era menor de edad, solo el hecho y la cifra. Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."

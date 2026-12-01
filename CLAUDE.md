@@ -70,6 +70,8 @@ Meta a corto plazo del creador (24 de noviembre de 2026): monetizar pronto, con 
 
 Después de la entrada con material real, la voz dice quién habla, qué formato es y el título del video, para que la serie se recuerde: «Soy Draco Fénix, y esto no es un top: son tres casos…» y, al final del gancho, «Esto es «<título del video>»». Luego sigue la frase del canal y «Abramos el expediente, detective».
 
+- Aclaración del creador del 1 de diciembre de 2026: antes de «Soy Draco Fénix» solo suena y se ve material real del caso (audios, videos o documentos oficiales), sin que el narrador cuente nada. Lo único que la voz cuenta del caso en el gancho va después de «Soy Draco Fénix…»: el formato, un contexto breve con sus documentos en pantalla y el título. La historia empieza después de «Abramos el expediente, detective».
+
 ## Calendario de publicación
 
 Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves y domingo a las 6:00 p. m. (Bogotá), desde el domingo 29 de noviembre de 2026. Única excepción: Pozzetto sale el viernes 4 de diciembre de 2026, el día de los 40 años de la masacre, en lugar del jueves 3.
