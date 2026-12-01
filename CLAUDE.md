@@ -103,6 +103,17 @@ Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves
 
 El creador quiere miniaturas más artísticas y menos «plantilla», con la referencia de DrossRotzank: letras raras, una fuente distinta por video, filtros extraños (VHS, ruido, cámara de seguridad, negativo, glitch) y composición creativa. Es una referencia de estilo, no para copiar sus miniaturas. Se mantiene lo del canal: fotos reales del caso con su crédito, nada de caras inventadas por IA, nada gráfico y el texto corto. Las fotos reales de baja resolución (FBI 556 px, Defensa 481 px) encajan con ese tratamiento, porque el filtro disimula la falta de nitidez. Pendiente: proponer dos o tres pruebas de estilo sobre un video ya hecho antes de aplicarlo.
 
+## Shorts y Reels en 9:16 verdadero (dirección del creador del 30 de noviembre de 2026, desde el video 6)
+
+Hasta el video 5, los cortes verticales salieron del plano horizontal reducido a 1080 × 608 y centrado sobre una copia ampliada y difuminada del mismo plano (`montaje_v5/shorts.py`). El creador pide mejorar el estilo: 9:16 verdadero, sin fondo difuminado.
+
+- Cada plano llena el cuadro de 1080 × 1920: el material horizontal se reencuadra sobre lo que nombra la voz (la persona, el documento, el lugar) y, cuando exista, se usa material vertical.
+- Los documentos y las páginas de prensa van en vertical, con un paneo lento sobre la parte que dice la voz.
+- Los gráficos, rótulos y fichas se diseñan para 9:16; no se reducen desde el video largo.
+- El material real de baja resolución, que no aguanta el recorte, va enmarcado sobre un fondo diseñado del canal (nunca difuminado), a no más de 2,5 veces su tamaño.
+- Los Shorts ya programados de los videos 1 a 5 no se modifican.
+- Pendiente: una prueba de estilo sobre un Short ya hecho, para que el creador la apruebe antes de los Shorts del video 6.
+
 ## Doblaje automático de YouTube
 
 Decisión del creador del 29 de noviembre de 2026: doblaje automático activado en todos los videos (Configuración → Canal → Configuración avanzada → «Permitir el doblaje automático»), sin revisión manual antes de publicar. YouTube genera la pista en inglés (y las demás que ofrezca para el español) y la muestra según el idioma del espectador. La pista propia en inglés con ElevenLabs y la miniatura por idioma quedan como opción, solo si el creador las pide.
@@ -117,6 +128,7 @@ Conectado a la cuenta de vidIQ que usa Claude el 28 de noviembre de 2026 (cuenta
 - Ganchos: cada video de YouTube tiene uno o más reels que terminan invitando al video completo.
 - Texto de cada reel: el gancho, «Video completo en YouTube: «<título>» · Draco Fénix (enlace en la biografía).», los hashtags y, al final, «Narración con ElevenLabs.», que dice a la vez que la voz es de IA y con qué herramienta se hizo (decisión del creador del 28 de noviembre de 2026). Los reels salen el mismo día y a la misma hora que su Short de YouTube.
 - Carruseles (decisión del creador del 28 de noviembre de 2026): cada video largo tiene además un carrusel de Instagram de 6 o 7 imágenes de 1080 × 1350 que termina invitando al video completo en YouTube; la última lámina lleva la miniatura del video, la primera de la prueba A/B (decisión del creador del 28 de noviembre de 2026). Se diseñan en el lienzo «Carruseles de Instagram · Draco Fénix» y van en 10_Shorts_y_Reels/carrusel_instagram con su texto sugerido. Mismo criterio de los videos: material de archivo con su rótulo, recreaciones con «RECREACIÓN» y casos con víctimas menores de edad sin detalles.
+- Los carruseles se programan en Meta Business Suite («Create post», solo con la cuenta de Instagram marcada); los de los videos 4 y 5 salen el día del estreno a las 6:30 p. m. Desde el computador no se puede agregar canción al carrusel: si el creador la quiere, se agrega desde la app del celular. Si el editor se queda en «We're having trouble completing your request», se revisa la lista de programados antes de repetir: con ese aviso, el carrusel del video 5 sí quedó programado.
 - Ningún reel ni carrusel se publica sin que el creador lo apruebe.
 
 ## TikTok (@dracofenix_)
