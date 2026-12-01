@@ -70,7 +70,15 @@ Meta a corto plazo del creador (24 de noviembre de 2026): monetizar pronto, con 
 
 Después de la entrada con material real, la voz dice quién habla, qué formato es y el título del video, para que la serie se recuerde: «Soy Draco Fénix, y esto no es un top: son tres casos…» y, al final del gancho, «Esto es «<título del video>»». Luego sigue la frase del canal y «Abramos el expediente, detective».
 
-- Aclaración del creador del 1 de diciembre de 2026: antes de «Soy Draco Fénix» solo suena y se ve material real del caso (audios, videos o documentos oficiales), sin que el narrador cuente nada. Lo único que la voz cuenta del caso en el gancho va después de «Soy Draco Fénix…»: el formato, un contexto breve con sus documentos en pantalla y el título. La historia empieza después de «Abramos el expediente, detective».
+Estructura obligatoria del gancho (aclarada por el creador el 1 de diciembre de 2026; no se cambia sin que él lo pida):
+
+1. Entrada, antes de «Soy Draco Fénix»: material real del caso en pantalla (videos, fotos, documentos oficiales) y, si existe, audio real. La voz de ElevenLabs sí puede sonar aquí, pero solo como introducción y contexto: el lugar, la época, el ambiente o una pregunta que abre. Casi no toca el caso en materia: ni los hechos, ni los nombres, ni el giro.
+2. «Soy Draco Fénix, y esto no es un top: …»: aquí entra el caso. La voz dice el formato y da el contexto del caso en pocas frases, cada una con su documento real en pantalla.
+3. «Esto es «<título del video>»».
+4. La frase del canal: «Aquí no te cuento el cuento: te cuento la historia y la investigación».
+5. «Abramos el expediente, detective». La historia en detalle empieza después.
+
+Ejemplo, video 10: audio real de la Gobernación del Cesar → entrada narrada de contexto («Fin de año en Aguachica…») → audio real del general Triana → «Soy Draco Fénix, y esto no es un top. Es un solo expediente…». Error que no se repite: en la primera versión del gancho del video 10, el narrador contó la escena y el ataque antes de «Soy Draco Fénix».
 
 ## Calendario de publicación
 
