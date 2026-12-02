@@ -65,22 +65,22 @@
       "nota": "Voz limpia a −18 LUFS y audio real de la Gobernación del Cesar y del Ministerio de Defensa a −20,5 LUFS, con su subtítulo donde la fuente no lo trae. Mezcla con música por bloque que baja bajo la voz, papel y acetato en cada cambio de plano, y máster a −14,1 LUFS (pico −2,0 dBTP)."
     },
     "10": {
-      "estado": "hecho",
+      "estado": "en_curso",
       "plan": "2026-12-16",
-      "real": "2026-12-01",
-      "nota": "Corte v1 aprobado por el creador el 1 de diciembre a las 2:38 p. m. Dura 13:48 en 116 planos: 431 s de material real (156 s de fotos y videos y 275 s de documentos y prensa en pantalla), 117 s de archivo y 280 s de gráficos; en los primeros 30 s, 26 s reales y nada de archivo. Revisión de planos sin errores: 26 clips de Canva Pro, ninguno repetido. Exportado en Filmora en 4K (3840 x 2160, 37,5 Mbps) con la mezcla aprobada: -14,1 LUFS y pico -2,0 dBTP; imagen comparada con el corte v1 (SSIM 0,9989 en 1.657 cuadros). Archivo para subir: 07_Exportados/video6_los_confundieron_4k.mp4. Subtítulos en español listos."
+      "real": null,
+      "nota": "Corte v2 en curso (pedido del creador del 1 de diciembre, 8:00 p. m.): gancho nuevo que muestra y narra lo que pasó con las cámaras de seguridad y el audio real del fiscal (Canal TRO, 25 de junio de 2026), más material real cuando la voz cuenta los hechos y caras de víctimas y procesados sin difuminar (policías, CTI y transeúntes sí). Gancho v2 enviado para aprobación antes de grabar la voz. El corte v1 (13:48) queda en 99_Archivo_de_trabajo."
     },
     "11": {
-      "estado": "hecho",
+      "estado": "en_curso",
       "plan": "2026-12-16",
-      "real": "2026-12-01",
-      "nota": "Subido y programado el 1 de diciembre: público el jueves 17 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno: https://youtu.be/YwYix4y4Rx8. Archivo: video6_los_confundieron_4k.mp4 (imagen 4K de Filmora con la mezcla aprobada, -14,1 LUFS, pico -2,0 dBTP; verificado contra el corte v1). Título V1, descripción con capítulos, fuentes, aviso y créditos, prueba A/B de título y miniatura en dos versiones (arranca al publicarse), 15 etiquetas, subtítulos en español publicados, pantalla final importada del video 5 (el botón de suscripción se subió para no tapar los créditos), uso de IA declarado y los ajustes del video 5. Verificación de YouTube sin problemas; en YouTube Studio quedó «Programado» y sin avisos. Pendiente el 17 de diciembre: fijar el comentario y revisar que la prueba A/B haya empezado."
+      "real": null,
+      "nota": "La v1 está programada para el jueves 17 de diciembre a las 6:00 p. m. (https://youtu.be/YwYix4y4Rx8). Se reemplaza por la v2, que se sube como video nuevo con tres títulos y tres miniaturas en la prueba A/B (primera: «¿POR QUÉ ELLOS?» con «¿Los confundieron? La familia de pastores de Aguachica»); la v1 pasa a privado y no se borra sin aprobación."
     },
     "12": {
-      "estado": "en_curso",
+      "estado": "espera",
       "plan": "2026-12-17",
       "real": null,
-      "nota": "Cuatro cortes 9:16 verdadero listos para aprobación (estilo aprobado por el creador con S01 el 1 de diciembre a las 5:28 p. m.): S01 «¿A quién buscaban?» (0:53), S02 «60 días» (0:53), S03 «A un metro» (0:47) y S04 «¿Por qué ellos?» (0:43), con títulos, textos para cada red y fechas sugeridas (viernes 18 y sábado 19 de diciembre a las 7:00 p. m.; lunes 21 y martes 22 a las 12:00 p. m.). Carrusel de Instagram de 7 láminas con la base pedida el 30 de noviembre (fondo con gradientes, sellos de caucho e índice rojo), en el lienzo «Carruseles de Instagram · Draco Fénix», página «Video 6», sugerido para el jueves 17 a las 6:30 p. m. Dos historias («Hoy, 6:00 p. m.» y «Ya en YouTube») para el jueves 17. Todo en 10_Shorts_y_Reels del PC con md5 verificado. Nada se publica sin aprobación."
+      "nota": "S01 programado en YouTube el viernes 18 de diciembre a las 7:00 p. m. (Yq7s1o4u8b0). S01, S02 y S04 llevan caras difuminadas: se vuelven a renderizar desde la v2 con títulos «| Caso del pastor Lora», #PastorLora y el enlace nuevo; S01 se reemplaza. Reels, carrusel e historias esperan la v2."
     },
     "13": {
       "estado": "pendiente",
@@ -205,6 +205,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "1 dic, 6:20 p. m.: cortes 9:16 S02 a S04, carrusel y dos historias del video 6 entregados para aprobación."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "1 dic, 8:20 p. m.: el creador pide rehacer el video 6 antes de su estreno: gancho con el clip de Canal TRO, más material real, caras sin difuminar y títulos con el pastor. S01 ya quedó programado (18 dic, 7:00 p. m.); S02 a S04, reels, carrusel e historias esperan la v2."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
