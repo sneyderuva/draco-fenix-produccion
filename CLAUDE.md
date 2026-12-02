@@ -170,6 +170,8 @@ Cuenta personal del creador reutilizada el 28 de noviembre de 2026 (antes @morph
 - Las 16 publicaciones anteriores (covers musicales) quedaron en «Solo yo»: no se borran ni se vuelven a abrir.
 - Sigue como cuenta personal, no de empresa.
 - Conectada a vidIQ el 28 de noviembre de 2026: los Shorts se programan desde ahí, a la misma hora que en YouTube e Instagram. El nombre «Draco Fénix», la foto y la presentación quedaron en revisión de TikTok ese día y ya se ven en público desde la noche del 28 (verificado a las 8:00 p. m.; la foto coincide con la del canal de YouTube).
+- Cómo se programan (video 6, 2 de diciembre de 2026): el creador carga los cortes con el cargador de vidIQ que se abre en el chat (vidiq_file_upload), escogiendo los archivos de YOUTUBE/VERTICALES desde la app de escritorio del PC; desde la nube de Claude no se llega al almacenamiento de vidIQ. Los archivos se verifican con md5 contra los originales, se arma un borrador por corte y se programa con su aprobación. Lo que el creador eligió para TikTok: público, con comentarios, confirmación de música aceptada y etiqueta de contenido con IA. vidIQ guarda la publicación y la envía a su hora, sin el límite de 10 días de TikTok Studio (de 15 minutos a 10 días); antes de esa hora no aparece en TikTok Studio. Publicar en TikTok, YouTube, Instagram o Facebook por vidIQ no gasta créditos (solo X los cobra).
+- El Chrome del PC tiene TikTok abierto con la cuenta @synaris.shop (Synaris Corp, otro negocio del creador): ahí no se sube nada de Draco Fénix, y esa sesión no se cierra sin que el creador lo pida.
 - Mismo criterio de tono y de texto que los reels de Instagram; nada se publica sin que el creador lo apruebe.
 
 ## Facebook (página Draco Fénix)

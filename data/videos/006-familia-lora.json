@@ -77,10 +77,10 @@
       "nota": "v2 subida de nuevo y programada el 2 de diciembre a las 5:05 a. m. (la primera carga, Bz5F2KrjZN8, quedó detenida en 58 % cuando el PC se suspendió y pasó a privado): https://youtu.be/sDQfMkzKKig, jueves 17 de diciembre, 6:00 p. m. Prueba A/B con tres títulos y tres miniaturas, descripción con capítulos v2, 19 etiquetas, subtítulos v2, pantalla final (importada del video 5 y ajustada), IA declarada. Sin avisos en Studio. La v1 (YwYix4y4Rx8) sigue en privado."
     },
     "12": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-17",
-      "real": null,
-      "nota": "Shorts rediseñados (aprobados el 2 de diciembre, 5:44 a. m.) programados en YouTube y como reels de Facebook e Instagram, a la misma hora: S01 viernes 18 y S02 sábado 19 de diciembre a las 7:00 p. m.; S03 lunes 21 y S04 martes 22 a las 12:00 p. m. Los cuatro reels pasaron la revisión de derechos de Facebook y se ven en el Planner. El S01 anterior (Yq7s1o4u8b0) pasó a privado. En Instagram también están el carrusel (jueves 17, 6:30 p. m.) y las dos historias (12:00 p. m. y 6:30 p. m.). Falta TikTok, que se programa desde el 8 de diciembre."
+      "real": "2026-12-02",
+      "nota": "Cuatro cortes verticales con el rediseño aprobado el 2 de diciembre (5:44 a. m.), programados a la misma hora en YouTube Shorts, reels de Facebook e Instagram y TikTok: S01 viernes 18 y S02 sábado 19 de diciembre a las 7:00 p. m.; S03 lunes 21 y S04 martes 22 a las 12:00 p. m. TikTok va por vidIQ (público, con comentarios y etiqueta de IA). El S01 anterior (Yq7s1o4u8b0) quedó en privado."
     },
     "13": {
       "estado": "pendiente",
@@ -240,6 +240,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "2 de diciembre, 7:20 a. m.: reels S02, S03 y S04 del video 6 programados en Facebook e Instagram; los cuatro verificados en el Planner."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "2 de diciembre, 8:10 a. m.: los cuatro cortes del video 6 programados en TikTok por vidIQ, con la aprobación del creador; con eso quedan programados en las cuatro redes. Pendiente para el 17: «Video relacionado» en cada Short, comentario fijado y prueba A/B."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
