@@ -145,7 +145,7 @@ function cronograma() {
 }
 
 // Ficha de cada video
-const NOMBRES_ENLACE = { youtube: 'Video en YouTube', documento: 'Documento de producción', miniaturas: 'Miniaturas', canva: 'Diseño en Canva' };
+const NOMBRES_ENLACE = { youtube: 'Video en YouTube', documento: 'Documento de producción', guion: 'Guion', cobertura_material_real: 'Cobertura de material real', miniaturas: 'Miniaturas', canva: 'Diseño en Canva' };
 
 function videos() {
   const id = location.hash.split('/')[1];

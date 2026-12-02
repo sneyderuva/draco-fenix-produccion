@@ -23,10 +23,10 @@
       "nota": "Investigación terminada el 2 de diciembre de 2026 (documento del caso). Resuelto: la llamada de Arizona fue el 20 de enero de 2023, hacia las 4:55 p. m. (audio del 911 entregado a CNN); los mensajes de «Sarai» están en la sentencia (párrafos 15 a 17) y en lo que leyó la fiscal el 5 de julio de 2023; el boletín de Némesis-R salió el 1 de agosto de 2026 y se publicó de nuevo el 13. Queda por revisar antes del guion final y otra vez antes del estreno: la decisión del juez Neff sobre el expediente de OpenAI (anunciada para mediados de diciembre). La situación judicial de los seis capturados de Némesis-R no aparece publicada: se nombran «capturados»."
     },
     "3": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-12",
-      "real": null,
-      "nota": "Segunda ronda de material real con el guion aprobado (pedido del creador del 2 de diciembre, 2:35 p. m.): lista de cobertura por frase y búsqueda de los huecos (videos y audios oficiales, lugares, páginas con el párrafo exacto)."
+      "real": "2026-12-02",
+      "nota": "Segunda ronda de material real (2 de diciembre, tarde): 75 archivos con crédito. Cobertura del guion aprobado: 83 de 86 frases (96,5 %) y 97 % de los segundos con material real; las 3 restantes son gráficos del canal. Nuevo: video oficial de la rueda de prensa de la Fiscalía de Florida (1080p, voz real del fiscal), alerta oficial de FSU, comunicado de la CPS, fotos de las víctimas y una foto libre de cada lugar que nombra la voz. Pendiente: aprobar la propuesta de voz real del fiscal en el bloque 3 y la foto de reseña de Ikner."
     },
     "4": {
       "estado": "hecho",
@@ -108,7 +108,8 @@
   ],
   "enlaces": {
     "documento": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL",
-    "guion": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL#ce0a4ae9-bf34"
+    "guion": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL#ce0a4ae9-bf34",
+    "cobertura_material_real": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL#7a43b666-b07a"
   },
   "metricas": null,
   "bitacora": [
@@ -135,6 +136,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "Guion del video 7 aprobado (2 de diciembre, 2:35 p. m.). El creador pidió priorizar el material real: segunda ronda de búsqueda con la lista de cobertura por frase."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "Video 7: segunda ronda de material real terminada; cobertura de 96,5 % de las frases con material real y propuesta de voz real del fiscal de Florida para el bloque 3."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
