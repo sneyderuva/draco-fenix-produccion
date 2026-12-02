@@ -17,22 +17,22 @@
       "nota": "Tema escogido por el creador el 2 de diciembre de 2026 (11:55 a. m.) y enfoque aprobado el mismo día: arma (voces clonadas), cómplice (el chatbot «Sarai» de Windsor) e investigada (ChatGPT en el caso FSU)."
     },
     "2": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-11",
-      "real": null,
-      "nota": "Primera vuelta en el documento del caso (2 de diciembre): los tres casos con fuentes oficiales (Senado de EE. UU., Policía Nacional, sentencia británica y Fiscalía General de Florida). Fichas EN DEBATE: si «Sarai» animó a Chail (el juez no se pronunció) y si ChatGPT aconsejó el ataque de FSU (acusación sin cargos). Falta: el mes de la llamada de Arizona, la situación judicial de Némesis-R, los mensajes citados en el juicio de Chail y la decisión del juez Neff sobre el expediente de OpenAI (anunciada para mediados de diciembre)."
+      "real": "2026-12-02",
+      "nota": "Investigación terminada el 2 de diciembre de 2026 (documento del caso). Resuelto: la llamada de Arizona fue el 20 de enero de 2023, hacia las 4:55 p. m. (audio del 911 entregado a CNN); los mensajes de «Sarai» están en la sentencia (párrafos 15 a 17) y en lo que leyó la fiscal el 5 de julio de 2023; el boletín de Némesis-R salió el 1 de agosto de 2026 y se publicó de nuevo el 13. Queda por revisar antes del guion final y otra vez antes del estreno: la decisión del juez Neff sobre el expediente de OpenAI (anunciada para mediados de diciembre). La situación judicial de los seis capturados de Némesis-R no aparece publicada: se nombran «capturados»."
     },
     "3": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-12",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-02",
+      "nota": "Material real en 05_Evidencias (2 de diciembre de 2026): 41 archivos verificados con md5 en el PC. Dos tramos del video del Senado con la voz real de DeStefano (15 min 24 s), su declaración escrita, la sentencia de Chail, 13 fotos oficiales (Fiscalía de Florida, Policía Metropolitana de Londres y Policía Nacional), 14 capturas de páginas oficiales y titulares de prensa (NPR, WTXL, FOX49, CNN y PA) y 6 lugares con licencia libre (Windsor y el campus de FSU). Créditos en 00_creditos_material_real.tsv. Sin foto libre de la Unión Estudiantil actual de FSU."
     },
     "4": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-13",
       "real": null,
-      "nota": ""
+      "nota": "Tabla de verificación de cada dato del guion, con su fuente y su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?)."
     },
     "5": {
       "estado": "pendiente",
@@ -122,6 +122,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "Documento de investigación del video 7 creado y llenado con los tres casos; novedad del 1 de diciembre: la defensa del acusado de FSU pidió las pruebas de la investigación contra OpenAI."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "Paso 3 del video 7: material real reunido y copiado al PC (05_Evidencias, 41 archivos, md5 verificado)."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
