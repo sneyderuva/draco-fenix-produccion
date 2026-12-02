@@ -1,0 +1,102 @@
+{
+  "id": "008-breton",
+  "numero": 8,
+  "caso": "Caso Bretón (Córdoba, España, 2011)",
+  "titulo_trabajo": "Caso Bretón: la investigación",
+  "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+  "angulo": "Por confirmar con el creador antes de investigar: la versión propia del caso propuesta para el video 7, contada desde la investigación.",
+  "duracion_objetivo_min": 15,
+  "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+  "demanda": "Pendiente de medir.",
+  "fecha_publicacion_plan": "2026-12-24",
+  "pasos": {
+    "1": {
+      "estado": "en_curso",
+      "plan": "2026-12-14",
+      "real": null,
+      "nota": "Tema escogido por el creador para el video 7 y movido al video 8 el 2 de diciembre de 2026. Falta confirmar el enfoque antes de investigar."
+    },
+    "2": {
+      "estado": "pendiente",
+      "plan": "2026-12-15",
+      "real": null,
+      "nota": ""
+    },
+    "3": {
+      "estado": "pendiente",
+      "plan": "2026-12-16",
+      "real": null,
+      "nota": ""
+    },
+    "4": {
+      "estado": "pendiente",
+      "plan": "2026-12-17",
+      "real": null,
+      "nota": ""
+    },
+    "5": {
+      "estado": "pendiente",
+      "plan": "2026-12-18",
+      "real": null,
+      "nota": ""
+    },
+    "6": {
+      "estado": "pendiente",
+      "plan": "2026-12-19",
+      "real": null,
+      "nota": ""
+    },
+    "7": {
+      "estado": "pendiente",
+      "plan": "2026-12-20",
+      "real": null,
+      "nota": ""
+    },
+    "8": {
+      "estado": "pendiente",
+      "plan": "2026-12-21",
+      "real": null,
+      "nota": ""
+    },
+    "9": {
+      "estado": "pendiente",
+      "plan": "2026-12-22",
+      "real": null,
+      "nota": ""
+    },
+    "10": {
+      "estado": "pendiente",
+      "plan": "2026-12-23",
+      "real": null,
+      "nota": ""
+    },
+    "11": {
+      "estado": "pendiente",
+      "plan": "2026-12-23",
+      "real": null,
+      "nota": ""
+    },
+    "12": {
+      "estado": "pendiente",
+      "plan": "2026-12-24",
+      "real": null,
+      "nota": ""
+    },
+    "13": {
+      "estado": "pendiente",
+      "plan": "2026-12-31",
+      "real": null,
+      "nota": ""
+    }
+  },
+  "fuentes": [],
+  "enlaces": {},
+  "metricas": null,
+  "bitacora": [
+    {
+      "fecha": "2026-12-02",
+      "texto": "El caso Bretón, propuesto para el video 7, pasa al video 8 (jueves 24 de diciembre) por decisión del creador; el video 7 queda para la IA en el expediente."
+    }
+  ],
+  "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
+}

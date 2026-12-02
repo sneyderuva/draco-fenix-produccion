@@ -4,23 +4,23 @@
   "caso": "Cuando la inteligencia artificial quedó en el expediente",
   "titulo_trabajo": "La IA en el expediente: tres casos reales",
   "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
-  "angulo": "Propuesto el 2 de diciembre de 2026, pendiente de aprobación: tres casos reales en los que la inteligencia artificial quedó como prueba, en escala. El arma: voces clonadas para extorsionar (Arizona, 2023, y Bolívar y Caldas, 2026). El cómplice: el chatbot «Sarai» y el hombre de la ballesta del castillo de Windsor (2021). El investigado: los chats con ChatGPT del tiroteo de la Universidad Estatal de Florida y la investigación penal de Florida contra OpenAI (abril de 2026). La protagonista es la investigación, no la máquina.",
+  "angulo": "Aprobado por el creador el 2 de diciembre de 2026 («arma, cómplice, investigada»): tres casos reales en los que la inteligencia artificial quedó como prueba, en escala. El arma: voces clonadas para extorsionar (Arizona, 2023, y Bolívar y Caldas, 2026). El cómplice: el chatbot «Sarai» y el hombre de la ballesta del castillo de Windsor (2021). El investigado: los chats con ChatGPT del tiroteo de la Universidad Estatal de Florida y la investigación penal de Florida contra OpenAI (abril de 2026). La protagonista es la investigación, no la máquina.",
   "duracion_objetivo_min": 15,
   "formato": "Video largo de tres casos («Soy Draco Fénix, y esto no es un top: son tres casos…»): gancho de 30 segundos con material real, «Abramos el expediente», un bloque por caso con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
   "demanda": "Pendiente de medir.",
   "fecha_publicacion_plan": "2026-12-20",
   "pasos": {
     "1": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-02",
-      "real": null,
-      "nota": "Tema escogido por el creador el 2 de diciembre de 2026 (11:55 a. m.) para el video 7, en lugar del caso Bretón. Enfoque y casos propuestos; falta su aprobación."
+      "real": "2026-12-02",
+      "nota": "Tema escogido por el creador el 2 de diciembre de 2026 (11:55 a. m.) y enfoque aprobado el mismo día: arma (voces clonadas), cómplice (el chatbot «Sarai» de Windsor) e investigada (ChatGPT en el caso FSU)."
     },
     "2": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-11",
       "real": null,
-      "nota": ""
+      "nota": "Investigación de los tres casos con fuentes oficiales: Senado de EE. UU. (voz clonada de Arizona), Policía Nacional (Bolívar y Caldas), justicia británica (sentencia de Chail) y Fiscalía General de Florida (OpenAI)."
     },
     "3": {
       "estado": "pendiente",
@@ -112,6 +112,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "El creador escoge el tema de la IA para el video 7 (domingo 20 de diciembre), en lugar del caso Bretón. Enfoque y casos propuestos, pendientes de su aprobación."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "Enfoque aprobado por el creador: «arma, cómplice, investigada». Empieza la investigación (paso 2)."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
