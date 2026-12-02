@@ -68,7 +68,7 @@
       "estado": "en_curso",
       "plan": "2026-12-16",
       "real": null,
-      "nota": "Corte v2 en curso (pedido del creador del 1 de diciembre, 8:00 p. m.): gancho nuevo que muestra y narra lo que pasó con las cámaras de seguridad y el audio real del fiscal (Canal TRO, 25 de junio de 2026), más material real cuando la voz cuenta los hechos y caras de víctimas y procesados sin difuminar (policías, CTI y transeúntes sí). Gancho v2 enviado para aprobación antes de grabar la voz. El corte v1 (13:48) queda en 99_Archivo_de_trabajo."
+      "nota": "Corte v2 listo para revisión (1 de diciembre, 9:05 p. m.): 14:21 en 123 planos, −14,1 LUFS. Gancho nuevo con las cámaras de seguridad y el audio real del fiscal (Canal TRO, 25 de junio de 2026), la familia sin difuminar con sus nombres en pantalla y corte antes del ataque. Material real: 500 s (fotos y videos 232 s, antes 156 s); archivo: 83 s (antes 117 s); los primeros 30 s, todos reales. Nuevo: cartel de la Policía del 30 de diciembre de 2024 con los dos presuntos sicarios y el audio del fiscal en el Expediente 4. Vista previa del gancho y el Expediente 1 enviada al creador. Faltan los videos de Los Informantes, Noticias Caracol y Blu Radio que envíe el creador."
     },
     "11": {
       "estado": "en_curso",
@@ -209,6 +209,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "1 dic, 8:20 p. m.: el creador pide rehacer el video 6 antes de su estreno: gancho con el clip de Canal TRO, más material real, caras sin difuminar y títulos con el pastor. S01 ya quedó programado (18 dic, 7:00 p. m.); S02 a S04, reels, carrusel e historias esperan la v2."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "1 dic, 9:05 p. m.: corte v2 del video 6 renderizado; vista previa del gancho y el Expediente 1 enviada. El creador pidió usar todo el material de medios posible sin infringir normas y permitió repetir el material real de los victimarios sin glorificarlos."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
