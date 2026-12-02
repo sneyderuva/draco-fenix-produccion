@@ -29,16 +29,16 @@
       "nota": "Material real en 05_Evidencias (2 de diciembre de 2026): 41 archivos verificados con md5 en el PC. Dos tramos del video del Senado con la voz real de DeStefano (15 min 24 s), su declaración escrita, la sentencia de Chail, 13 fotos oficiales (Fiscalía de Florida, Policía Metropolitana de Londres y Policía Nacional), 14 capturas de páginas oficiales y titulares de prensa (NPR, WTXL, FOX49, CNN y PA) y 6 lugares con licencia libre (Windsor y el campus de FSU). Créditos en 00_creditos_material_real.tsv. Sin foto libre de la Unión Estudiantil actual de FSU."
     },
     "4": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-13",
-      "real": null,
-      "nota": "Tabla de verificación de cada dato del guion, con su fuente y su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?)."
+      "real": "2026-12-02",
+      "nota": "Verificación terminada el 2 de diciembre de 2026: 41 datos del guion revisados contra su fuente abierta (37 CONFIRMADO, 2 EN DEBATE y 2 ¿PURA CARRETA?), en el documento del caso. Antes de grabar la voz se revisa otra vez la decisión del juez Neff sobre el expediente de OpenAI."
     },
     "5": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-14",
       "real": null,
-      "nota": ""
+      "nota": "Guion v1 enviado al creador para aprobar el 2 de diciembre de 2026 (pestaña «Guion v1» del documento y 02_Guion en el PC): gancho con la estructura del canal, 1.738 palabras de voz y 81 segundos de audio real del Senado (13 fragmentos, sin los nombres de las hijas de DeStefano); unos 14 minutos. Título con mejor puntaje en vidIQ: «Le clonaron la voz a su hija: 3 casos reales donde la IA quedó en el expediente» (92)."
     },
     "6": {
       "estado": "pendiente",
@@ -107,7 +107,8 @@
     }
   ],
   "enlaces": {
-    "documento": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL"
+    "documento": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL",
+    "guion": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL#ce0a4ae9-bf34"
   },
   "metricas": null,
   "bitacora": [
@@ -126,6 +127,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "Paso 3 del video 7: material real reunido y copiado al PC (05_Evidencias, 41 archivos, md5 verificado)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "Guion v1 del video 7 listo para aprobar; falta que el creador decida si la voz dice al final que también es de IA."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
