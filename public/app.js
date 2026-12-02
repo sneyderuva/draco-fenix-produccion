@@ -25,6 +25,8 @@ const estadoDe = (v, p) => pasoDe(v, p.id).estado || 'pendiente';
 const hechos = (v) => datos.pasos.filter((p) => estadoDe(v, p) === 'hecho').length;
 const terminado = (v) => hechos(v) === datos.pasos.length;
 const porFecha = (a, b) => (a.fecha_publicacion_plan || '9999').localeCompare(b.fecha_publicacion_plan || '9999');
+// Los casos se listan del video más reciente al primero (pedido del creador del 2 de diciembre de 2026).
+const porNumeroDesc = (a, b) => (Number(b.numero) || 0) - (Number(a.numero) || 0) || porFecha(b, a);
 
 const chip = (e) => `<span class="estado ${esc(e)}">${esc(ESTADOS[e] || e)}</span>`;
 function barra(valor, meta, etiqueta) {
@@ -100,13 +102,13 @@ function tablero() {
     ? `<section class="alerta" aria-labelledby="t-espera"><h2 id="t-espera">Espera al creador</h2><ul>${esperas.map(({ v, p, s }) =>
       `<li><b>${esc(v.caso)}</b>: ${p.id}. ${esc(p.nombre)}${s.nota ? `<span>${esc(s.nota)}</span>` : ''}</li>`).join('')}</ul></section>`
     : '<p class="alerta vacia">Nada espera al creador en este momento.</p>';
-  const abiertos = datos.videos.filter((v) => !terminado(v)).sort(porFecha);
-  const cerrados = datos.videos.filter(terminado).sort(porFecha);
+  const abiertos = datos.videos.filter((v) => !terminado(v)).sort(porNumeroDesc);
+  const cerrados = datos.videos.filter(terminado).sort(porNumeroDesc);
   const archivo = cerrados.length
     ? `<details class="archivo" data-clave="archivo"><summary>Casos cerrados (${cerrados.length})</summary><ul>${cerrados.map((v) =>
       `<li><a href="#videos/${esc(v.id)}">Video ${esc(v.numero)}: ${esc(v.caso)}</a><span>${fmtFecha(v.fecha_publicacion_plan, LARGO)}</span></li>`).join('')}</ul></details>`
     : '';
-  return `<div class="cabeza"><h1>Tablero</h1><p class="sub">Lo que falta en cada caso, en el orden en que sale. Lo terminado queda plegado.</p></div>
+  return `<div class="cabeza"><h1>Tablero</h1><p class="sub">Lo que falta en cada caso, del video más reciente al primero. Lo terminado queda plegado.</p></div>
     ${alerta}${medidores()}
     <h2>Casos en producción</h2>
     ${abiertos.length ? `<div class="expedientes">${abiertos.map(expediente).join('')}</div>` : '<p class="sub">No hay casos abiertos. El siguiente caso se registra con su archivo en data/videos.</p>'}
@@ -147,8 +149,9 @@ const NOMBRES_ENLACE = { youtube: 'Video en YouTube', documento: 'Documento de p
 
 function videos() {
   const id = location.hash.split('/')[1];
-  const lista = datos.videos.slice().sort(porFecha);
-  const v = lista.find((x) => x.id === id) || lista.find((x) => !terminado(x)) || lista[0];
+  const lista = datos.videos.slice().sort(porNumeroDesc);
+  // Sin video elegido, abre el próximo que sale.
+  const v = lista.find((x) => x.id === id) || datos.videos.slice().sort(porFecha).find((x) => !terminado(x)) || lista[0];
   if (!v) return '<div class="cabeza"><h1>Videos</h1><p class="sub">Aún no hay videos. Cada video nuevo es un archivo en data/videos.</p></div>';
   const selector = lista.length > 1
     ? `<nav class="selector" aria-label="Videos">${lista.map((x) => `<a href="#videos/${esc(x.id)}"${x.id === v.id ? ' aria-current="page"' : ''}><span>Video ${esc(x.numero)}</span>${esc(x.caso)}</a>`).join('')}</nav>`
