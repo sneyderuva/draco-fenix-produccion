@@ -41,10 +41,10 @@
       "nota": "Guion v2 aprobado el 2 de diciembre (3:50 p. m.): la v1 más seis citas con la voz real del fiscal general de Florida (63 s) y las notas de pantalla de la segunda ronda de material real. Archivo completo en el PC (02_Guion); resumen de cambios en el documento."
     },
     "6": {
-      "estado": "espera",
+      "estado": "hecho",
       "plan": "2026-12-15",
-      "real": null,
-      "nota": "Miniaturas definidas por el creador el 2 de diciembre (4:34 p. m.): prueba A/B con las tres tal como están (C tríptico, vidIQ 88; B «SU NOVIA ERA UNA IA», 48; A «NO ERA SU HIJA», 25). Se configura en YouTube Studio cuando el video esté subido. Falta definir los títulos: el creador los revisa antes de puntuarlos de nuevo en vidIQ (quedan 15 créditos)."
+      "real": "2026-12-02",
+      "nota": "Definido por el creador el 2 de diciembre. Títulos de la prueba A/B (4:47 p. m.): 1) «Le clonaron la voz a su hija: 3 casos reales donde la IA quedó en el expediente» (vidIQ 92); 2) «¿Puede una IA ser cómplice de un crimen? 3 casos reales» (84); 3) «La IA en el expediente: voz clonada, un chatbot cómplice y ChatGPT investigado» (81). Miniaturas de la prueba A/B, tal como están (4:34 p. m.): C tríptico «ARMA · CÓMPLICE · INVESTIGADA» (88), B «SU NOVIA ERA UNA IA» (48) y A «NO ERA SU HIJA» (25). La prueba se configura en YouTube Studio cuando el video esté subido."
     },
     "7": {
       "estado": "pendiente",
@@ -144,6 +144,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "Video 7: guion v2 con la voz real del fiscal, tres miniaturas para escoger y voz grabada (menos el bloque 3, que espera la decisión del juez)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "Video 7: títulos y miniaturas de la prueba A/B aprobados por el creador."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
