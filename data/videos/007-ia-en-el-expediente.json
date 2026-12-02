@@ -20,7 +20,7 @@
       "estado": "en_curso",
       "plan": "2026-12-11",
       "real": null,
-      "nota": "Investigación de los tres casos con fuentes oficiales: Senado de EE. UU. (voz clonada de Arizona), Policía Nacional (Bolívar y Caldas), justicia británica (sentencia de Chail) y Fiscalía General de Florida (OpenAI)."
+      "nota": "Primera vuelta en el documento del caso (2 de diciembre): los tres casos con fuentes oficiales (Senado de EE. UU., Policía Nacional, sentencia británica y Fiscalía General de Florida). Fichas EN DEBATE: si «Sarai» animó a Chail (el juez no se pronunció) y si ChatGPT aconsejó el ataque de FSU (acusación sin cargos). Falta: el mes de la llamada de Arizona, la situación judicial de Némesis-R, los mensajes citados en el juicio de Chail y la decisión del juez Neff sobre el expediente de OpenAI (anunciada para mediados de diciembre)."
     },
     "3": {
       "estado": "pendiente",
@@ -106,7 +106,9 @@
       "nota": "Caso 1 en Colombia: videollamadas con IA del 17 de marzo de 2026. Por abrir y verificar en el paso 2."
     }
   ],
-  "enlaces": {},
+  "enlaces": {
+    "documento": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL"
+  },
   "metricas": null,
   "bitacora": [
     {
@@ -116,6 +118,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "Enfoque aprobado por el creador: «arma, cómplice, investigada». Empieza la investigación (paso 2)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "Documento de investigación del video 7 creado y llenado con los tres casos; novedad del 1 de diciembre: la defensa del acusado de FSU pidió las pruebas de la investigación contra OpenAI."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
