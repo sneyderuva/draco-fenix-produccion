@@ -80,7 +80,7 @@
       "estado": "hecho",
       "plan": "2026-12-17",
       "real": "2026-12-02",
-      "nota": "Cuatro cortes verticales con el rediseño aprobado el 2 de diciembre (5:44 a. m.), programados a la misma hora en YouTube Shorts, reels de Facebook e Instagram y TikTok: S01 viernes 18 y S02 sábado 19 de diciembre a las 7:00 p. m.; S03 lunes 21 y S04 martes 22 a las 12:00 p. m. TikTok va por vidIQ (público, con comentarios y etiqueta de IA). El S01 anterior (Yq7s1o4u8b0) quedó en privado."
+      "nota": "Cuatro cortes verticales con el rediseño aprobado el 2 de diciembre (5:44 a. m.), programados a la misma hora en YouTube Shorts, reels de Facebook e Instagram y TikTok: S01 viernes 18 y S02 sábado 19 de diciembre a las 7:00 p. m.; S03 lunes 21 y S04 martes 22 a las 12:00 p. m. TikTok va por TikTok Studio (público, con comentarios y etiqueta de IA): lo programado por vidIQ no quedó en la lista de la cuenta conectada. El S01 anterior (Yq7s1o4u8b0) quedó en privado."
     },
     "13": {
       "estado": "pendiente",
@@ -244,6 +244,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "2 de diciembre, 8:10 a. m.: los cuatro cortes del video 6 programados en TikTok por vidIQ, con la aprobación del creador; con eso quedan programados en las cuatro redes. Pendiente para el 17: «Video relacionado» en cada Short, comentario fijado y prueba A/B."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "2 de diciembre, 6:40 p. m.: los cuatro cortes programados de nuevo en TikTok, esta vez desde TikTok Studio, porque no aparecían en TikTok ni en vidIQ. Verificados en la lista de TikTok Studio con sus fechas y horas."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
