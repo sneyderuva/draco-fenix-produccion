@@ -38,13 +38,13 @@
       "estado": "hecho",
       "plan": "2026-12-14",
       "real": "2026-12-02",
-      "nota": "Guion v1 aprobado por el creador el 2 de diciembre de 2026, 2:35 p. m. (pestaña «Guion v1» del documento). Antes de grabar el bloque 3 se revisa la decisión del juez Neff."
+      "nota": "Guion v2 aprobado el 2 de diciembre (3:50 p. m.): la v1 más seis citas con la voz real del fiscal general de Florida (63 s) y las notas de pantalla de la segunda ronda de material real. Archivo completo en el PC (02_Guion); resumen de cambios en el documento."
     },
     "6": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-15",
       "real": null,
-      "nota": ""
+      "nota": "Título por defecto: «Le clonaron la voz a su hija: 3 casos reales donde la IA quedó en el expediente» (vidIQ 92). Tres miniaturas enviadas al creador el 2 de diciembre para escoger el orden de la prueba A/B: A «NO ERA SU HIJA», B «SU NOVIA ERA UNA IA» y C tríptico «ARMA · CÓMPLICE · INVESTIGADA». Sin puntaje de vidIQ: a la cuenta le quedan 4 créditos y cada puntaje cuesta 5."
     },
     "7": {
       "estado": "pendiente",
@@ -53,10 +53,10 @@
       "nota": ""
     },
     "8": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-17",
       "real": null,
-      "nota": ""
+      "nota": "Voz grabada el 2 de diciembre (David, Eleven v4): gancho, bloque 1, bloque 2 y cierre, una toma cada uno (8.102 créditos). En revisión palabra por palabra con dos transcriptores. El bloque 3 se graba cuando el juez Neff decida sobre el expediente de OpenAI (mediados de diciembre)."
     },
     "9": {
       "estado": "pendiente",
@@ -140,6 +140,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "Video 7: segunda ronda de material real terminada; cobertura de 96,5 % de las frases con material real y propuesta de voz real del fiscal de Florida para el bloque 3."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "Video 7: guion v2 con la voz real del fiscal, tres miniaturas para escoger y voz grabada (menos el bloque 3, que espera la decisión del juez)."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
