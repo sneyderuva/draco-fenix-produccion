@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-17",
       "real": null,
-      "nota": "Shorts rediseñados (aprobado por el creador el 2 de diciembre, 5:44 a. m., con la prueba S01): cuadro completo en movimiento, cámaras de seguridad con mira, audio real con onda, nombres sobre la foto, subtítulos cortos y barra de progreso; salen del corte v2. S01 0:56, S02 1:00, S03 0:46, S04 0:42, a −14 LUFS, en 10_Shorts_y_Reels y VERTICALES. Carrusel e historias con el título y la miniatura nuevos. Falta programar: Shorts (18, 19, 21 y 22 de diciembre), reels, carrusel e historias (17 de diciembre) y TikTok (desde el 8)."
+      "nota": "Shorts rediseñados (aprobados el 2 de diciembre, 5:44 a. m.) programados en YouTube el 2 de diciembre: S01 viernes 18 y S02 sábado 19 de diciembre a las 7:00 p. m.; S03 lunes 21 y S04 martes 22 a las 12:00 p. m. El S01 anterior (Yq7s1o4u8b0) pasó a privado. En Instagram ya están programados el carrusel (jueves 17, 6:30 p. m.) y las dos historias (12:00 p. m. y 6:30 p. m.). Faltan los reels de Facebook e Instagram a las mismas horas y TikTok desde el 8 de diciembre."
     },
     "13": {
       "estado": "pendiente",
@@ -136,7 +136,12 @@
     "guion": "https://claude.ai/artifact/9PE6iToU5awe6UqLBbrBku#4253f91f-31bf",
     "youtube": "https://youtu.be/sDQfMkzKKig",
     "youtube_v1_privado": "https://youtu.be/YwYix4y4Rx8",
-    "youtube_carga_detenida_privado": "https://youtu.be/Bz5F2KrjZN8"
+    "youtube_carga_detenida_privado": "https://youtu.be/Bz5F2KrjZN8",
+    "short_s01": "https://youtube.com/shorts/5TnWK2YkfOE",
+    "short_s02": "https://youtube.com/shorts/NuIFDQ3QTWA",
+    "short_s03": "https://youtube.com/shorts/-ThRfeBrDc0",
+    "short_s04": "https://youtube.com/shorts/sd5lsX4cI5c",
+    "short_s01_anterior_privado": "https://youtube.com/shorts/Yq7s1o4u8b0"
   },
   "metricas": null,
   "bitacora": [
@@ -223,6 +228,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "2 dic, 5:20 a. m.: video 6 v2 subido de nuevo (sDQfMkzKKig) y programado para el 17; Shorts rehechos con el estilo de las historias (prueba S01 para aprobar); carrusel e historias con el título y la miniatura nuevos; limpieza de _to_delete (11,3 GB)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "texto": "2 de diciembre, 6:20 a. m.: cuatro Shorts del video 6 programados en YouTube; S01 anterior a privado."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
