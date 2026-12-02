@@ -2,7 +2,7 @@
   "id": "006-familia-lora",
   "numero": 6,
   "caso": "La masacre de la familia Lora (2024)",
-  "titulo_trabajo": "¿Los confundieron? El caso real de la familia Lora en Colombia",
+  "titulo_trabajo": "¿Los confundieron? La familia de pastores de Aguachica",
   "titulo_nota": "Aprobado por el creador el 1 de diciembre de 2026 como versión 1 de la prueba A/B (vidIQ 95). Versión 2: «¿Los confundieron? Lo que reveló la Fiscalía del caso Lora». El título de trabajo anterior, con «masacre», sacó 84.",
   "angulo": "Aguachica, Cesar, 29 de diciembre de 2024. Según la Fiscalía, el plan apuntaba a otra mujer y los sicarios terminaron matando a la familia Lora. El expediente reconstruye el error, la reunión previa de los capturados y lo que la investigación ha probado casi dos años después.",
   "duracion_objetivo_min": 15,
@@ -65,16 +65,16 @@
       "nota": "Voz limpia a −18 LUFS y audio real de la Gobernación del Cesar y del Ministerio de Defensa a −20,5 LUFS, con su subtítulo donde la fuente no lo trae. Mezcla con música por bloque que baja bajo la voz, papel y acetato en cada cambio de plano, y máster a −14,1 LUFS (pico −2,0 dBTP)."
     },
     "10": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-16",
-      "real": null,
-      "nota": "Corte v2 listo para revisión (1 de diciembre, 9:05 p. m.): 14:21 en 123 planos, −14,1 LUFS. Gancho nuevo con las cámaras de seguridad y el audio real del fiscal (Canal TRO, 25 de junio de 2026), la familia sin difuminar con sus nombres en pantalla y corte antes del ataque. Material real: 500 s (fotos y videos 232 s, antes 156 s); archivo: 83 s (antes 117 s); los primeros 30 s, todos reales. Nuevo: cartel de la Policía del 30 de diciembre de 2024 con los dos presuntos sicarios y el audio del fiscal en el Expediente 4. Vista previa del gancho y el Expediente 1 enviada al creador. Faltan los videos de Los Informantes, Noticias Caracol y Blu Radio que envíe el creador."
+      "real": "2026-12-01",
+      "nota": "Corte v2 aprobado por el creador el 1 de diciembre a las 9:21 p. m.: 14:21 en 123 planos, gancho con las cámaras de seguridad y el audio real del fiscal (Canal TRO), la familia sin difuminar y corte antes del ataque. Exportación 4K de Filmora (9:52 p. m., 37,6 Mbps) con la mezcla aprobada: −14,1 LUFS, pico −2,1 dBTP; duración idéntica al corte y diez puntos de imagen con SSIM de 0,998 o más. Revisión en 06_Edicion_Filmora/verificacion_exportacion_4k_v2.txt."
     },
     "11": {
       "estado": "en_curso",
       "plan": "2026-12-16",
       "real": null,
-      "nota": "La v1 está programada para el jueves 17 de diciembre a las 6:00 p. m. (https://youtu.be/YwYix4y4Rx8). Se reemplaza por la v2, que se sube como video nuevo con tres títulos y tres miniaturas en la prueba A/B (primera: «¿POR QUÉ ELLOS?» con «¿Los confundieron? La familia de pastores de Aguachica»); la v1 pasa a privado y no se borra sin aprobación."
+      "nota": "v2 subida y programada el 1 de diciembre a las 10:15 p. m. para el jueves 17 de diciembre a las 6:00 p. m.: https://youtu.be/Bz5F2KrjZN8. Prueba A/B con tres títulos y tres miniaturas (primera: «¿POR QUÉ ELLOS?» con «¿Los confundieron? La familia de pastores de Aguachica»), capítulos v2, subtítulos v2, pantalla final, IA declarada. La v1 (YwYix4y4Rx8) pasó a privado. Falta: que termine la carga y revisar la verificación de derechos de autor (fragmentos de Canal TRO)."
     },
     "12": {
       "estado": "espera",
@@ -134,7 +134,8 @@
   "enlaces": {
     "documento": "https://claude.ai/artifact/9PE6iToU5awe6UqLBbrBku",
     "guion": "https://claude.ai/artifact/9PE6iToU5awe6UqLBbrBku#4253f91f-31bf",
-    "youtube": "https://youtu.be/YwYix4y4Rx8"
+    "youtube": "https://youtu.be/Bz5F2KrjZN8",
+    "youtube_v1_privado": "https://youtu.be/YwYix4y4Rx8"
   },
   "metricas": null,
   "bitacora": [
@@ -213,6 +214,10 @@
     {
       "fecha": "2026-12-01",
       "texto": "1 dic, 9:05 p. m.: corte v2 del video 6 renderizado; vista previa del gancho y el Expediente 1 enviada. El creador pidió usar todo el material de medios posible sin infringir normas y permitió repetir el material real de los victimarios sin glorificarlos."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "1 dic, 10:17 p. m.: video 6 v2 exportado en 4K, con la mezcla aprobada, subido y programado para el 17 de diciembre (Bz5F2KrjZN8); la v1 pasó a privado."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas."
