@@ -83,10 +83,10 @@
       "nota": "Cuatro cortes verticales v1 (rediseño aprobado el 2 de diciembre, 5:44 a. m.), aprobados por el creador el 3 de diciembre con sus fechas y programados a la misma hora en YouTube Shorts, TikTok Studio y reels de Facebook e Instagram (Business Suite): S01 «No era su hija» el lunes 21 y S02 «Su novia era una IA» el martes 22 de diciembre a las 7:00 p. m.; S03 «La Fiscalía investiga a ChatGPT» el miércoles 23 y S04 «La nueva arma de los extorsionistas» el sábado 26 a las 12:00 p. m. Shorts de YouTube: S01 EiHGb_8dws0, S02 GV7be-IgmHM, S03 yJYiLxIQ1HA y S04 Ddj7QURBocA, con el enlace al video completo en la descripción. TikTok: público, con comentarios y etiqueta de contenido generado por IA; nada de este video en vidIQ. Instagram (solo @dracofenix_), domingo 20 de diciembre: historia «hoy» a las 12:00 p. m., carrusel de 7 láminas a las 6:30 p. m. e historia «ya en YouTube» a las 8:00 p. m. Todo verificado el 3 de diciembre en las listas de programados de YouTube Studio, TikTok Studio y Business Suite, con su texto completo. Pendiente el 20 de diciembre, con el video largo ya público: «Video relacionado» en los cuatro Shorts."
     },
     "13": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-27",
       "real": null,
-      "nota": ""
+      "nota": "Programado para el domingo 27 de diciembre de 2026 a las 10:00 a. m. (tarea programada): resultados de la primera semana del video, de la prueba A/B y de los cortes en cada red, comparados con los videos 5 y 6, con tres lecciones para los siguientes videos."
     }
   },
   "fuentes": [
@@ -184,6 +184,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Video 7: el creador aprobó el comentario fijado tal cual y decidió que, si el juez Neff decide antes del estreno, la novedad se agrega en la descripción y en el comentario fijado, sin volver a subir el video. Revisión final en YouTube Studio: 4K procesado, subtítulos en español, pantalla final, categoría, idioma e IA declarada."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Video 7 dado por terminado por el creador el 3 de diciembre de 2026: lo que depende de fechas sigue en tareas programadas (15 de diciembre, juez Neff; 19, derechos de autor; 20 a las 6:10 p. m., publicación, comentario fijado y Shorts enlazados; 27, análisis de resultados). Con su aprobación se vació la carpeta _to_delete del video 7 (6,4 GB)."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
