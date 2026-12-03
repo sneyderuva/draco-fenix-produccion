@@ -4,29 +4,29 @@
   "caso": "Caso Bretón (Córdoba, España, 2011)",
   "titulo_trabajo": "Caso Bretón: la investigación",
   "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
-  "angulo": "Por confirmar con el creador antes de investigar: la versión propia del caso propuesta para el video 7, contada desde la investigación.",
+  "angulo": "Aprobado por el creador el 3 de diciembre de 2026: «el error que casi lo libra». Expediente de un solo caso, contado desde la investigación: la versión del padre (los niños perdidos en un parque de Córdoba, 8 de octubre de 2011), las cámaras y las llamadas que la contradijeron, la hoguera de la finca Las Quemadillas, los huesos que la Policía Científica dio por restos de animales, los once meses perdidos y la contrapericial del antropólogo Francisco Etxeberria con 142 fotografías; juicio con jurado, 40 años de prisión (Audiencia de Córdoba, 2013) confirmados por el Supremo (2014). Cierre breve, aprobado: la confesión de 2025 en cartas al escritor Luisgé Martín, la denuncia de Ruth Ortiz y el libro retirado, sin ningún detalle del crimen. La protagonista es la investigación.",
   "duracion_objetivo_min": 15,
   "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
   "demanda": "Pendiente de medir.",
   "fecha_publicacion_plan": "2026-12-24",
   "pasos": {
     "1": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-14",
-      "real": null,
-      "nota": "Tema escogido por el creador para el video 7 y movido al video 8 el 2 de diciembre de 2026. Falta confirmar el enfoque antes de investigar."
+      "real": "2026-12-03",
+      "nota": "Enfoque aprobado por el creador el 3 de diciembre de 2026: «el error que casi lo libra» (la hoguera, los huesos dados por animales, los once meses y la contrapericial de Etxeberria), con cierre breve sobre la confesión de 2025 y el libro retirado. Víctimas menores: el hecho, la cifra y la investigación, nunca cómo ocurrió; sin imágenes de los restos; caras de los niños difuminadas."
     },
     "2": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-15",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-03",
+      "nota": "Investigación del 3 de diciembre de 2026 en el documento del caso (enlace en el tablero): cronología de 2011 a 2026, la versión del parque y lo que la contradijo (cuatro cámaras: nadie atrás a las 17:58; su ubicación a las 13:50 junto a la finca), la hoguera y el error forense (informe de noviembre de 2011: «pequeños animales»; Etxeberria, 17 de agosto de 2012: «seres humanos inmaduros»; Bermúdez de Castro: 6,22 años), el juicio (jurado unánime el 12 de julio de 2013), la sentencia (40 años; límite de cumplimiento de 25) y la confesión de 2025 con el libro retirado. Fuente oficial: nota del Supremo del 28 de julio de 2014. Quedan por confirmar en el paso 4: la hora de la llamada a Emergencias, las 142 fotografías y las sentencias completas en el CENDOJ."
     },
     "3": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-16",
       "real": null,
-      "nota": ""
+      "nota": "Material real en curso: canales oficiales de RTVE y Europa Press, nota y sentencia del Supremo, Commons (Ciudad de los Niños, Palacio de Justicia de Córdoba, Etxeberria) y páginas de prensa."
     },
     "4": {
       "estado": "pendiente",
@@ -90,12 +90,22 @@
     }
   },
   "fuentes": [],
-  "enlaces": {},
+  "enlaces": {
+    "documento": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW"
+  },
   "metricas": null,
   "bitacora": [
     {
       "fecha": "2026-12-02",
       "texto": "El caso Bretón, propuesto para el video 7, pasa al video 8 (jueves 24 de diciembre) por decisión del creador; el video 7 queda para la IA en el expediente."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "El creador aprueba el enfoque del video 8 (caso Bretón): «el error que casi lo libra», con la confesión de 2025 como cierre breve. Empieza la investigación (paso 2)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Video 8: investigación terminada en el documento del caso; empieza la descarga del material real (paso 3)."
     }
   ],
   "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
