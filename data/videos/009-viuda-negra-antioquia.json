@@ -1,0 +1,118 @@
+{
+  "id": "009-viuda-negra-antioquia",
+  "numero": 9,
+  "caso": "Esneda Ruiz Cataño, «La Viuda Negra» o «La Depredadora» (Antioquia, 2001-2010)",
+  "titulo_trabajo": "La viuda de los tres esposos",
+  "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+  "angulo": "Expediente de un solo caso, contado desde la investigación: tres esposos muertos en nueve años, los seguros de vida que la delataron y los dos años que la Policía tardó en encontrarla.",
+  "duracion_objetivo_min": 15,
+  "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+  "demanda": "Pendiente de medir.",
+  "fecha_publicacion_plan": "2026-12-27",
+  "pasos": {
+    "1": {
+      "estado": "hecho",
+      "plan": "2026-12-17",
+      "real": "2026-12-02",
+      "nota": "Tema escogido por el creador el 2 de diciembre de 2026: «la viuda de los tres esposos», Esneda Ruiz Cataño («La Viuda Negra» o «La Depredadora»), Antioquia. Título de trabajo provisional."
+    },
+    "2": {
+      "estado": "pendiente",
+      "plan": "2026-12-18",
+      "real": null,
+      "nota": ""
+    },
+    "3": {
+      "estado": "pendiente",
+      "plan": "2026-12-19",
+      "real": null,
+      "nota": ""
+    },
+    "4": {
+      "estado": "pendiente",
+      "plan": "2026-12-20",
+      "real": null,
+      "nota": ""
+    },
+    "5": {
+      "estado": "pendiente",
+      "plan": "2026-12-21",
+      "real": null,
+      "nota": ""
+    },
+    "6": {
+      "estado": "pendiente",
+      "plan": "2026-12-22",
+      "real": null,
+      "nota": ""
+    },
+    "7": {
+      "estado": "pendiente",
+      "plan": "2026-12-23",
+      "real": null,
+      "nota": ""
+    },
+    "8": {
+      "estado": "pendiente",
+      "plan": "2026-12-24",
+      "real": null,
+      "nota": ""
+    },
+    "9": {
+      "estado": "pendiente",
+      "plan": "2026-12-25",
+      "real": null,
+      "nota": ""
+    },
+    "10": {
+      "estado": "pendiente",
+      "plan": "2026-12-26",
+      "real": null,
+      "nota": ""
+    },
+    "11": {
+      "estado": "pendiente",
+      "plan": "2026-12-26",
+      "real": null,
+      "nota": ""
+    },
+    "12": {
+      "estado": "pendiente",
+      "plan": "2026-12-27",
+      "real": null,
+      "nota": ""
+    },
+    "13": {
+      "estado": "pendiente",
+      "plan": "2027-01-03",
+      "real": null,
+      "nota": ""
+    }
+  },
+  "fuentes": [
+    {
+      "titulo": "Semana: «Así cayó la viuda asesina de Antioquia»",
+      "url": "https://www.semana.com/nacion/articulo/asi-cayo-viuda-asesina-antioquia/331195-3",
+      "nota": "Punto de partida, sin verificar: tres esposos entre 2001 y 2010, seguros de vida y dos años de búsqueda."
+    },
+    {
+      "titulo": "El Tiempo: «La historia de las únicas mujeres asesinas seriales en Colombia»",
+      "url": "https://www.eltiempo.com/justicia/delitos/colombia-historia-de-tres-mujeres-asesinas-en-serie-583670",
+      "nota": "Punto de partida, sin verificar: condena de 25 años por preacuerdos."
+    },
+    {
+      "titulo": "El Diario NY: «La Depredadora asesinó a tres esposos en Colombia»",
+      "url": "https://eldiariony.com/2013/01/30/la-depredadora-asesino-a-tres-esposos-en-colombia/",
+      "nota": "Captura anunciada el 30 de enero de 2013; montos de los seguros. Falta el boletín oficial de la Policía o la Fiscalía."
+    }
+  ],
+  "enlaces": {},
+  "metricas": null,
+  "bitacora": [
+    {
+      "fecha": "2026-12-02",
+      "texto": "El creador escoge para el video 9 el caso de «la viuda de los tres esposos»: Esneda Ruiz Cataño, Antioquia."
+    }
+  ],
+  "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
+}
