@@ -1,0 +1,148 @@
+{
+ "id": "010-top7-lista-clinton",
+ "numero": 10,
+ "caso": "Top 7: los peores criminales de la Lista Clinton",
+ "titulo_trabajo": "Los 7 peores criminales de la Lista Clinton",
+ "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+ "angulo": "Siete capos colombianos de la Lista Clinton (lista SDN del Tesoro de EE. UU.) en cuenta regresiva, con un solo criterio que se fija en la verificación (lo probado en sus procesos: toneladas, homicidios y condena), cada uno con su situación de hoy: condenado, extraditado, muerto o prófugo. Gancho posible: la lista nació el 21 de octubre de 1995 (Orden Ejecutiva 12978) contra el cartel de Cali, y Pablo Escobar, muerto en 1993, nunca estuvo en ella.",
+ "duracion_objetivo_min": 15,
+ "formato": "Top en cuenta regresiva: gancho de 30 segundos con material real, «Abramos el expediente», un bloque por criminal con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+ "demanda": "Pendiente de medir.",
+ "fecha_publicacion_plan": "2026-12-31",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2026-12-21",
+   "real": "2026-12-02",
+   "nota": "Tema aprobado por el creador el 2 de diciembre de 2026 (11:43 p. m.): top 7 de los peores criminales de la Lista Clinton. Orden propuesto, por confirmar en la verificación: 7 «Chiquito Malo», 6 Wilber Varela «Jabón», 5 Diego Montoya «Don Diego», 4 Daniel «El Loco» Barrera, 3 «Otoniel», 2 Salvatore Mancuso y Carlos Castaño, 1 Gilberto y Miguel Rodríguez Orejuela."
+  },
+  "2": {
+   "estado": "pendiente",
+   "plan": "2026-12-22",
+   "real": null,
+   "nota": ""
+  },
+  "3": {
+   "estado": "pendiente",
+   "plan": "2026-12-23",
+   "real": null,
+   "nota": ""
+  },
+  "4": {
+   "estado": "pendiente",
+   "plan": "2026-12-24",
+   "real": null,
+   "nota": ""
+  },
+  "5": {
+   "estado": "pendiente",
+   "plan": "2026-12-25",
+   "real": null,
+   "nota": ""
+  },
+  "6": {
+   "estado": "pendiente",
+   "plan": "2026-12-26",
+   "real": null,
+   "nota": ""
+  },
+  "7": {
+   "estado": "pendiente",
+   "plan": "2026-12-27",
+   "real": null,
+   "nota": ""
+  },
+  "8": {
+   "estado": "pendiente",
+   "plan": "2026-12-28",
+   "real": null,
+   "nota": ""
+  },
+  "9": {
+   "estado": "pendiente",
+   "plan": "2026-12-29",
+   "real": null,
+   "nota": ""
+  },
+  "10": {
+   "estado": "pendiente",
+   "plan": "2026-12-30",
+   "real": null,
+   "nota": ""
+  },
+  "11": {
+   "estado": "pendiente",
+   "plan": "2026-12-30",
+   "real": null,
+   "nota": ""
+  },
+  "12": {
+   "estado": "pendiente",
+   "plan": "2026-12-31",
+   "real": null,
+   "nota": ""
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2027-01-07",
+   "real": null,
+   "nota": ""
+  }
+ },
+ "fuentes": [
+  {
+   "titulo": "Semana: «La Lista Clinton»",
+   "url": "https://www.semana.com/la-lista-clinton/182502/",
+   "nota": "Punto de partida, sin verificar: Orden Ejecutiva 12978 del 21 de octubre de 1995; primeros nombres: los Rodríguez Orejuela, Santacruz y Herrera."
+  },
+  {
+   "titulo": "Registro Federal de EE. UU., 24 de octubre de 1995: anexo de la Orden Ejecutiva 12978",
+   "url": "https://www.govinfo.gov/content/pkg/FR-1995-10-24/html/95-26569.htm",
+   "nota": "Documento oficial con los cuatro jefes del cartel de Cali."
+  },
+  {
+   "titulo": "Occidente: Gilberto Rodríguez Orejuela sale de la Lista Clinton",
+   "url": "https://occidente.co/colombia/gilberto-rodriguez-orejuela-lista-clinton-ofac/",
+   "nota": "Punto de partida, sin verificar: retirado en julio de 2026, cuatro años después de su muerte; sus bienes siguen restringidos."
+  },
+  {
+   "titulo": "Tesoro de EE. UU.: comunicado sobre la red de los Rodríguez Orejuela (jl2436)",
+   "url": "https://home.treasury.gov/news/press-releases/jl2436",
+   "nota": "Condenas de 30 años de los dos hermanos."
+  },
+  {
+   "titulo": "FBI Miami: condena de Diego Montoya Sánchez («Don Diego»)",
+   "url": "https://www.fbi.gov/miami/press-releases/2009/mm102109.htm",
+   "nota": "45 años de prisión, 21 de octubre de 2009."
+  },
+  {
+   "titulo": "InSight Crime: «El Loco» Barrera, 35 años de prisión",
+   "url": "https://insightcrime.org/es/noticias/noticias-del-dia/capo-colombiano-el-loco-barrera-sentenciado-35-anos-prision-eeuu/",
+   "nota": "Punto de partida, sin verificar: unas 400 toneladas al año según la fiscalía de EE. UU."
+  },
+  {
+   "titulo": "Departamento de Justicia de EE. UU.: condena de Salvatore Mancuso",
+   "url": "https://www.justice.gov/opa/pr/colombian-paramilitary-leader-sentenced-more-15-years-prison-international-drug-trafficking",
+   "nota": "Designado en febrero de 2004 bajo la Ley Kingpin."
+  },
+  {
+   "titulo": "Tesoro de EE. UU.: designación de Wilber Varela «Jabón» (js3012)",
+   "url": "https://home.treasury.gov/news/press-releases/js3012",
+   "nota": "Falta confirmar si sigue en la lista vigente."
+  },
+  {
+   "titulo": "El Tiempo: «Chiquito Malo» entra a la Lista Clinton",
+   "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/ee-uu-incluye-a-alias-chiquito-malo-lider-del-clan-del-golfo-en-la-lista-clinton-809742",
+   "nota": "Sin condena: se nombra «señalado». Sigue prófugo."
+  }
+ ],
+ "enlaces": {},
+ "metricas": null,
+ "bitacora": [
+  {
+   "fecha": "2026-12-02",
+   "texto": "El creador aprueba para el video 10 el top 7 de los peores criminales de la Lista Clinton."
+  }
+ ],
+ "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
+}
