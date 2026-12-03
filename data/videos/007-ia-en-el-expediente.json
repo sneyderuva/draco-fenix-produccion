@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-20",
       "real": null,
-      "nota": "Cuatro cortes verticales v1 listos el 3 de diciembre, sacados del corte v1 con el rediseño aprobado el 2 de diciembre (5:44 a. m.): S01 «No era su hija» (0:59), S02 «Su novia era una IA» (0:55), S03 «La Fiscalía investiga a ChatGPT» (0:55) y S04 «La nueva arma de los extorsionistas» (0:59), todos a −14 LUFS y con cierre en la miniatura C (el S02, con el rótulo corregido de la cámara de Windsor). También listos: el carrusel de Instagram (7 láminas, con las fichas de verificación del video 7) y dos historias («hoy» y «ya en YouTube»). Todo en 10_Shorts_y_Reels (verificado con md5), con títulos y textos para YouTube, Instagram, TikTok y Facebook. Fechas propuestas: S01 lunes 21 y S02 martes 22 de diciembre a las 7:00 p. m.; S03 miércoles 23 y S04 sábado 26 a las 12:00 p. m.; el carrusel, el domingo 20 a las 6:30 p. m., y las historias, ese día a las 12:00 p. m. y a las 8:00 p. m. Aprobados por el creador el 3 de diciembre de 2026, con esas fechas; los cortes ya están en YOUTUBE/VERTICALES y se programan después de subir el video largo."
+      "nota": "Cuatro cortes verticales v1 listos el 3 de diciembre, sacados del corte v1 con el rediseño aprobado el 2 de diciembre (5:44 a. m.): S01 «No era su hija» (0:59), S02 «Su novia era una IA» (0:55), S03 «La Fiscalía investiga a ChatGPT» (0:55) y S04 «La nueva arma de los extorsionistas» (0:59), todos a −14 LUFS y con cierre en la miniatura C (el S02, con el rótulo corregido de la cámara de Windsor). También listos: el carrusel de Instagram (7 láminas, con las fichas de verificación del video 7) y dos historias («hoy» y «ya en YouTube»). Todo en 10_Shorts_y_Reels (verificado con md5), con títulos y textos para YouTube, Instagram, TikTok y Facebook. Fechas propuestas: S01 lunes 21 y S02 martes 22 de diciembre a las 7:00 p. m.; S03 miércoles 23 y S04 sábado 26 a las 12:00 p. m.; el carrusel, el domingo 20 a las 6:30 p. m., y las historias, ese día a las 12:00 p. m. y a las 8:00 p. m. Aprobados por el creador el 3 de diciembre de 2026, con esas fechas; los cortes ya están en YOUTUBE/VERTICALES y se programan después de subir el video largo. Programados en Business Suite el 3 de diciembre (solo @dracofenix_): historia «hoy» el domingo 20 de diciembre a las 12:00 p. m., carrusel de 7 láminas a las 6:30 p. m. e historia «ya en YouTube» a las 8:00 p. m. Faltan los cuatro Shorts (YouTube, TikTok Studio y reels de Instagram y Facebook): el creador escoge cada archivo."
     },
     "13": {
       "estado": "pendiente",
@@ -172,6 +172,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Video 7: corte v1, insumos, Shorts, carrusel e historias aprobados por el creador; filtro de prensa en los fragmentos de ITN y Fox News; corte final en TERMINADOS y Shorts en VERTICALES; subida a YouTube Studio en curso."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Video 7: carrusel y dos historias de Instagram programados para el domingo 20 de diciembre."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
