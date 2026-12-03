@@ -65,10 +65,10 @@
       "nota": "Voz limpia a −18 LUFS por sección y 19 fragmentos de audio real (148 s: Senado de EE. UU. y Fiscalía General de Florida) a −20,5 LUFS, con los bordes ajustados palabra por palabra y verificados. Cada sección con audio real tiene su versión unida (los cortes caen en las pausas), sus subtítulos en español (.srt) y su línea de tiempo para el montaje. Versión para oír de corrido: 14:10. En 03_Voz/limpia. La mezcla con música y efectos se hace con el montaje."
     },
     "10": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-19",
       "real": null,
-      "nota": ""
+      "nota": "Corte v1 listo el 3 de diciembre (9:30 a. m.): 15:01, 145 planos y ningún plano de archivo. Material real: 793 s (88 %: 253 s de video, 179 s de fotos y 362 s de documentos); gráficos con foto real, 30 s; gráficos del canal, 77 s (con la cortinilla y la pantalla final). Por bloque: gancho 70 % (8 de 11 frases), expediente 1 99 % (35/35), expediente 2 98,5 % (20/20), expediente 3 98,7 % (22/22) y cierre 16 % (gráficos del canal y con foto real). Sonido a −14,1 LUFS y 203 subtítulos en español. Entran, como evidencia citada y sin su audio, fragmentos cortos de ITN (arresto, cámara de la estación y el juez Hilliard) y de Fox News (ambulancias y el sheriff McNeil), según la regla del 1 de diciembre sobre videos de medios. En el PC: 07_Exportados (MP4 verificado con md5) y 06_Edicion_Filmora (proyecto con planos_v1 y las tres pistas a 0 dB). Falta la aprobación del creador."
     },
     "11": {
       "estado": "pendiente",
@@ -156,6 +156,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Video 7: insumos visuales y sonoros listos para aprobar (paso 7)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Video 7: corte v1 listo para aprobar (15:01, 88 % de material real y nada de archivo)."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
