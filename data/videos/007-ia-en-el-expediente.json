@@ -74,7 +74,7 @@
       "estado": "hecho",
       "plan": "2026-12-19",
       "real": "2026-12-03",
-      "nota": "Subido y programado el 3 de diciembre de 2026: https://youtu.be/x88lGUL9eOI, público el domingo 20 de diciembre de 2026 a las 6:00 p. m. (Bogotá). Archivo: máster en 4K de YOUTUBE/TERMINADOS (video7_la_ia_en_el_expediente_v1_4k.mp4, 15:02). Prueba A/B con tres títulos («Le clonaron la voz a su hija: 3 casos reales donde la IA quedó en el expediente», «¿Puede una IA ser cómplice de un crimen? 3 casos reales» y «La IA en el expediente: voz clonada, un chatbot cómplice y ChatGPT investigado») y tres miniaturas (C, B y A); YouTube la activa cuando el video sea público. Descripción con capítulos y fuentes, 19 etiquetas, subtítulos en español, pantalla final, no creado para niños e IA declarada. Sin avisos de derechos de autor en Studio el 3 de diciembre. Antes del estreno: revisar otra vez la verificación de derechos de autor y, hacia el 15 de diciembre, el parche de voz con la decisión del juez Neff; ya público, el comentario fijado (09_Publicacion)."
+      "nota": "Subido y programado el 3 de diciembre de 2026: https://youtu.be/x88lGUL9eOI, público el domingo 20 de diciembre de 2026 a las 6:00 p. m. (Bogotá). Archivo: máster en 4K de YOUTUBE/TERMINADOS (video7_la_ia_en_el_expediente_v1_4k.mp4, 15:02), ya procesado en 2160p. Prueba A/B con tres títulos («Le clonaron la voz a su hija: 3 casos reales donde la IA quedó en el expediente», «¿Puede una IA ser cómplice de un crimen? 3 casos reales» y «La IA en el expediente: voz clonada, un chatbot cómplice y ChatGPT investigado») y tres miniaturas (C, B y A); YouTube la activa cuando el video sea público. Descripción con capítulos y fuentes, 19 etiquetas, categoría Noticias y política, idioma Español (Latinoamérica), subtítulos en español, pantalla final (suscripción y video recomendado), no creado para niños e IA declarada. Sin avisos de derechos de autor en Studio el 3 de diciembre. Comentario fijado (09_Publicacion) aprobado tal cual por el creador el 3 de diciembre; se fija el 20, con el video ya público. Juez Neff (decisión del creador del 3 de diciembre): el video no se vuelve a subir; si decide antes del estreno, la novedad va al inicio de la descripción y en el comentario fijado, con aprobación del creador. Tareas programadas: 15 de diciembre (juez Neff), 19 de diciembre (derechos de autor) y 20 de diciembre a las 6:10 p. m. (publicado, Shorts enlazados y comentario fijado)."
     },
     "12": {
       "estado": "hecho",
@@ -180,6 +180,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Video 7: video largo subido y programado en YouTube (x88lGUL9eOI, domingo 20 de diciembre, 6:00 p. m.) y los cuatro cortes programados en YouTube, TikTok, Instagram y Facebook del 21 al 26 de diciembre. Los reels S04 habían quedado sin texto y se completaron en Business Suite; el S03 de TikTok se cargó de nuevo porque la pestaña de carga se rompió al intentar corregir su texto."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Video 7: el creador aprobó el comentario fijado tal cual y decidió que, si el juez Neff decide antes del estreno, la novedad se agrega en la descripción y en el comentario fijado, sin volver a subir el video. Revisión final en YouTube Studio: 4K procesado, subtítulos en español, pantalla final, categoría, idioma e IA declarada."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
