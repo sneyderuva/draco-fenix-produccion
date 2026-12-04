@@ -1,288 +1,293 @@
 {
-  "id": "001-pozzetto",
-  "numero": 1,
-  "caso": "Masacre de Pozzetto (Bogotá, 1986)",
-  "titulo_trabajo": "Pasó el día despidiéndose y nadie entendió por qué | Caso Pozzetto",
-  "titulo_nota": "Título de trabajo elegido por el creador (89 de 100 en vidIQ). Se confirma después del guion.",
-  "angulo": "Las despedidas de ese día y la pregunta que la prensa dio por resuelta: ¿de verdad fue veterano de Vietnam?",
-  "duracion_objetivo_min": 23,
-  "formato": "Solo audio con montaje de documentos, mapas y material de apoyo",
-  "demanda": "5.502 búsquedas mensuales estimadas; competencia 57 de 100 (vidIQ, 21 nov 2026)",
-  "fecha_publicacion_plan": "2026-12-04",
-  "pasos": {
-    "1": {
-      "estado": "hecho",
-      "plan": "2026-11-21",
-      "real": "2026-11-21",
-      "nota": "Caso y ángulo elegidos con datos de demanda."
-    },
-    "2": {
-      "estado": "hecho",
-      "plan": "2026-11-22",
-      "real": "2026-11-21",
-      "nota": "9 fuentes leídas; 14 hechos confirmados y 9 en disputa."
-    },
-    "3": {
-      "estado": "hecho",
-      "plan": "2026-11-23",
-      "real": "2026-11-21",
-      "nota": "Inventario listo y prensa de 1986 leída: ediciones del 5 y del 8 de diciembre y carta de registros militares."
-    },
-    "4": {
-      "estado": "hecho",
-      "plan": "2026-11-24",
-      "real": "2026-11-21",
-      "nota": "Lista de hechos aprobada por el creador. 16 de 29 nombres confirmados en dos fuentes; los demás no se nombran hasta confirmarlos."
-    },
-    "5": {
-      "estado": "hecho",
-      "plan": "2026-11-26",
-      "real": "2026-11-21",
-      "nota": "Guion versión 4 aprobado por el creador: voz parcera, gancho con los cuarenta años y 3.703 palabras. Hay copia limpia para grabar."
-    },
-    "6": {
-      "estado": "hecho",
-      "plan": "2026-11-27",
-      "real": "2026-11-21",
-      "nota": "Título: «Pasó el día despidiéndose y nadie entendió por qué | Caso Pozzetto». Van las tres miniaturas a la prueba A/B de YouTube: A «Mesa 20», B «¿De viaje?» y C «La carta». La portada del canal no cambia."
-    },
-    "7": {
-      "estado": "hecho",
-      "plan": "2026-11-30",
-      "real": "2026-11-25",
-      "nota": "Insumos completos con la cortinilla v2 y la canción «Southern Gothic» de Kevin MacLeod (CC BY 4.0, crédito obligatorio). El video quedó montado, exportado y programado."
-    },
-    "8": {
-      "estado": "hecho",
-      "plan": "2026-11-29",
-      "real": "2026-11-24",
-      "nota": "Voz generada con ElevenLabs (voz David, Eleven v4) desde el guion v8: 89 audios en 03_Voz, unos 24 minutos. Seis párrafos del Doc quedaron sin audio (B3_P10, B4_P02, B4_P19, B4_P30, B5_P05 y B6_P07)."
-    },
-    "9": {
-      "estado": "hecho",
-      "plan": "2026-11-30",
-      "real": "2026-11-25",
-      "nota": "Cerrado por el creador el 25 de noviembre: el audio del video exportado quedó listo."
-    },
-    "10": {
-      "estado": "hecho",
-      "plan": "2026-12-02",
-      "real": "2026-11-24",
-      "nota": "Montaje v7 (pozzeto_v7_efectos), 24:31: blanco y negro solo en las recreaciones del bloque 4 (84 s), textura de película antigua en seis tramos de material de 1986, fundidos a negro entre bloques, parpadeos y negativos en frases clave, sonido de proyector en 28 evidencias y fotos antiguas, efectos de suspenso nuevos y la carta de 2019 entrando en «apareció un papel». Exportado en 1080p, H.264 y AAC de 320 kbps en 07_Exportados. Subtítulos: los automáticos de YouTube."
-    },
-    "11": {
-      "estado": "hecho",
-      "plan": "2026-12-04",
-      "real": "2026-11-26",
-      "nota": "Subido a YouTube y programado para el viernes 4 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno: https://youtu.be/mJqhICvbff0. Título «Pasó el día despidiéndose y nadie entendió por qué | Caso Pozzetto» (89/100 en vidIQ), descripción con capítulos, fuentes, aviso de IA y créditos, 14 etiquetas, español de Latinoamérica, no es para niños, uso de IA declarado. Verificación de derechos de autor sin problemas. Miniatura principal: D «¿Quién era?» (foto del pasaporte de 1986). La prueba A/B con A, C y D queda pendiente de la verificación de funciones avanzadas del canal."
-    },
-    "12": {
-      "estado": "hecho",
-      "plan": "2026-12-05",
-      "real": "2026-11-30",
-      "nota": "Dos Shorts programados en YouTube a las 12:00 p. m. (Bogotá), después del estreno del 4 de diciembre: sábado 5 de diciembre «Pasó el día despidiéndose | Caso Pozzetto» (https://youtube.com/shorts/qcAFTDgbT_I) y lunes 7 de diciembre «¿Veterano de Vietnam? La carta que no cuadra | Caso Pozzetto» (https://youtube.com/shorts/yvRGbUCO75o), con el enlace al video completo en la descripción y el aviso de que la carta de 2019 no está verificada. Los mismos dos salen como reels de Instagram (@dracofenix_), programados en Meta Business Suite para las mismas fechas y hora, con «Narración con ElevenLabs.». El corte del «superespía» sigue en 99_Archivo_de_trabajo/cortes_descartados_v1. Pendiente: «Video relacionado» cuando el video largo esté público. El carrusel de 7 imágenes quedó programado en Instagram para el viernes 4 de diciembre a las 6:30 p. m., media hora después del estreno; su texto aclara que la carta de 2019 no está verificada. También programados en TikTok (@dracofenix_) con vidIQ, a la misma hora: sábado 5 y lunes 7 de diciembre, para todo el mundo, con comentarios y «Narración con ElevenLabs.». También programados en la página de Facebook Draco Fénix con Meta Business Suite, a la misma hora: sábado 5 y lunes 7 de diciembre, en público, en el feed y en Reels. TikTok: los dos cortes quedaron programados directo en TikTok Studio el 30 de noviembre (sábado 5 y lunes 7 de diciembre, 12:00 p. m., con etiqueta de contenido generado por IA); los borradores de vidIQ no se usaron."
-    },
-    "13": {
-      "estado": "pendiente",
-      "plan": "2026-12-11",
-      "real": null,
-      "nota": ""
-    }
+ "id": "001-pozzetto",
+ "numero": 1,
+ "caso": "Masacre de Pozzetto (Bogotá, 1986)",
+ "titulo_trabajo": "Pasó el día despidiéndose y nadie entendió por qué | Caso Pozzetto",
+ "titulo_nota": "Título de trabajo elegido por el creador (89 de 100 en vidIQ). Se confirma después del guion.",
+ "angulo": "Las despedidas de ese día y la pregunta que la prensa dio por resuelta: ¿de verdad fue veterano de Vietnam?",
+ "duracion_objetivo_min": 23,
+ "formato": "Solo audio con montaje de documentos, mapas y material de apoyo",
+ "demanda": "5.502 búsquedas mensuales estimadas; competencia 57 de 100 (vidIQ, 21 nov 2026)",
+ "fecha_publicacion_plan": "2026-12-04",
+ "publicado_el": "2026-12-04",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2026-11-21",
+   "real": "2026-11-21",
+   "nota": "Caso y ángulo elegidos con datos de demanda."
   },
-  "fuentes": [
-    {
-      "titulo": "El Espectador: Hace tres décadas fue la masacre de Pozzetto (2016)",
-      "url": "https://www.elespectador.com/colombia/mas-regiones/hace-tres-decadas-fue-la-masacre-de-pozzetto-article-668816/",
-      "nota": "Leída"
-    },
-    {
-      "titulo": "Semana: La masacre (1987)",
-      "url": "https://www.semana.com/especiales/articulo/la-masacre/8529-3/",
-      "nota": "Leída"
-    },
-    {
-      "titulo": "El Tiempo: los crímenes previos a la masacre",
-      "url": "https://www.eltiempo.com/cultura/gente/masacre-de-pozzetto-campo-elias-delgado-y-sus-asesinatos-previos-757978",
-      "nota": "Leída"
-    },
-    {
-      "titulo": "BBC Mundo: qué fue la masacre de Pozzetto",
-      "url": "https://www.t13.cl/noticia/mundo/bbc/que-fue-la-masacre-de-pozzetto-que-estremecio-a-bogota-hace-32-anos",
-      "nota": "Leída"
-    },
-    {
-      "titulo": "Pulzo: Mario Mendoza recuerda cómo conoció al autor",
-      "url": "https://www.pulzo.com/nacion/bogota/masacre-pozzetto-mario-mendoza-recuerda-como-conocio-campo-elias-delgado-PP4945765A",
-      "nota": "Leída"
-    },
-    {
-      "titulo": "UPI: Death toll up to 30 in Bogota rampage (6 dic 1986)",
-      "url": "https://www.upi.com/Archives/1986/12/06/Death-toll-up-to-30-in-Bogota-rampage/4932534229200/",
-      "nota": "Versión de 1986 sobre su servicio en Vietnam"
-    },
-    {
-      "titulo": "Wikipedia en inglés: Pozzetto massacre",
-      "url": "https://en.wikipedia.org/wiki/Pozzetto_massacre",
-      "nota": "Fuente terciaria; cita registros militares de EE. UU. que contradicen la versión de 1986"
-    }
-  ],
-  "enlaces": {
-    "youtube": "https://youtu.be/mJqhICvbff0"
+  "2": {
+   "estado": "hecho",
+   "plan": "2026-11-22",
+   "real": "2026-11-21",
+   "nota": "9 fuentes leídas; 14 hechos confirmados y 9 en disputa."
   },
-  "metricas": null,
-  "bitacora": [
-    {
-      "fecha": "2026-11-21",
-      "texto": "Se definió la fórmula de producción, se eligió el caso y se preparó el canal (portada, descripción y foto de perfil)."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "Se creó la app de seguimiento y se publicó el tablero en GitHub Pages."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "Primera pasada de investigación. Se descartó el título inicial por falta de respaldo y se detectó el aniversario 40 del caso (4 de diciembre de 2026)."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador eligió el título y fijó la publicación para el 4 de diciembre, aniversario 40 del caso."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "Investigación terminada. Hallazgo principal: los registros militares de EE. UU. citados por Wikipedia contradicen la versión de 1986 sobre Vietnam."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador aprobó la lista de hechos y decidió nombrar a las víctimas para dar voz a sus historias."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "Cambio de fórmula: el título y la miniatura pasan a hacerse después del guion."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "Se leyó El Tiempo del 5 y del 8 de diciembre de 1986. La primera edición ya decía que el autor presumía de ser veterano de Vietnam."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador aprobó la estructura del guion: 7 bloques, 23 minutos, 3.450 palabras. El bloque 2 es la biografía del protagonista en seis escenas."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "Se agregó el paso 7, Insumos visuales y sonoros, entre el guion y el montaje. El flujo queda en 12 pasos."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador aprobó la verificación de hechos. Se entregó el primer borrador del guion."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador aprobó el guion. Empieza el paso 6, título y miniatura."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "Se crearon las miniaturas del video: hombre de espaldas y desenfocado, maletín nítido y la mesa 20 al fondo."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador pidió una voz más coloquial: se reescribió el guion en tono parcero con los sellos del canal. Se agregó la miniatura C, hecha con la carta de 2019 y el titular de 1986."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador pidió más naturalidad: se reescribió el guion de corrido y se cambió la presentación del canal."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador pidió un gancho más fuerte y mencionar los cuarenta años: se reescribió el bloque 1 y se ajustaron los bloques 3, 5 y 7."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador aprobó el guion. Arrancó el paso 7 con la tabla de planos, bloque por bloque."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador decidió publicar con las tres miniaturas en prueba A/B y dejar la portada del canal como está."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "Se produjeron los 76 insumos gráficos del video (sellos, rótulos de nivel, nombres, mapas, líneas de tiempo, recortes de prensa y de la carta, y la recreación), con su índice por plano. La tabla de planos quedó al día."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador autorizó descargar la página de título de 1886 de «Jekyll y Hyde» (Wikimedia Commons, dominio público); con ella quedó la cartela del plano 22."
-    },
-    {
-      "fecha": "2026-11-21",
-      "texto": "El creador pidió más material real y más dinamismo. Se descargaron, con su permiso, fotos con licencia libre de Wikimedia Commons; se prepararon las fotos de prensa de 1986 y la lista de tomas para grabar los lugares; se hizo la primera pieza animada en video."
-    },
-    {
-      "fecha": "2026-11-22",
-      "texto": "El creador no puede grabar en Bogotá: se buscaron videos reales con licencia libre y se animan las fotos. Pidió sumar al flujo los recortes verticales para Shorts, Reels y TikTok; quedó como paso 12."
-    },
-    {
-      "fecha": "2026-11-22",
-      "texto": "Se animaron en video todas las piezas y las fotos. Se descartó una foto de la Javeriana que no era de la sede de Bogotá y un clip con caras de personas en primer plano."
-    },
-    {
-      "fecha": "2026-11-22",
-      "texto": "Se preparó el montaje guía por orden de guion. No se alcanzó a abrir Filmora: se perdió la conexión con el computador del creador."
-    },
-    {
-      "fecha": "2026-11-22",
-      "texto": "Montaje guía completo en Filmora: cortinilla, pista superior de sellos y rótulos, música, efectos, rótulos en fotos y tarjeta de créditos. Proyecto guardado."
-    },
-    {
-      "fecha": "2026-11-22",
-      "texto": "Cortinilla v2: las pruebas viajan en profundidad hasta el tablero, el fondo se ve desde el primer cuadro y entra una canción country de licencia libre (Southern Gothic, Kevin MacLeod, CC BY 4.0). Crédito agregado a la tarjeta final y al texto de la descripción."
-    },
-    {
-      "fecha": "2026-11-22",
-      "texto": "Montaje v5: cortinilla recortada, efectos de suspenso de Filmora (solo gratuitos), cuatro recreaciones sin personas con rótulo «RECREACIÓN» y corrección del plano de la carrera Séptima que se veía aplastado. Al publicar se debe marcar en YouTube el aviso de contenido alterado o sintético."
-    },
-    {
-      "fecha": "2026-11-24",
-      "texto": "Montaje v6 armado con la voz de IA. Al publicar hay que marcar en YouTube el contenido alterado o sintético (voz generada)."
-    },
-    {
-      "fecha": "2026-11-24",
-      "texto": "Montaje v7 terminado y exportado para YouTube. Se agregó el crédito del sonido de proyector («Slide Projector Clunk», BudgetPixel AI, CC BY 4.0)."
-    },
-    {
-      "fecha": "2026-11-24",
-      "texto": "Video subido y programado para el 4 de diciembre a las 6:00 p. m. Se creó la miniatura D «¿Quién era?» con la foto del pasaporte de 1986; reemplaza a la B en la prueba A/B, que exige la verificación de funciones avanzadas de YouTube."
-    },
-    {
-      "fecha": "2026-11-26",
-      "texto": "Publicación cerrada en el tablero: el video está subido y programado para el viernes 4 de diciembre a las 6:00 p. m. (mismo criterio que el video 2)."
-    },
-    {
-      "fecha": "2026-11-28",
-      "texto": "Cortes 9:16 de Pozzetto listos para aprobación (dos Shorts de 42 y 56 segundos, audio a −14 LUFS), sacados del video ya subido sin modificarlo. Los tramos se cortaron en el PC y las partes temporales quedaron en 01_Pozzetto/_to_delete."
-    },
-    {
-      "fecha": "2026-11-28",
-      "texto": "Carrusel de Instagram de 7 imágenes listo para aprobación, con texto sugerido; se edita en el lienzo «Carruseles de Instagram · Draco Fénix»."
-    },
-    {
-      "fecha": "2026-11-28",
-      "texto": "Los dos Shorts de Pozzetto quedaron programados en YouTube para el 5 y el 7 de diciembre a las 12:00 p. m., con el enlace al video completo en la descripción."
-    },
-    {
-      "fecha": "2026-11-28",
-      "texto": "Los dos reels de Pozzetto quedaron programados en Instagram para el 5 y el 7 de diciembre a las 12:00 p. m."
-    },
-    {
-      "fecha": "2026-11-28",
-      "texto": "Carrusel de Instagram de Pozzetto programado para el viernes 4 de diciembre a las 6:30 p. m., aprobado por el creador."
-    },
-    {
-      "fecha": "2026-11-28",
-      "texto": "Los dos Shorts de Pozzetto quedaron programados en TikTok con vidIQ (5 y 7 de diciembre, 12:00 p. m.)."
-    },
-    {
-      "fecha": "2026-11-28",
-      "texto": "Los dos Shorts de Pozzetto quedaron programados en la página de Facebook Draco Fénix (5 y 7 de diciembre, 12:00 p. m.)."
-    }
-  ],
-  "contexto": "El 4 de diciembre de 2026 se cumplen 40 años del caso. Netflix estrenó una serie inspirada en él en diciembre de 2025."
+  "3": {
+   "estado": "hecho",
+   "plan": "2026-11-23",
+   "real": "2026-11-21",
+   "nota": "Inventario listo y prensa de 1986 leída: ediciones del 5 y del 8 de diciembre y carta de registros militares."
+  },
+  "4": {
+   "estado": "hecho",
+   "plan": "2026-11-24",
+   "real": "2026-11-21",
+   "nota": "Lista de hechos aprobada por el creador. 16 de 29 nombres confirmados en dos fuentes; los demás no se nombran hasta confirmarlos."
+  },
+  "5": {
+   "estado": "hecho",
+   "plan": "2026-11-26",
+   "real": "2026-11-21",
+   "nota": "Guion versión 4 aprobado por el creador: voz parcera, gancho con los cuarenta años y 3.703 palabras. Hay copia limpia para grabar."
+  },
+  "6": {
+   "estado": "hecho",
+   "plan": "2026-11-27",
+   "real": "2026-11-21",
+   "nota": "Título: «Pasó el día despidiéndose y nadie entendió por qué | Caso Pozzetto». Van las tres miniaturas a la prueba A/B de YouTube: A «Mesa 20», B «¿De viaje?» y C «La carta». La portada del canal no cambia."
+  },
+  "7": {
+   "estado": "hecho",
+   "plan": "2026-11-30",
+   "real": "2026-11-25",
+   "nota": "Insumos completos con la cortinilla v2 y la canción «Southern Gothic» de Kevin MacLeod (CC BY 4.0, crédito obligatorio). El video quedó montado, exportado y programado."
+  },
+  "8": {
+   "estado": "hecho",
+   "plan": "2026-11-29",
+   "real": "2026-11-24",
+   "nota": "Voz generada con ElevenLabs (voz David, Eleven v4) desde el guion v8: 89 audios en 03_Voz, unos 24 minutos. Seis párrafos del Doc quedaron sin audio (B3_P10, B4_P02, B4_P19, B4_P30, B5_P05 y B6_P07)."
+  },
+  "9": {
+   "estado": "hecho",
+   "plan": "2026-11-30",
+   "real": "2026-11-25",
+   "nota": "Cerrado por el creador el 25 de noviembre: el audio del video exportado quedó listo."
+  },
+  "10": {
+   "estado": "hecho",
+   "plan": "2026-12-02",
+   "real": "2026-11-24",
+   "nota": "Montaje v7 (pozzeto_v7_efectos), 24:31: blanco y negro solo en las recreaciones del bloque 4 (84 s), textura de película antigua en seis tramos de material de 1986, fundidos a negro entre bloques, parpadeos y negativos en frases clave, sonido de proyector en 28 evidencias y fotos antiguas, efectos de suspenso nuevos y la carta de 2019 entrando en «apareció un papel». Exportado en 1080p, H.264 y AAC de 320 kbps en 07_Exportados. Subtítulos: los automáticos de YouTube."
+  },
+  "11": {
+   "estado": "hecho",
+   "plan": "2026-12-04",
+   "real": "2026-11-26",
+   "nota": "Subido a YouTube y programado para el viernes 4 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno: https://youtu.be/mJqhICvbff0. Título «Pasó el día despidiéndose y nadie entendió por qué | Caso Pozzetto» (89/100 en vidIQ), descripción con capítulos, fuentes, aviso de IA y créditos, 14 etiquetas, español de Latinoamérica, no es para niños, uso de IA declarado. Verificación de derechos de autor sin problemas. Miniatura principal: D «¿Quién era?» (foto del pasaporte de 1986). La prueba A/B con A, C y D queda pendiente de la verificación de funciones avanzadas del canal."
+  },
+  "12": {
+   "estado": "hecho",
+   "plan": "2026-12-05",
+   "real": "2026-11-30",
+   "nota": "Dos Shorts programados en YouTube a las 12:00 p. m. (Bogotá), después del estreno del 4 de diciembre: sábado 5 de diciembre «Pasó el día despidiéndose | Caso Pozzetto» (https://youtube.com/shorts/qcAFTDgbT_I) y lunes 7 de diciembre «¿Veterano de Vietnam? La carta que no cuadra | Caso Pozzetto» (https://youtube.com/shorts/yvRGbUCO75o), con el enlace al video completo en la descripción y el aviso de que la carta de 2019 no está verificada. Los mismos dos salen como reels de Instagram (@dracofenix_), programados en Meta Business Suite para las mismas fechas y hora, con «Narración con ElevenLabs.». El corte del «superespía» sigue en 99_Archivo_de_trabajo/cortes_descartados_v1. «Video relacionado» puesto el 4 de diciembre de 2026 a las 6:15 p. m., con el video largo ya público: los dos Shorts llevan al video completo (guardado y verificado en YouTube Studio). El carrusel de 7 imágenes quedó programado en Instagram para el viernes 4 de diciembre a las 6:30 p. m., media hora después del estreno; su texto aclara que la carta de 2019 no está verificada. También programados en TikTok (@dracofenix_) con vidIQ, a la misma hora: sábado 5 y lunes 7 de diciembre, para todo el mundo, con comentarios y «Narración con ElevenLabs.». También programados en la página de Facebook Draco Fénix con Meta Business Suite, a la misma hora: sábado 5 y lunes 7 de diciembre, en público, en el feed y en Reels. TikTok: los dos cortes quedaron programados directo en TikTok Studio el 30 de noviembre (sábado 5 y lunes 7 de diciembre, 12:00 p. m., con etiqueta de contenido generado por IA); los borradores de vidIQ no se usaron."
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2026-12-11",
+   "real": null,
+   "nota": ""
+  }
+ },
+ "fuentes": [
+  {
+   "titulo": "El Espectador: Hace tres décadas fue la masacre de Pozzetto (2016)",
+   "url": "https://www.elespectador.com/colombia/mas-regiones/hace-tres-decadas-fue-la-masacre-de-pozzetto-article-668816/",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Semana: La masacre (1987)",
+   "url": "https://www.semana.com/especiales/articulo/la-masacre/8529-3/",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "El Tiempo: los crímenes previos a la masacre",
+   "url": "https://www.eltiempo.com/cultura/gente/masacre-de-pozzetto-campo-elias-delgado-y-sus-asesinatos-previos-757978",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "BBC Mundo: qué fue la masacre de Pozzetto",
+   "url": "https://www.t13.cl/noticia/mundo/bbc/que-fue-la-masacre-de-pozzetto-que-estremecio-a-bogota-hace-32-anos",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Pulzo: Mario Mendoza recuerda cómo conoció al autor",
+   "url": "https://www.pulzo.com/nacion/bogota/masacre-pozzetto-mario-mendoza-recuerda-como-conocio-campo-elias-delgado-PP4945765A",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "UPI: Death toll up to 30 in Bogota rampage (6 dic 1986)",
+   "url": "https://www.upi.com/Archives/1986/12/06/Death-toll-up-to-30-in-Bogota-rampage/4932534229200/",
+   "nota": "Versión de 1986 sobre su servicio en Vietnam"
+  },
+  {
+   "titulo": "Wikipedia en inglés: Pozzetto massacre",
+   "url": "https://en.wikipedia.org/wiki/Pozzetto_massacre",
+   "nota": "Fuente terciaria; cita registros militares de EE. UU. que contradicen la versión de 1986"
+  }
+ ],
+ "enlaces": {
+  "youtube": "https://youtu.be/mJqhICvbff0"
+ },
+ "metricas": null,
+ "bitacora": [
+  {
+   "fecha": "2026-11-21",
+   "texto": "Se definió la fórmula de producción, se eligió el caso y se preparó el canal (portada, descripción y foto de perfil)."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "Se creó la app de seguimiento y se publicó el tablero en GitHub Pages."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "Primera pasada de investigación. Se descartó el título inicial por falta de respaldo y se detectó el aniversario 40 del caso (4 de diciembre de 2026)."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador eligió el título y fijó la publicación para el 4 de diciembre, aniversario 40 del caso."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "Investigación terminada. Hallazgo principal: los registros militares de EE. UU. citados por Wikipedia contradicen la versión de 1986 sobre Vietnam."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador aprobó la lista de hechos y decidió nombrar a las víctimas para dar voz a sus historias."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "Cambio de fórmula: el título y la miniatura pasan a hacerse después del guion."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "Se leyó El Tiempo del 5 y del 8 de diciembre de 1986. La primera edición ya decía que el autor presumía de ser veterano de Vietnam."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador aprobó la estructura del guion: 7 bloques, 23 minutos, 3.450 palabras. El bloque 2 es la biografía del protagonista en seis escenas."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "Se agregó el paso 7, Insumos visuales y sonoros, entre el guion y el montaje. El flujo queda en 12 pasos."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador aprobó la verificación de hechos. Se entregó el primer borrador del guion."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador aprobó el guion. Empieza el paso 6, título y miniatura."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "Se crearon las miniaturas del video: hombre de espaldas y desenfocado, maletín nítido y la mesa 20 al fondo."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador pidió una voz más coloquial: se reescribió el guion en tono parcero con los sellos del canal. Se agregó la miniatura C, hecha con la carta de 2019 y el titular de 1986."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador pidió más naturalidad: se reescribió el guion de corrido y se cambió la presentación del canal."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador pidió un gancho más fuerte y mencionar los cuarenta años: se reescribió el bloque 1 y se ajustaron los bloques 3, 5 y 7."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador aprobó el guion. Arrancó el paso 7 con la tabla de planos, bloque por bloque."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador decidió publicar con las tres miniaturas en prueba A/B y dejar la portada del canal como está."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "Se produjeron los 76 insumos gráficos del video (sellos, rótulos de nivel, nombres, mapas, líneas de tiempo, recortes de prensa y de la carta, y la recreación), con su índice por plano. La tabla de planos quedó al día."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador autorizó descargar la página de título de 1886 de «Jekyll y Hyde» (Wikimedia Commons, dominio público); con ella quedó la cartela del plano 22."
+  },
+  {
+   "fecha": "2026-11-21",
+   "texto": "El creador pidió más material real y más dinamismo. Se descargaron, con su permiso, fotos con licencia libre de Wikimedia Commons; se prepararon las fotos de prensa de 1986 y la lista de tomas para grabar los lugares; se hizo la primera pieza animada en video."
+  },
+  {
+   "fecha": "2026-11-22",
+   "texto": "El creador no puede grabar en Bogotá: se buscaron videos reales con licencia libre y se animan las fotos. Pidió sumar al flujo los recortes verticales para Shorts, Reels y TikTok; quedó como paso 12."
+  },
+  {
+   "fecha": "2026-11-22",
+   "texto": "Se animaron en video todas las piezas y las fotos. Se descartó una foto de la Javeriana que no era de la sede de Bogotá y un clip con caras de personas en primer plano."
+  },
+  {
+   "fecha": "2026-11-22",
+   "texto": "Se preparó el montaje guía por orden de guion. No se alcanzó a abrir Filmora: se perdió la conexión con el computador del creador."
+  },
+  {
+   "fecha": "2026-11-22",
+   "texto": "Montaje guía completo en Filmora: cortinilla, pista superior de sellos y rótulos, música, efectos, rótulos en fotos y tarjeta de créditos. Proyecto guardado."
+  },
+  {
+   "fecha": "2026-11-22",
+   "texto": "Cortinilla v2: las pruebas viajan en profundidad hasta el tablero, el fondo se ve desde el primer cuadro y entra una canción country de licencia libre (Southern Gothic, Kevin MacLeod, CC BY 4.0). Crédito agregado a la tarjeta final y al texto de la descripción."
+  },
+  {
+   "fecha": "2026-11-22",
+   "texto": "Montaje v5: cortinilla recortada, efectos de suspenso de Filmora (solo gratuitos), cuatro recreaciones sin personas con rótulo «RECREACIÓN» y corrección del plano de la carrera Séptima que se veía aplastado. Al publicar se debe marcar en YouTube el aviso de contenido alterado o sintético."
+  },
+  {
+   "fecha": "2026-11-24",
+   "texto": "Montaje v6 armado con la voz de IA. Al publicar hay que marcar en YouTube el contenido alterado o sintético (voz generada)."
+  },
+  {
+   "fecha": "2026-11-24",
+   "texto": "Montaje v7 terminado y exportado para YouTube. Se agregó el crédito del sonido de proyector («Slide Projector Clunk», BudgetPixel AI, CC BY 4.0)."
+  },
+  {
+   "fecha": "2026-11-24",
+   "texto": "Video subido y programado para el 4 de diciembre a las 6:00 p. m. Se creó la miniatura D «¿Quién era?» con la foto del pasaporte de 1986; reemplaza a la B en la prueba A/B, que exige la verificación de funciones avanzadas de YouTube."
+  },
+  {
+   "fecha": "2026-11-26",
+   "texto": "Publicación cerrada en el tablero: el video está subido y programado para el viernes 4 de diciembre a las 6:00 p. m. (mismo criterio que el video 2)."
+  },
+  {
+   "fecha": "2026-11-28",
+   "texto": "Cortes 9:16 de Pozzetto listos para aprobación (dos Shorts de 42 y 56 segundos, audio a −14 LUFS), sacados del video ya subido sin modificarlo. Los tramos se cortaron en el PC y las partes temporales quedaron en 01_Pozzetto/_to_delete."
+  },
+  {
+   "fecha": "2026-11-28",
+   "texto": "Carrusel de Instagram de 7 imágenes listo para aprobación, con texto sugerido; se edita en el lienzo «Carruseles de Instagram · Draco Fénix»."
+  },
+  {
+   "fecha": "2026-11-28",
+   "texto": "Los dos Shorts de Pozzetto quedaron programados en YouTube para el 5 y el 7 de diciembre a las 12:00 p. m., con el enlace al video completo en la descripción."
+  },
+  {
+   "fecha": "2026-11-28",
+   "texto": "Los dos reels de Pozzetto quedaron programados en Instagram para el 5 y el 7 de diciembre a las 12:00 p. m."
+  },
+  {
+   "fecha": "2026-11-28",
+   "texto": "Carrusel de Instagram de Pozzetto programado para el viernes 4 de diciembre a las 6:30 p. m., aprobado por el creador."
+  },
+  {
+   "fecha": "2026-11-28",
+   "texto": "Los dos Shorts de Pozzetto quedaron programados en TikTok con vidIQ (5 y 7 de diciembre, 12:00 p. m.)."
+  },
+  {
+   "fecha": "2026-11-28",
+   "texto": "Los dos Shorts de Pozzetto quedaron programados en la página de Facebook Draco Fénix (5 y 7 de diciembre, 12:00 p. m.)."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "Estreno: el video quedó público a las 6:00 p. m. (verificado en YouTube Studio). Los dos Shorts ya tienen el video completo como «Video relacionado»."
+  }
+ ],
+ "contexto": "El 4 de diciembre de 2026 se cumplen 40 años del caso. Netflix estrenó una serie inspirada en él en diciembre de 2025."
 }
