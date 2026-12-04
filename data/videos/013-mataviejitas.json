@@ -1,0 +1,102 @@
+{
+ "id": "013-mataviejitas",
+ "numero": 13,
+ "caso": "Juana Barraza Samperio, «la Mataviejitas» (Ciudad de México)",
+ "titulo_trabajo": "La Mataviejitas: la investigación",
+ "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+ "angulo": "Expediente de un solo caso, contado desde la investigación: la serie de asesinatos de mujeres mayores en Ciudad de México, las pistas y los perfiles que siguió la policía, la captura y la condena, con lo que se probó en el juicio y lo que sigue en debate. Todos los datos, por verificar en los pasos 2 a 4.",
+ "duracion_objetivo_min": 15,
+ "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+ "demanda": "vidIQ, 28 de noviembre de 2026: «la mataviejitas», unas 23.100 búsquedas al mes en YouTube (competencia 56 de 100), y «juana barraza samperio», unas 6.800 al mes y en aumento (+45 %, competencia 39).",
+ "fecha_publicacion_plan": "2027-01-10",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2026-12-31",
+   "real": "2026-12-04",
+   "nota": "Tema aprobado por el creador el 4 de diciembre de 2026: la Mataviejitas (Juana Barraza Samperio), Ciudad de México. Propuesto el 28 de noviembre."
+  },
+  "2": {
+   "estado": "en_curso",
+   "plan": "2027-01-01",
+   "real": null,
+   "nota": "Investigación iniciada el 4 de diciembre de 2026, a pedido del creador."
+  },
+  "3": {
+   "estado": "pendiente",
+   "plan": "2027-01-02",
+   "real": null,
+   "nota": ""
+  },
+  "4": {
+   "estado": "pendiente",
+   "plan": "2027-01-03",
+   "real": null,
+   "nota": ""
+  },
+  "5": {
+   "estado": "pendiente",
+   "plan": "2027-01-04",
+   "real": null,
+   "nota": ""
+  },
+  "6": {
+   "estado": "pendiente",
+   "plan": "2027-01-05",
+   "real": null,
+   "nota": ""
+  },
+  "7": {
+   "estado": "pendiente",
+   "plan": "2027-01-06",
+   "real": null,
+   "nota": ""
+  },
+  "8": {
+   "estado": "pendiente",
+   "plan": "2027-01-07",
+   "real": null,
+   "nota": ""
+  },
+  "9": {
+   "estado": "pendiente",
+   "plan": "2027-01-08",
+   "real": null,
+   "nota": ""
+  },
+  "10": {
+   "estado": "pendiente",
+   "plan": "2027-01-09",
+   "real": null,
+   "nota": ""
+  },
+  "11": {
+   "estado": "pendiente",
+   "plan": "2027-01-09",
+   "real": null,
+   "nota": ""
+  },
+  "12": {
+   "estado": "pendiente",
+   "plan": "2027-01-10",
+   "real": null,
+   "nota": ""
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2027-01-17",
+   "real": null,
+   "nota": ""
+  }
+ },
+ "fuentes": [],
+ "enlaces": {},
+ "metricas": null,
+ "bitacora": [
+  {
+   "fecha": "2026-12-04",
+   "texto": "El creador aprueba para el video 13 el caso de la Mataviejitas y pide empezar la investigación."
+  }
+ ],
+ "contexto": "Decimotercer video, domingo 10 de enero de 2027. La investigación empezó el 4 de diciembre de 2026, a pedido del creador. Víctimas adultas mayores: las muertes se cuentan sin detalle gráfico (regla de anuncios). Condena y número de casos, por verificar con fuentes judiciales y oficiales. Sin datos personales de las víctimas en este repositorio."
+}

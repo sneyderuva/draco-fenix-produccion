@@ -1,0 +1,102 @@
+{
+ "id": "015-grabaciones-policia",
+ "numero": 15,
+ "caso": "7 grabaciones de policía que parecían paranormales… hasta que se investigaron (lista)",
+ "titulo_trabajo": "7 grabaciones de policía que parecían paranormales… hasta que se investigaron",
+ "titulo_nota": "Títulos de la prueba A/B aprobados el 4 de diciembre de 2026 (paso 6).",
+ "angulo": "Siete grabaciones de cámaras de la policía (corporales, de patrulla o de estaciones) que circularon como algo paranormal, cada una con lo que encontró la investigación o el análisis técnico: la explicación verificada o lo que sigue sin explicar. La protagonista es la investigación; nada se presenta como paranormal sin la explicación oficial o técnica al lado.",
+ "duracion_objetivo_min": 15,
+ "formato": "Top en cuenta regresiva: gancho de 30 segundos con material real, «Abramos el expediente», un bloque por grabación con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+ "demanda": "Propuesto a partir de un video atípico (164 veces las vistas habituales de su canal). Pendiente de medir con vidIQ (créditos renovados el 26 de diciembre de 2026).",
+ "fecha_publicacion_plan": "2027-01-17",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2027-01-07",
+   "real": "2026-12-04",
+   "nota": "Tema aprobado por el creador el 4 de diciembre de 2026: 7 grabaciones de policía que parecían paranormales hasta que se investigaron. Propuesto el 3 de diciembre."
+  },
+  "2": {
+   "estado": "en_curso",
+   "plan": "2027-01-08",
+   "real": null,
+   "nota": "Investigación iniciada el 4 de diciembre de 2026, a pedido del creador."
+  },
+  "3": {
+   "estado": "pendiente",
+   "plan": "2027-01-09",
+   "real": null,
+   "nota": ""
+  },
+  "4": {
+   "estado": "pendiente",
+   "plan": "2027-01-10",
+   "real": null,
+   "nota": ""
+  },
+  "5": {
+   "estado": "pendiente",
+   "plan": "2027-01-11",
+   "real": null,
+   "nota": ""
+  },
+  "6": {
+   "estado": "en_curso",
+   "plan": "2027-01-12",
+   "real": null,
+   "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «7 grabaciones de policía que parecían paranormales… hasta que se investigaron», «¿Paranormal o pura carreta? 7 grabaciones de la policía, investigadas» y «¿Fantasmas en las cámaras de la policía? 7 grabaciones y su explicación». Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ. Faltan las miniaturas."
+  },
+  "7": {
+   "estado": "pendiente",
+   "plan": "2027-01-13",
+   "real": null,
+   "nota": ""
+  },
+  "8": {
+   "estado": "pendiente",
+   "plan": "2027-01-14",
+   "real": null,
+   "nota": ""
+  },
+  "9": {
+   "estado": "pendiente",
+   "plan": "2027-01-15",
+   "real": null,
+   "nota": ""
+  },
+  "10": {
+   "estado": "pendiente",
+   "plan": "2027-01-16",
+   "real": null,
+   "nota": ""
+  },
+  "11": {
+   "estado": "pendiente",
+   "plan": "2027-01-16",
+   "real": null,
+   "nota": ""
+  },
+  "12": {
+   "estado": "pendiente",
+   "plan": "2027-01-17",
+   "real": null,
+   "nota": ""
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2027-01-24",
+   "real": null,
+   "nota": ""
+  }
+ },
+ "fuentes": [],
+ "enlaces": {},
+ "metricas": null,
+ "bitacora": [
+  {
+   "fecha": "2026-12-04",
+   "texto": "El creador aprueba para el video 15 la lista de 7 grabaciones de policía que parecían paranormales y pide empezar la investigación."
+  }
+ ],
+ "contexto": "Decimoquinto video, domingo 17 de enero de 2027. La investigación empezó el 4 de diciembre de 2026, a pedido del creador. Cada grabación lleva su fuente oficial (policía o fiscalía) o el análisis que la explicó; los videos de medios, como evidencia citada y con el filtro de prensa. Personas ajenas al caso, difuminadas según las reglas del canal; menores de edad, siempre."
+}

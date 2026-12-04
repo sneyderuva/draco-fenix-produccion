@@ -51,10 +51,10 @@
    "nota": ""
   },
   "6": {
-   "estado": "pendiente",
+   "estado": "en_curso",
    "plan": "2027-01-07",
    "real": null,
-   "nota": ""
+   "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «Los 25 casos sin resolver más famosos de Latinoamérica», «25 casos sin resolver que nadie ha podido explicar en Latinoamérica» y «25 casos sin resolver de Latinoamérica: qué se sabe de cada uno». Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
   },
   "7": {
    "estado": "pendiente",
@@ -98,5 +98,11 @@
    "real": null,
    "nota": ""
   }
- }
+ },
+ "bitacora": [
+  {
+   "fecha": "2026-12-04",
+   "texto": "El creador aprueba los tres títulos de la prueba A/B del video 14."
+  }
+ ]
 }

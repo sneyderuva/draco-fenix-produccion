@@ -41,10 +41,10 @@
    "nota": ""
   },
   "6": {
-   "estado": "pendiente",
+   "estado": "en_curso",
    "plan": "2026-12-26",
    "real": null,
-   "nota": ""
+   "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «Los 7 criminales más peligrosos de la Lista Clinton», «Pablo Escobar nunca estuvo en la Lista Clinton: estos 7 sí» y «Lista Clinton: los 7 capos colombianos con más delitos probados». Título 2: la Lista Clinton nació en 1995 y Escobar murió en 1993, así que nunca estuvo en ella. Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
   },
   "7": {
    "estado": "pendiente",
@@ -142,6 +142,10 @@
   {
    "fecha": "2026-12-02",
    "texto": "El creador aprueba para el video 10 el top 7 de los peores criminales de la Lista Clinton."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "El creador aprueba los tres títulos de la prueba A/B del video 10."
   }
  ],
  "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."

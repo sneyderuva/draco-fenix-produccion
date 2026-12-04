@@ -66,10 +66,10 @@
    "nota": ""
   },
   "6": {
-   "estado": "pendiente",
+   "estado": "en_curso",
    "plan": "2026-12-29",
    "real": null,
-   "nota": ""
+   "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «El robo del siglo en Colombia: lo que encontró la investigación», «24.000 millones en un fin de semana: el robo del siglo en Valledupar» y «Los billetes que perdieron su valor: el robo al Banco de la República». Título 2: cifra redondeada (24.072 millones de pesos según El Tiempo y Semana); el título 3 depende de confirmar en la investigación lo de los billetes. Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
   },
   "7": {
    "estado": "pendiente",
@@ -113,5 +113,11 @@
    "real": null,
    "nota": ""
   }
- }
+ },
+ "bitacora": [
+  {
+   "fecha": "2026-12-04",
+   "texto": "El creador aprueba los tres títulos de la prueba A/B del video 11."
+  }
+ ]
 }

@@ -41,10 +41,10 @@
       "nota": ""
     },
     "6": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-22",
       "real": null,
-      "nota": ""
+      "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «La Viuda Negra de Antioquia: los seguros de vida que la delataron», «Tres esposos en nueve años: el caso de la Viuda Negra de Antioquia» y «Esneda Ruiz Cataño: cómo la investigación llegó a la Viuda Negra». El título 1 depende de confirmar en la investigación el papel de los seguros de vida. Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
     },
     "7": {
       "estado": "pendiente",
@@ -112,6 +112,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "El creador escoge para el video 9 el caso de «la viuda de los tres esposos»: Esneda Ruiz Cataño, Antioquia."
+    },
+    {
+      "fecha": "2026-12-04",
+      "texto": "El creador aprueba los tres títulos de la prueba A/B del video 9."
     }
   ],
   "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."

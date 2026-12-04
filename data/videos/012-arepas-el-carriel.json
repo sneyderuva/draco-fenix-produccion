@@ -66,10 +66,10 @@
    "nota": ""
   },
   "6": {
-   "estado": "pendiente",
+   "estado": "en_curso",
    "plan": "2027-01-02",
    "real": null,
-   "nota": ""
+   "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «El reloj que delató el crimen del fundador de Arepas El Carriel», «Arepas El Carriel: la traición detrás del crimen de su fundador» y «Caso Arepas El Carriel: lo que reveló la investigación en Guaduas». Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
   },
   "7": {
    "estado": "pendiente",
@@ -113,5 +113,11 @@
    "real": null,
    "nota": ""
   }
- }
+ },
+ "bitacora": [
+  {
+   "fecha": "2026-12-04",
+   "texto": "El creador aprueba los tres títulos de la prueba A/B del video 12."
+  }
+ ]
 }
