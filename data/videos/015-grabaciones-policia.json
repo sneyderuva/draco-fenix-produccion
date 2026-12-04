@@ -20,7 +20,7 @@
    "estado": "en_curso",
    "plan": "2027-01-08",
    "real": null,
-   "nota": "Investigación iniciada el 4 de diciembre de 2026, a pedido del creador."
+   "nota": "Investigación iniciada el 4 de diciembre de 2026, a pedido del creador. Primera pasada lista ese día en el documento del video: criterio (grabación policial, apariencia paranormal y revisión con resultado público), siete casos propuestos del 7 al 1 (Evansville 2023, Española 2014, Jhansi 2020, LAPD 2020, sheriff de Ocean 2024, Lakenheath 2024 y Las Vegas 2023), con sus fichas (3 CONFIRMADO, 3 EN DEBATE, 1 ¿PURA CARRETA?), descartados y material real. Pendiente: un caso latinoamericano con revisión oficial, los registros de Lakenheath de 2025 y descargar el material oficial."
   },
   "3": {
    "estado": "pendiente",
@@ -89,13 +89,65 @@
    "nota": ""
   }
  },
- "fuentes": [],
- "enlaces": {},
+ "fuentes": [
+  {
+   "titulo": "UK Airprox Board: informe 2024294 (Lakenheath)",
+   "url": "https://www.airproxboard.org.uk/Documents/Download/2293/b6a1e017-ac79-4d3f-96fb-c800a254612e/3654",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "FAA: declaración conjunta de DHS, FBI, FAA y Defensa (17 de diciembre de 2024)",
+   "url": "https://www.faa.gov/newsroom/dhs-fbi-faa-dod-joint-statement-ongoing-response-reported-drone-sightings",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Las Vegas Review-Journal: la NASA y el destello (junio de 2023)",
+   "url": "https://www.reviewjournal.com/?p=2796659",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "BOOM: la máquina de Jhansi (13 de junio de 2020)",
+   "url": "https://www.boomlive.in/fake-news/jhansi-police-turn-ghostbusters-as-clipped-video-spooks-netizens-8472",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "NBC News: el hombre del jetpack y el globo (2021)",
+   "url": "https://www.nbcnews.com/news/us-news/authorities-think-they-know-whats-behind-those-jetpack-sightings-over-n1282932",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "News 12 New Jersey: el video del sheriff de Ocean (7 de diciembre de 2024)",
+   "url": "https://newjersey.news12.com/exclusive-drone-captured-on-camera-by-ocean-county-sheriffs-office",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Cowboy State Daily: la broma del jefe de policía de Evansville (9 de mayo de 2023)",
+   "url": "https://cowboystatedaily.com/2023/05/09/wyoming-police-chief-sets-up-trail-cam-to-catch-mountain-lion-pulls-epic-prank-instead",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Yahoo: el fantasma de Española y la opinión de Bryan Bonner (2014)",
+   "url": "https://ca.news.yahoo.com/blogs/daily-buzz/boo--mysterious--ghost--captured-on-surveillance-camera-at-new-mexico-police-station-184440623.html",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "The Black Vault: video del NPAS de 2016",
+   "url": "https://www.theblackvault.com/casefiles/national-police-air-service-npas-united-kingdom-films-ufo-video/",
+   "nota": "Leída"
+  }
+ ],
+ "enlaces": {
+  "documento": "https://claude.ai/artifact/2uh4buD147DMsHkho7nJNm"
+ },
  "metricas": null,
  "bitacora": [
   {
    "fecha": "2026-12-04",
    "texto": "El creador aprueba para el video 15 la lista de 7 grabaciones de policía que parecían paranormales y pide empezar la investigación."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "Video 15: primera pasada de la investigación en su documento, con siete casos propuestos y sus fichas; falta un caso latinoamericano con revisión oficial."
   }
  ],
  "contexto": "Decimoquinto video, domingo 17 de enero de 2027. La investigación empezó el 4 de diciembre de 2026, a pedido del creador. Cada grabación lleva su fuente oficial (policía o fiscalía) o el análisis que la explicó; los videos de medios, como evidencia citada y con el filtro de prensa. Personas ajenas al caso, difuminadas según las reglas del canal; menores de edad, siempre."

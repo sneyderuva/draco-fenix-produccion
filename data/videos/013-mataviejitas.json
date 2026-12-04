@@ -20,7 +20,7 @@
    "estado": "en_curso",
    "plan": "2027-01-01",
    "real": null,
-   "nota": "Investigación iniciada el 4 de diciembre de 2026, a pedido del creador."
+   "nota": "Investigación iniciada el 4 de diciembre de 2026, a pedido del creador. Primera pasada lista ese día en el documento del video: ficha, cronología, la investigación (perfil de «hombre vestido de mujer», más de 64 retratos con CaraMex, el busto, las detenciones de mujeres trans y de Araceli Vázquez), la captura del 25 de enero de 2006, la sentencia del 31 de marzo de 2008 (Juzgado 67 Penal, 759 años), cifras en disputa con sus fichas, material real, ángulo y gancho propuestos. Pendiente: abrir tres notas de La Jornada (la lectura pidió una aprobación que no se respondió), el desglose exacto de la sentencia, la huella de julio de 2005, la situación de Araceli Vázquez y el material de 2026 (video de la diputada Rebeca Peralta, SSC)."
   },
   "3": {
    "estado": "pendiente",
@@ -89,13 +89,80 @@
    "nota": ""
   }
  },
- "fuentes": [],
- "enlaces": {},
+ "fuentes": [
+  {
+   "titulo": "AP: captura y presentación de Juana Barraza (enero de 2006)",
+   "url": "https://banderasnews.com/0601/nr-serialkiller.htm",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "AP, Julie Watson: Mexico City Detains Two Serial Killers (26 de enero de 2006)",
+   "url": "https://banderasnews.com/0601/nr-mexcitykillers.htm",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Reuters en NZ Herald: Woman wrestler 'Old Lady Killer' (enero de 2006)",
+   "url": "https://nzherald.co.nz/world/woman-wrestler-old-lady-killer/NXQACX42XAJINP44LNXMGDC4LE",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Taipei Times: la investigación a finales de 2005",
+   "url": "https://www.taipeitimes.com/News/world/archives/2005/12/13/2003284240",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Reforma, Arturo Sierra: Esperan 300 años para 'mataviejitas' (31 de marzo de 2008)",
+   "url": "https://vlex.com.mx/vid/esperan-300-x00b1-mataviejitas-202198651",
+   "nota": "Leída (parcial, muro de pago)"
+  },
+  {
+   "titulo": "AP: Mexican Serial Killer Sentenced (31 de marzo de 2008)",
+   "url": "https://banderasnews.com/0804/nr-mexkiller.htm",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "La Razón, Laura Almaraz: Araceli Vázquez (29 de julio de 2023)",
+   "url": "https://www.razon.com.mx/mexico/araceli-vazquez-historia-mataviejitas-falsa-espera-justicia-en-la-carcel-538125/",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "La Crónica, Bertha Hernández: Crímenes del nuevo siglo (21 de enero de 2023)",
+   "url": "https://www.cronica.com.mx/nacional/crimenes-nuevo-siglo-juana-barraza-mataviejitas.html",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "BBC News Mundo: Susana Vargas y Feggy Ostrosky (2021), en Prensa Libre",
+   "url": "https://www.prensalibre.com/?p=8752254",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Vargas Cervantes (2024): La mirada de un/a asesino/a serial, Cuicuilco 31(90)",
+   "url": "https://www.redalyc.org/articulo.oa?id=529582154010",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "RÉCORD: hospitalización de Juana Barraza (25 de mayo de 2026)",
+   "url": "https://www.record.com.mx/historia/que-le-paso-a-la-mataviejitas-y-por-que-salio-de-prision-2026052600555490139",
+   "nota": "Leída"
+  },
+  {
+   "titulo": "Expansión, Carlos Vargas: ¿Qué fue de 'La Mataviejitas'? (14 de septiembre de 2026)",
+   "url": "https://politica.expansion.mx/mexico/2026/09/14/que-fue-de-la-mataviejitas",
+   "nota": "Leída"
+  }
+ ],
+ "enlaces": {
+  "documento": "https://claude.ai/artifact/7jP2j62ZLRjbaWTjuqdR5p"
+ },
  "metricas": null,
  "bitacora": [
   {
    "fecha": "2026-12-04",
    "texto": "El creador aprueba para el video 13 el caso de la Mataviejitas y pide empezar la investigación."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "Video 13: primera pasada de la investigación en su documento (ficha, cronología, investigación, sentencia, puntos en disputa, material real, ángulo y gancho propuestos)."
   }
  ],
  "contexto": "Decimotercer video, domingo 10 de enero de 2027. La investigación empezó el 4 de diciembre de 2026, a pedido del creador. Víctimas adultas mayores: las muertes se cuentan sin detalle gráfico (regla de anuncios). Condena y número de casos, por verificar con fuentes judiciales y oficiales. Sin datos personales de las víctimas en este repositorio."
