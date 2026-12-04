@@ -26,7 +26,7 @@
       "estado": "hecho",
       "plan": "2026-12-16",
       "real": "2026-12-03",
-      "nota": "Material real reunido el 3 de diciembre de 2026 y copiado al PC (05_Evidencias, con créditos, LEEME y md5 verificados): 24 videos (17 de prensa de RTVE, Europa Press, Canal Huelva, Ceres TV, Grupo INTV y El Mundo, y 7 fragmentos del documental de EITB «El lector de huesos», 2016), 12 fotos con licencia libre (Ciudad de los Niños, Audiencia Provincial de Córdoba, Etxeberria, Bermúdez de Castro, el ministro del Interior y Marchena), la sentencia del Supremo con 5 páginas clave y 26 capturas de 19 páginas oficiales y de prensa. Diez citas de audio real marcadas para el gancho y el expediente, con sus tiempos. Hueco: no hay foto libre de la finca Las Quemadillas. La segunda pasada se hace con el guion aprobado (lista de cobertura)."
+      "nota": "Material real reunido el 3 de diciembre de 2026 y copiado al PC (05_Evidencias, con créditos, LEEME y md5 verificados): 25 videos (17 de prensa y 8 fragmentos del documental de EITB «El lector de huesos», 2016), 12 fotos con licencia libre, la sentencia del Supremo con 6 páginas clave y 31 capturas de 19 páginas oficiales y de prensa. Segunda pasada con el guion aprobado: lista de cobertura con 119 de 127 frases (94 %) y 735 de 766 segundos (96 %) con material real; las frases sin material real son las fórmulas del canal sobre la carpeta. No hace falta material de archivo («stock»). Hueco: no hay foto libre de la finca Las Quemadillas."
     },
     "4": {
       "estado": "hecho",
@@ -35,16 +35,16 @@
       "nota": "Verificación terminada el 3 de diciembre de 2026: 44 datos revisados contra su fuente abierta (38 CONFIRMADO, 3 EN DEBATE y 3 ¿PURA CARRETA?), más cinco datos agregados al escribir el guion, en el documento del caso. La sentencia del Supremo reproduce los hechos probados y los fallos de la Audiencia de Córdoba (22 de julio de 2013) y del TSJ de Andalucía (5 de noviembre de 2013), así que no hizo falta el CENDOJ."
     },
     "5": {
-      "estado": "espera",
+      "estado": "hecho",
       "plan": "2026-12-18",
-      "real": null,
-      "nota": "Guion v1 enviado al creador el 3 de diciembre de 2026 para aprobar (pestaña «Guion v1» del documento y archivo en 02_Guion del PC): unos 13 a 14 minutos, 1.407 palabras de la voz del canal y 19 citas de audio real (2 min 47 s). Títulos propuestos con vidIQ: «Caso José Bretón: el error de la Policía que casi lo deja libre» (85), «Tres fotos y un error: así se resolvió el caso José Bretón» (82)."
+      "real": "2026-12-03",
+      "nota": "Guion v1 aprobado tal cual por el creador el 3 de diciembre de 2026 (7:50 p. m.): unos 13 a 14 minutos, 1.407 palabras de la voz del canal y 19 citas de audio real (2 min 47 s). Después de la aprobación solo cambiaron tres notas de pantalla por la lista de cobertura; la voz no cambió. Archivo en 02_Guion del PC y pestaña «Guion v1 (aprobado)» del documento."
     },
     "6": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-19",
       "real": null,
-      "nota": ""
+      "nota": "Títulos de la prueba A/B elegidos por el creador el 3 de diciembre de 2026 (7:50 p. m.): 1) «Caso José Bretón: el error de la Policía que casi lo deja libre» (vidIQ 85); 2) «Dijeron que eran huesos de animales: el caso José Bretón» (85); 3) «Tres fotos y un error: así se resolvió el caso José Bretón» (82). Miniaturas en diseño: fotos reales con crédito, sin las caras de Ruth y José y sin nada de los restos."
     },
     "7": {
       "estado": "pendiente",
@@ -111,6 +111,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Video 8: material real del paso 3 listo en el PC (05_Evidencias). El ministro del Interior (27 de agosto de 2012) confirma las fechas de los tres informes y que la Policía encargó el tercero con autorización del juez; el Supremo confirma las 18:41 de la llamada al 112."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Video 8: guion v1 aprobado tal cual (7:50 p. m.) y títulos de la prueba A/B elegidos. Cobertura de material real: 94 % de las frases y 96 % de los segundos."
     }
   ],
   "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
