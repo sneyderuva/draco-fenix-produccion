@@ -1,125 +1,125 @@
 {
-  "id": "008-breton",
-  "numero": 8,
-  "caso": "Caso Bretón (Córdoba, España, 2011)",
-  "titulo_trabajo": "Caso Bretón: la investigación",
-  "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
-  "angulo": "Aprobado por el creador el 3 de diciembre de 2026: «el error que casi lo libra». Expediente de un solo caso, contado desde la investigación: la versión del padre (los niños perdidos en un parque de Córdoba, 8 de octubre de 2011), las cámaras y las llamadas que la contradijeron, la hoguera de la finca Las Quemadillas, los huesos que la Policía Científica dio por restos de animales, los once meses perdidos y la contrapericial del antropólogo Francisco Etxeberria con 142 fotografías; juicio con jurado, 40 años de prisión (Audiencia de Córdoba, 2013) confirmados por el Supremo (2014). Cierre breve, aprobado: la confesión de 2025 en cartas al escritor Luisgé Martín, la denuncia de Ruth Ortiz y el libro retirado, sin ningún detalle del crimen. La protagonista es la investigación.",
-  "duracion_objetivo_min": 15,
-  "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
-  "demanda": "Pendiente de medir.",
-  "fecha_publicacion_plan": "2026-12-24",
-  "pasos": {
-    "1": {
-      "estado": "hecho",
-      "plan": "2026-12-14",
-      "real": "2026-12-03",
-      "nota": "Enfoque aprobado por el creador el 3 de diciembre de 2026: «el error que casi lo libra» (la hoguera, los huesos dados por animales, los once meses y la contrapericial de Etxeberria), con cierre breve sobre la confesión de 2025 y el libro retirado. Víctimas menores: el hecho, la cifra y la investigación, nunca cómo ocurrió; sin imágenes de los restos; caras de los niños difuminadas."
-    },
-    "2": {
-      "estado": "hecho",
-      "plan": "2026-12-15",
-      "real": "2026-12-03",
-      "nota": "Investigación del 3 de diciembre de 2026 en el documento del caso (enlace en el tablero): cronología de 2011 a 2026, la versión del parque y lo que la contradijo (cuatro cámaras: nadie atrás a las 17:58; su ubicación a las 13:50 junto a la finca), la hoguera y el error forense (informe de noviembre de 2011: «pequeños animales»; Etxeberria, 17 de agosto de 2012: «seres humanos inmaduros»; Bermúdez de Castro: 6,22 años), el juicio (jurado unánime el 12 de julio de 2013), la sentencia (40 años; límite de cumplimiento de 25) y la confesión de 2025 con el libro retirado. Fuente oficial: nota del Supremo del 28 de julio de 2014. Quedan por confirmar en el paso 4: la hora de la llamada a Emergencias, las 142 fotografías y las sentencias completas en el CENDOJ."
-    },
-    "3": {
-      "estado": "hecho",
-      "plan": "2026-12-16",
-      "real": "2026-12-03",
-      "nota": "Material real reunido el 3 de diciembre de 2026 y copiado al PC (05_Evidencias, con créditos, LEEME y md5 verificados): 25 videos (17 de prensa y 8 fragmentos del documental de EITB «El lector de huesos», 2016), 12 fotos con licencia libre, la sentencia del Supremo con 6 páginas clave y 31 capturas de 19 páginas oficiales y de prensa. Segunda pasada con el guion aprobado: lista de cobertura con 119 de 127 frases (94 %) y 735 de 766 segundos (96 %) con material real; las frases sin material real son las fórmulas del canal sobre la carpeta. No hace falta material de archivo («stock»). Hueco: no hay foto libre de la finca Las Quemadillas."
-    },
-    "4": {
-      "estado": "hecho",
-      "plan": "2026-12-17",
-      "real": "2026-12-03",
-      "nota": "Verificación terminada el 3 de diciembre de 2026: 44 datos revisados contra su fuente abierta (38 CONFIRMADO, 3 EN DEBATE y 3 ¿PURA CARRETA?), más cinco datos agregados al escribir el guion, en el documento del caso. La sentencia del Supremo reproduce los hechos probados y los fallos de la Audiencia de Córdoba (22 de julio de 2013) y del TSJ de Andalucía (5 de noviembre de 2013), así que no hizo falta el CENDOJ."
-    },
-    "5": {
-      "estado": "hecho",
-      "plan": "2026-12-18",
-      "real": "2026-12-03",
-      "nota": "Guion v1 aprobado tal cual por el creador el 3 de diciembre de 2026 (7:50 p. m.): unos 13 a 14 minutos, 1.407 palabras de la voz del canal y 19 citas de audio real (2 min 47 s). Después de la aprobación solo cambiaron tres notas de pantalla por la lista de cobertura; la voz no cambió. Archivo en 02_Guion del PC y pestaña «Guion v1 (aprobado)» del documento."
-    },
-    "6": {
-      "estado": "en_curso",
-      "plan": "2026-12-19",
-      "real": null,
-      "nota": "Títulos de la prueba A/B elegidos por el creador el 3 de diciembre de 2026 (7:50 p. m.): 1) «Caso José Bretón: el error de la Policía que casi lo deja libre» (vidIQ 85); 2) «Dijeron que eran huesos de animales: el caso José Bretón» (85); 3) «Tres fotos y un error: así se resolvió el caso José Bretón» (82). Miniaturas en diseño: fotos reales con crédito, sin las caras de Ruth y José y sin nada de los restos."
-    },
-    "7": {
-      "estado": "pendiente",
-      "plan": "2026-12-20",
-      "real": null,
-      "nota": ""
-    },
-    "8": {
-      "estado": "hecho",
-      "plan": "2026-12-21",
-      "real": "2026-12-03",
-      "nota": "Voz grabada el 3 de diciembre de 2026 en ElevenLabs (cuenta Creator; voz «David - Deep, Attractive, Mysterious», modelo Eleven v4 y los ajustes del piloto): 7 secciones, una toma cada una (9 min 34 s), y un parche de dos tomas en el bloque 3, donde la toma decía «había manipulado» por «habían manipulado», empalmado en una pausa. Revisada palabra por palabra con dos transcriptores. Créditos: 8.769 de las tomas y 194 del parche. En el PC: 03_Voz (secciones finales) y 99_Archivo_de_trabajo/voz_partes (toma original del bloque 3, tomas del parche, revisiones y programas)."
-    },
-    "9": {
-      "estado": "hecho",
-      "plan": "2026-12-22",
-      "real": "2026-12-03",
-      "nota": "Limpieza terminada el 3 de diciembre de 2026: voz a −18 LUFS (48 kHz, filtro de graves) y audio real a −20,5 LUFS (filtro de graves y agudos y reducción de ruido). Las 20 inserciones de audio real del guion (19 citas; la de Ruth Ortiz en RTVE vuelve en el cierre) quedaron en 21 fragmentos: la de Etxeberria sobre la vistilla va en dos partes, sin la pausa musical del documental. Cada borde se revisó con la energía de la señal y cada fragmento con dos transcriptores. Ajustes al escuchar: la cita de Etxeberria sobre cómo llegó al caso se completó («…y que había estado en la finca varias veces»), la de la vistilla empieza en «Y ya, pues, llegó un momento», la de Castro en «Hombre, de momento…» y la de Gabilondo en «Pero yo creo…». Resultado: voz con audio real por sección (12 min 9 s, con 2 min 43 s de audio real), subtítulos .srt por sección e informe con fuente, segundos y rótulo de cada cita, en 03_Voz/limpia del PC (79 archivos, md5 verificado). Previa completa para escuchar: 03_Voz/limpia/00_previa_voz_completa_con_audio_real.mp3. Para el montaje: en el fragmento C de EITB (1:55 a 1:57) hay fotos de huesos mientras habla Etxeberria; no van a pantalla."
-    },
-    "10": {
-      "estado": "pendiente",
-      "plan": "2026-12-23",
-      "real": null,
-      "nota": ""
-    },
-    "11": {
-      "estado": "pendiente",
-      "plan": "2026-12-23",
-      "real": null,
-      "nota": ""
-    },
-    "12": {
-      "estado": "pendiente",
-      "plan": "2026-12-24",
-      "real": null,
-      "nota": ""
-    },
-    "13": {
-      "estado": "pendiente",
-      "plan": "2026-12-31",
-      "real": null,
-      "nota": ""
-    }
+ "id": "008-breton",
+ "numero": 8,
+ "caso": "Caso Bretón (Córdoba, España, 2011)",
+ "titulo_trabajo": "Caso Bretón: la investigación",
+ "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+ "angulo": "Aprobado por el creador el 3 de diciembre de 2026: «el error que casi lo libra». Expediente de un solo caso, contado desde la investigación: la versión del padre (los niños perdidos en un parque de Córdoba, 8 de octubre de 2011), las cámaras y las llamadas que la contradijeron, la hoguera de la finca Las Quemadillas, los huesos que la Policía Científica dio por restos de animales, los once meses perdidos y la contrapericial del antropólogo Francisco Etxeberria con 142 fotografías; juicio con jurado, 40 años de prisión (Audiencia de Córdoba, 2013) confirmados por el Supremo (2014). Cierre breve, aprobado: la confesión de 2025 en cartas al escritor Luisgé Martín, la denuncia de Ruth Ortiz y el libro retirado, sin ningún detalle del crimen. La protagonista es la investigación.",
+ "duracion_objetivo_min": 15,
+ "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+ "demanda": "Pendiente de medir.",
+ "fecha_publicacion_plan": "2026-12-24",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2026-12-14",
+   "real": "2026-12-03",
+   "nota": "Enfoque aprobado por el creador el 3 de diciembre de 2026: «el error que casi lo libra» (la hoguera, los huesos dados por animales, los once meses y la contrapericial de Etxeberria), con cierre breve sobre la confesión de 2025 y el libro retirado. Víctimas menores: el hecho, la cifra y la investigación, nunca cómo ocurrió; sin imágenes de los restos; caras de los niños difuminadas."
   },
-  "fuentes": [],
-  "enlaces": {
-    "documento": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW",
-    "guion": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW#66ca4ad8-748f"
+  "2": {
+   "estado": "hecho",
+   "plan": "2026-12-15",
+   "real": "2026-12-03",
+   "nota": "Investigación del 3 de diciembre de 2026 en el documento del caso (enlace en el tablero): cronología de 2011 a 2026, la versión del parque y lo que la contradijo (cuatro cámaras: nadie atrás a las 17:58; su ubicación a las 13:50 junto a la finca), la hoguera y el error forense (informe de noviembre de 2011: «pequeños animales»; Etxeberria, 17 de agosto de 2012: «seres humanos inmaduros»; Bermúdez de Castro: 6,22 años), el juicio (jurado unánime el 12 de julio de 2013), la sentencia (40 años; límite de cumplimiento de 25) y la confesión de 2025 con el libro retirado. Fuente oficial: nota del Supremo del 28 de julio de 2014. Quedan por confirmar en el paso 4: la hora de la llamada a Emergencias, las 142 fotografías y las sentencias completas en el CENDOJ."
   },
-  "metricas": null,
-  "bitacora": [
-    {
-      "fecha": "2026-12-02",
-      "texto": "El caso Bretón, propuesto para el video 7, pasa al video 8 (jueves 24 de diciembre) por decisión del creador; el video 7 queda para la IA en el expediente."
-    },
-    {
-      "fecha": "2026-12-03",
-      "texto": "El creador aprueba el enfoque del video 8 (caso Bretón): «el error que casi lo libra», con la confesión de 2025 como cierre breve. Empieza la investigación (paso 2)."
-    },
-    {
-      "fecha": "2026-12-03",
-      "texto": "Video 8: investigación terminada en el documento del caso; empieza la descarga del material real (paso 3)."
-    },
-    {
-      "fecha": "2026-12-03",
-      "texto": "Video 8: material real del paso 3 listo en el PC (05_Evidencias). El ministro del Interior (27 de agosto de 2012) confirma las fechas de los tres informes y que la Policía encargó el tercero con autorización del juez; el Supremo confirma las 18:41 de la llamada al 112."
-    },
-    {
-      "fecha": "2026-12-03",
-      "texto": "Video 8: guion v1 aprobado tal cual (7:50 p. m.) y títulos de la prueba A/B elegidos. Cobertura de material real: 94 % de las frases y 96 % de los segundos."
-    },
-    {
-      "fecha": "2026-12-03",
-      "texto": "Video 8: voz grabada y limpia (pasos 8 y 9): 12 min 9 s, con 2 min 43 s de audio real en 21 fragmentos revisados con dos transcriptores. Previa completa en 03_Voz/limpia del PC."
-    }
-  ],
-  "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
+  "3": {
+   "estado": "hecho",
+   "plan": "2026-12-16",
+   "real": "2026-12-03",
+   "nota": "Material real reunido el 3 de diciembre de 2026 y copiado al PC (05_Evidencias, con créditos, LEEME y md5 verificados): 25 videos (17 de prensa y 8 fragmentos del documental de EITB «El lector de huesos», 2016), 12 fotos con licencia libre, la sentencia del Supremo con 6 páginas clave y 31 capturas de 19 páginas oficiales y de prensa. Segunda pasada con el guion aprobado: lista de cobertura con 119 de 127 frases (94 %) y 735 de 766 segundos (96 %) con material real; las frases sin material real son las fórmulas del canal sobre la carpeta. No hace falta material de archivo («stock»). Hueco: no hay foto libre de la finca Las Quemadillas."
+  },
+  "4": {
+   "estado": "hecho",
+   "plan": "2026-12-17",
+   "real": "2026-12-03",
+   "nota": "Verificación terminada el 3 de diciembre de 2026: 44 datos revisados contra su fuente abierta (38 CONFIRMADO, 3 EN DEBATE y 3 ¿PURA CARRETA?), más cinco datos agregados al escribir el guion, en el documento del caso. La sentencia del Supremo reproduce los hechos probados y los fallos de la Audiencia de Córdoba (22 de julio de 2013) y del TSJ de Andalucía (5 de noviembre de 2013), así que no hizo falta el CENDOJ."
+  },
+  "5": {
+   "estado": "hecho",
+   "plan": "2026-12-18",
+   "real": "2026-12-03",
+   "nota": "Guion v1 aprobado tal cual por el creador el 3 de diciembre de 2026 (7:50 p. m.): unos 13 a 14 minutos, 1.407 palabras de la voz del canal y 19 citas de audio real (2 min 47 s). Después de la aprobación solo cambiaron tres notas de pantalla por la lista de cobertura; la voz no cambió. Archivo en 02_Guion del PC y pestaña «Guion v1 (aprobado)» del documento."
+  },
+  "6": {
+   "estado": "en_curso",
+   "plan": "2026-12-19",
+   "real": null,
+   "nota": "Títulos de la prueba A/B elegidos por el creador el 3 de diciembre de 2026 (7:50 p. m.): 1) «Caso José Bretón: el error de la Policía que casi lo deja libre» (vidIQ 85); 2) «Dijeron que eran huesos de animales: el caso José Bretón» (85); 3) «Tres fotos y un error: así se resolvió el caso José Bretón» (82). Miniaturas en diseño: fotos reales con crédito, sin las caras de Ruth y José y sin nada de los restos. Miniaturas propuestas el 3 de diciembre de 2026 (11:05 p. m.), solo con material real y sin menores ni restos: A «EL ERROR» (cinta VHS: Bretón en el juicio y la conclusión del primer informe con «naturaleza animal» en rojo), B «¿ANIMALES?» y C «3 FOTOS». A pedido del creador (11:14 p. m.) se regeneraron B (cámara de seguridad sobre el letrero «B. BRETÓN» de la finca, la frase del informe y Bretón en el círculo rojo) y C (Etxeberria frente a la «Fotografía n.º 2» del reportaje de la Policía Científica). Letra del video: Rubik Dirt. Pendiente la aprobación del creador; las tres están en 08_Miniatura y las versiones anteriores de B y C, en 99_Archivo_de_trabajo."
+  },
+  "7": {
+   "estado": "hecho",
+   "plan": "2026-12-20",
+   "real": "2026-12-03",
+   "nota": "Insumos listos el 3 de diciembre de 2026: 9 gráficos del canal filmados en 4K (gancho «Esto no es un top», separadores de las cinco partes, pregunta, próximo expediente y pantalla final), 41 recortes de documentos y páginas con la frase resaltada (sentencia del Supremo y prensa), 8 pistas de música de Kevin MacLeod (CC BY 4.0, créditos en 06_Edicion_Filmora/sonido) y efectos de papel. Sin material de archivo: todo es material real del caso o gráfico del canal."
+  },
+  "8": {
+   "estado": "hecho",
+   "plan": "2026-12-21",
+   "real": "2026-12-03",
+   "nota": "Voz grabada el 3 de diciembre de 2026 en ElevenLabs (cuenta Creator; voz «David - Deep, Attractive, Mysterious», modelo Eleven v4 y los ajustes del piloto): 7 secciones, una toma cada una (9 min 34 s), y un parche de dos tomas en el bloque 3, donde la toma decía «había manipulado» por «habían manipulado», empalmado en una pausa. Revisada palabra por palabra con dos transcriptores. Créditos: 8.769 de las tomas y 194 del parche. En el PC: 03_Voz (secciones finales) y 99_Archivo_de_trabajo/voz_partes (toma original del bloque 3, tomas del parche, revisiones y programas)."
+  },
+  "9": {
+   "estado": "hecho",
+   "plan": "2026-12-22",
+   "real": "2026-12-03",
+   "nota": "Limpieza terminada el 3 de diciembre de 2026: voz a −18 LUFS (48 kHz, filtro de graves) y audio real a −20,5 LUFS (filtro de graves y agudos y reducción de ruido). Las 20 inserciones de audio real del guion (19 citas; la de Ruth Ortiz en RTVE vuelve en el cierre) quedaron en 21 fragmentos: la de Etxeberria sobre la vistilla va en dos partes, sin la pausa musical del documental. Cada borde se revisó con la energía de la señal y cada fragmento con dos transcriptores. Ajustes al escuchar: la cita de Etxeberria sobre cómo llegó al caso se completó («…y que había estado en la finca varias veces»), la de la vistilla empieza en «Y ya, pues, llegó un momento», la de Castro en «Hombre, de momento…» y la de Gabilondo en «Pero yo creo…». Resultado: voz con audio real por sección (12 min 9 s, con 2 min 43 s de audio real), subtítulos .srt por sección e informe con fuente, segundos y rótulo de cada cita, en 03_Voz/limpia del PC (79 archivos, md5 verificado). Previa completa para escuchar: 03_Voz/limpia/00_previa_voz_completa_con_audio_real.mp3. Para el montaje: en el fragmento C de EITB (1:55 a 1:57) hay fotos de huesos mientras habla Etxeberria; no van a pantalla."
+  },
+  "10": {
+   "estado": "hecho",
+   "plan": "2026-12-23",
+   "real": "2026-12-03",
+   "nota": "Corte v1 terminado el 3 de diciembre de 2026 (11:59 p. m.), renderizado directamente en 4K (3840 × 2160, 30 fps): 13:11, 143 planos, sonido a −14,1 LUFS y −1,3 dBTP, subtítulos en español (SRT). Material real: 88,6 % de los segundos (700 de 791: video 421, documentos 237 y fotos 42) y 107 de 111 frases; 0 s de material de archivo; primeros 30 s: 22,6 s reales. revisar_planos.mjs sin errores. En el PC (md5 verificados): los 143 planos en 06_Edicion_Filmora/planos_v1, el proyecto caso_breton_v1.wfp con voz, música y efectos en tres pistas, los subtítulos y los textos de publicación. El máster 4K (1,8 GB) quedó listo y revisado en la nube; la copia al PC (07_Exportados y TERMINADOS) queda pendiente porque el PC se desconectó. Ojo: en 07_Exportados quedó un primer intento armado en el PC con ffmpeg 4.4 que salió cortado (12:04); se reemplaza con la copia del máster."
+  },
+  "11": {
+   "estado": "pendiente",
+   "plan": "2026-12-23",
+   "real": null,
+   "nota": ""
+  },
+  "12": {
+   "estado": "pendiente",
+   "plan": "2026-12-24",
+   "real": null,
+   "nota": ""
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2026-12-31",
+   "real": null,
+   "nota": ""
+  }
+ },
+ "fuentes": [],
+ "enlaces": {
+  "documento": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW",
+  "guion": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW#66ca4ad8-748f"
+ },
+ "metricas": null,
+ "bitacora": [
+  {
+   "fecha": "2026-12-02",
+   "texto": "El caso Bretón, propuesto para el video 7, pasa al video 8 (jueves 24 de diciembre) por decisión del creador; el video 7 queda para la IA en el expediente."
+  },
+  {
+   "fecha": "2026-12-03",
+   "texto": "El creador aprueba el enfoque del video 8 (caso Bretón): «el error que casi lo libra», con la confesión de 2025 como cierre breve. Empieza la investigación (paso 2)."
+  },
+  {
+   "fecha": "2026-12-03",
+   "texto": "Video 8: investigación terminada en el documento del caso; empieza la descarga del material real (paso 3)."
+  },
+  {
+   "fecha": "2026-12-03",
+   "texto": "Video 8: material real del paso 3 listo en el PC (05_Evidencias). El ministro del Interior (27 de agosto de 2012) confirma las fechas de los tres informes y que la Policía encargó el tercero con autorización del juez; el Supremo confirma las 18:41 de la llamada al 112."
+  },
+  {
+   "fecha": "2026-12-03",
+   "texto": "Video 8: guion v1 aprobado tal cual (7:50 p. m.) y títulos de la prueba A/B elegidos. Cobertura de material real: 94 % de las frases y 96 % de los segundos."
+  },
+  {
+   "fecha": "2026-12-03",
+   "texto": "Video 8: voz grabada y limpia (pasos 8 y 9): 12 min 9 s, con 2 min 43 s de audio real en 21 fragmentos revisados con dos transcriptores. Previa completa en 03_Voz/limpia del PC."
+  }
+ ],
+ "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
 }
