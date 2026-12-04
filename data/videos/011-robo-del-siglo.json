@@ -1,0 +1,117 @@
+{
+ "id": "011-robo-del-siglo",
+ "numero": 11,
+ "caso": "El robo del siglo: Banco de la República, Valledupar (1994)",
+ "titulo_trabajo": "El robo del siglo en Colombia: la investigación",
+ "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+ "angulo": "Asalto a la bóveda del Banco de la República en Valledupar el fin de semana festivo del 16 y 17 de octubre de 1994, contado desde la investigación: cómo se descubrió, cómo se identificaron los billetes por su serie (que perdieron su valor), quiénes cayeron, el error que encaminó la investigación y el gerente que se llama a sí mismo «un falso positivo judicial». Sin muertos: anuncios completos.",
+ "duracion_objetivo_min": 15,
+ "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+ "demanda": "Pendiente de medir.",
+ "fecha_publicacion_plan": "2027-01-03",
+ "fuentes": [
+  {
+   "titulo": "Semana: «El robo del siglo: así sacaron 24 mil millones del Banco de la República en 1994»",
+   "url": "https://www.semana.com/el-robo-del-siglo-en-colombia-la-verdadera-historia-de-la-serie-de-netflix/682376/",
+   "nota": "Punto de partida, sin verificar."
+  },
+  {
+   "titulo": "Semana (noviembre de 1994): el robo al Banco de la República en Valledupar",
+   "url": "https://www.semana.com/nacion/articulo/robo-al-banco-de-la-republica-en-valledupar/636251",
+   "nota": "Crónica de la época; punto de partida, sin verificar."
+  },
+  {
+   "titulo": "El Espectador: «Fui un falso positivo judicial» (entrevista al gerente de entonces)",
+   "url": "https://www.elespectador.com/judicial/fui-un-falso-positivo-judicial-article-483885/",
+   "nota": "Punto de partida, sin verificar: 24.720 millones; el robo se descubrió porque un celador se soltó y avisó a la Policía."
+  },
+  {
+   "titulo": "Wikipedia: Robbery on the Bank of the Republic",
+   "url": "https://en.wikipedia.org/wiki/Robbery_on_the_Bank_of_the_Republic",
+   "nota": "Solo como mapa de fuentes: billetes identificados por serie y condenas."
+  }
+ ],
+ "enlaces": {},
+ "metricas": null,
+ "contexto": "Undécimo video, domingo 3 de enero de 2027. La investigación empieza a más tardar el 24 de diciembre de 2026.",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2026-12-24",
+   "real": "2026-12-03",
+   "nota": "Tema aprobado por el creador el 3 de diciembre de 2026 (10:04 p. m.), en lugar de la propuesta de JonBenét Ramsey: el robo del siglo al Banco de la República de Valledupar (1994)."
+  },
+  "2": {
+   "estado": "pendiente",
+   "plan": "2026-12-25",
+   "real": null,
+   "nota": ""
+  },
+  "3": {
+   "estado": "pendiente",
+   "plan": "2026-12-26",
+   "real": null,
+   "nota": ""
+  },
+  "4": {
+   "estado": "pendiente",
+   "plan": "2026-12-27",
+   "real": null,
+   "nota": ""
+  },
+  "5": {
+   "estado": "pendiente",
+   "plan": "2026-12-28",
+   "real": null,
+   "nota": ""
+  },
+  "6": {
+   "estado": "pendiente",
+   "plan": "2026-12-29",
+   "real": null,
+   "nota": ""
+  },
+  "7": {
+   "estado": "pendiente",
+   "plan": "2026-12-30",
+   "real": null,
+   "nota": ""
+  },
+  "8": {
+   "estado": "pendiente",
+   "plan": "2026-12-31",
+   "real": null,
+   "nota": ""
+  },
+  "9": {
+   "estado": "pendiente",
+   "plan": "2027-01-01",
+   "real": null,
+   "nota": ""
+  },
+  "10": {
+   "estado": "pendiente",
+   "plan": "2027-01-02",
+   "real": null,
+   "nota": ""
+  },
+  "11": {
+   "estado": "pendiente",
+   "plan": "2027-01-02",
+   "real": null,
+   "nota": ""
+  },
+  "12": {
+   "estado": "pendiente",
+   "plan": "2027-01-03",
+   "real": null,
+   "nota": ""
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2027-01-10",
+   "real": null,
+   "nota": ""
+  }
+ }
+}

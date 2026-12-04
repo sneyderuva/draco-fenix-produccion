@@ -1,0 +1,117 @@
+{
+ "id": "012-arepas-el-carriel",
+ "numero": 12,
+ "caso": "Crimen del fundador de Arepas El Carriel (Guaduas, Cundinamarca, 2024)",
+ "titulo_trabajo": "Arepas El Carriel: el reloj que delató a los asesinos",
+ "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+ "angulo": "El asesinato de Luis Alfonso Valencia, fundador de Arepas El Carriel, y de su mayordomo en la finca de Guaduas (11 de noviembre de 2024), contado desde la investigación: la hipótesis del robo, la traición en el círculo de confianza, las huellas, las llamadas y el reloj de la víctima que llevaba uno de los capturados; capturas de la Sijín en febrero de 2025 y condenas por preacuerdo. Caso cerrado.",
+ "duracion_objetivo_min": 15,
+ "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+ "demanda": "Pendiente de medir.",
+ "fecha_publicacion_plan": "2027-01-07",
+ "fuentes": [
+  {
+   "titulo": "Policía Nacional: capturas de dos presuntos responsables",
+   "url": "https://www.policia.gov.co/noticia/cayeron-dos-presuntos-responsables-del-homicidio-contra-propietario-arepas-carriel",
+   "nota": "Comunicado oficial."
+  },
+  {
+   "titulo": "El Tiempo: el reloj que le encontraron al asesino",
+   "url": "https://www.eltiempo.com/colombia/otras-ciudades/reloj-que-le-encontraron-al-asesino-de-fundador-de-arepas-el-carriel-3425775",
+   "nota": "Punto de partida, sin verificar."
+  },
+  {
+   "titulo": "Infobae: condena contra los implicados (22 de septiembre de 2025)",
+   "url": "https://www.infobae.com/colombia/2025/09/22/dura-condena-contra-los-implicados-en-el-crimen-de-luis-alfonso-valencia-dueno-de-arepas-el-carriel-y-su-mayordomo/",
+   "nota": "Punto de partida, sin verificar."
+  },
+  {
+   "titulo": "Noticias Caracol (El Rastro): las pruebas que dejaron al descubierto al señalado",
+   "url": "https://www.noticiascaracol.com/el-rastro/las-pruebas-que-dejaron-al-descubierto-al-senalado-del-crimen-del-fundador-de-arepas-el-carriel-pr30",
+   "nota": "Huellas, llamadas e interceptaciones. El Rastro ya contó el caso como «Enemigo en casa»: el título del canal debe ser otro."
+  }
+ ],
+ "enlaces": {},
+ "metricas": null,
+ "contexto": "Duodécimo video, jueves 7 de enero de 2027. La investigación empieza a más tardar el 28 de diciembre de 2026. Nombres de los capturados solo con su condena verificada; el mayordomo, con el nombre que dé la fuente oficial.",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2026-12-28",
+   "real": "2026-12-03",
+   "nota": "Tema aprobado por el creador el 3 de diciembre de 2026 (10:04 p. m.), en lugar de la propuesta de Mauricio Leal: el crimen del fundador de Arepas El Carriel y el reloj que delató a los capturados."
+  },
+  "2": {
+   "estado": "pendiente",
+   "plan": "2026-12-29",
+   "real": null,
+   "nota": ""
+  },
+  "3": {
+   "estado": "pendiente",
+   "plan": "2026-12-30",
+   "real": null,
+   "nota": ""
+  },
+  "4": {
+   "estado": "pendiente",
+   "plan": "2026-12-31",
+   "real": null,
+   "nota": ""
+  },
+  "5": {
+   "estado": "pendiente",
+   "plan": "2027-01-01",
+   "real": null,
+   "nota": ""
+  },
+  "6": {
+   "estado": "pendiente",
+   "plan": "2027-01-02",
+   "real": null,
+   "nota": ""
+  },
+  "7": {
+   "estado": "pendiente",
+   "plan": "2027-01-03",
+   "real": null,
+   "nota": ""
+  },
+  "8": {
+   "estado": "pendiente",
+   "plan": "2027-01-04",
+   "real": null,
+   "nota": ""
+  },
+  "9": {
+   "estado": "pendiente",
+   "plan": "2027-01-05",
+   "real": null,
+   "nota": ""
+  },
+  "10": {
+   "estado": "pendiente",
+   "plan": "2027-01-06",
+   "real": null,
+   "nota": ""
+  },
+  "11": {
+   "estado": "pendiente",
+   "plan": "2027-01-06",
+   "real": null,
+   "nota": ""
+  },
+  "12": {
+   "estado": "pendiente",
+   "plan": "2027-01-07",
+   "real": null,
+   "nota": ""
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2027-01-14",
+   "real": null,
+   "nota": ""
+  }
+ }
+}
