@@ -80,7 +80,7 @@
    "estado": "en_curso",
    "plan": "2026-12-24",
    "real": null,
-   "nota": "Tres cortes verticales v1 listos el 4 de diciembre de 2026 (7:25 a. m.), con el estilo aprobado el 2 de diciembre, la marca de agua nueva (avatar y @Draco-fenix, también en el cierre) y el filtro de prensa: S01 «¿Se le perdieron en el parque?» (0:54, las cámaras y los muñecos), S02 «\"Son de animales\", dijo la Policía» (0:49, el informe y la tercera foto de Etxeberria) y S03 «Confesó doce años después» (0:50, el libro y la reacción de Ruth Ortiz). −14 LUFS; nada de los niños ni de los restos; los clips de El Mundo, sin sus subtítulos quemados. En 10_Shorts_y_Reels (con sus textos) y en YOUTUBE/VERTICALES, con md5 comprobado. Pendientes de la aprobación del creador y de su programación después del estreno del 24 de diciembre."
+   "nota": "Tres cortes verticales v1 listos el 4 de diciembre de 2026 (7:25 a. m.), con el estilo aprobado el 2 de diciembre, la marca de agua nueva (avatar y @Draco-fenix, también en el cierre) y el filtro de prensa: S01 «¿Se le perdieron en el parque?» (0:54), S02 «\"Son de animales\", dijo la Policía» (0:49) y S03 «Confesó doce años después» (0:50). −14 LUFS; nada de los niños ni de los restos; los clips de El Mundo, sin sus subtítulos quemados. En 10_Shorts_y_Reels (con sus textos, ya con el enlace del video) y en YOUTUBE/VERTICALES, con md5 comprobado. Aprobados por el creador el 4 de diciembre, con sus fechas: S01 el viernes 25 y S02 el sábado 26 de diciembre a las 7:00 p. m.; S03 el lunes 28 de diciembre a las 12:00 p. m., a la misma hora en todas las redes. Shorts de YouTube programados el 4 de diciembre (8:40 a. m.), con título, texto, enlace al video completo, IA declarada y verificación sin problemas: S01 4aXSMJIhCFc, S02 eNAMhfFAJM4 y S03 G4uEwKgqnd8. Pendientes: TikTok Studio y los reels de Facebook e Instagram (Business Suite), con las pestañas de carga abiertas y rotuladas en el Chrome del PC, y el «Video relacionado» en los tres Shorts el 24 de diciembre, con el video largo ya público. Carrusel de 7 láminas (gen_v8.py, página «Video 8» del lienzo de carruseles) e historias «hoy» y «ya en YouTube» listos el 4 de diciembre en 10_Shorts_y_Reels/carrusel_instagram e historias_instagram (md5 comprobado), pendientes de la aprobación del creador."
   },
   "13": {
    "estado": "pendiente",
@@ -124,6 +124,10 @@
   {
    "fecha": "2026-12-04",
    "texto": "Video 8 subido y programado en YouTube para el jueves 24 de diciembre a las 6:00 p. m. (youtu.be/ohLPVGaH49o), con la prueba A/B de tres títulos y tres miniaturas, subtítulos y pantalla final; verificación de derechos de autor sin problemas."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "Video 8: Shorts de YouTube programados para el 25, el 26 y el 28 de diciembre; carrusel de Instagram e historias listos para aprobación."
   }
  ],
  "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
