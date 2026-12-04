@@ -29,16 +29,16 @@
       "nota": "Material real reunido el 3 de diciembre de 2026 y copiado al PC (05_Evidencias, con créditos, LEEME y md5 verificados): 24 videos (17 de prensa de RTVE, Europa Press, Canal Huelva, Ceres TV, Grupo INTV y El Mundo, y 7 fragmentos del documental de EITB «El lector de huesos», 2016), 12 fotos con licencia libre (Ciudad de los Niños, Audiencia Provincial de Córdoba, Etxeberria, Bermúdez de Castro, el ministro del Interior y Marchena), la sentencia del Supremo con 5 páginas clave y 26 capturas de 19 páginas oficiales y de prensa. Diez citas de audio real marcadas para el gancho y el expediente, con sus tiempos. Hueco: no hay foto libre de la finca Las Quemadillas. La segunda pasada se hace con el guion aprobado (lista de cobertura)."
     },
     "4": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-17",
-      "real": null,
-      "nota": "Verificación en curso: fechas de los informes confirmadas con el ministro del Interior (10 de noviembre de 2011, 17 y 22 de agosto de 2012) y horas de la tarde del 8 de octubre con la sentencia del Supremo (18:01, 18:18, 18:41 y 20:43). Pendiente: sentencias de la Audiencia de Córdoba y del TSJ de Andalucía en el CENDOJ y las fichas CONFIRMADO, EN DEBATE y ¿PURA CARRETA?."
+      "real": "2026-12-03",
+      "nota": "Verificación terminada el 3 de diciembre de 2026: 44 datos revisados contra su fuente abierta (38 CONFIRMADO, 3 EN DEBATE y 3 ¿PURA CARRETA?), más cinco datos agregados al escribir el guion, en el documento del caso. La sentencia del Supremo reproduce los hechos probados y los fallos de la Audiencia de Córdoba (22 de julio de 2013) y del TSJ de Andalucía (5 de noviembre de 2013), así que no hizo falta el CENDOJ."
     },
     "5": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-18",
       "real": null,
-      "nota": ""
+      "nota": "Guion v1 enviado al creador el 3 de diciembre de 2026 para aprobar (pestaña «Guion v1» del documento y archivo en 02_Guion del PC): unos 13 a 14 minutos, 1.407 palabras de la voz del canal y 19 citas de audio real (2 min 47 s). Títulos propuestos con vidIQ: «Caso José Bretón: el error de la Policía que casi lo deja libre» (85), «Tres fotos y un error: así se resolvió el caso José Bretón» (82)."
     },
     "6": {
       "estado": "pendiente",
@@ -91,7 +91,8 @@
   },
   "fuentes": [],
   "enlaces": {
-    "documento": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW"
+    "documento": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW",
+    "guion": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW#66ca4ad8-748f"
   },
   "metricas": null,
   "bitacora": [
