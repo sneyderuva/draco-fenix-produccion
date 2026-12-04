@@ -53,16 +53,16 @@
       "nota": ""
     },
     "8": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-21",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-03",
+      "nota": "Voz grabada el 3 de diciembre de 2026 en ElevenLabs (cuenta Creator; voz «David - Deep, Attractive, Mysterious», modelo Eleven v4 y los ajustes del piloto): 7 secciones, una toma cada una (9 min 34 s), y un parche de dos tomas en el bloque 3, donde la toma decía «había manipulado» por «habían manipulado», empalmado en una pausa. Revisada palabra por palabra con dos transcriptores. Créditos: 8.769 de las tomas y 194 del parche. En el PC: 03_Voz (secciones finales) y 99_Archivo_de_trabajo/voz_partes (toma original del bloque 3, tomas del parche, revisiones y programas)."
     },
     "9": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-22",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-03",
+      "nota": "Limpieza terminada el 3 de diciembre de 2026: voz a −18 LUFS (48 kHz, filtro de graves) y audio real a −20,5 LUFS (filtro de graves y agudos y reducción de ruido). Las 20 inserciones de audio real del guion (19 citas; la de Ruth Ortiz en RTVE vuelve en el cierre) quedaron en 21 fragmentos: la de Etxeberria sobre la vistilla va en dos partes, sin la pausa musical del documental. Cada borde se revisó con la energía de la señal y cada fragmento con dos transcriptores. Ajustes al escuchar: la cita de Etxeberria sobre cómo llegó al caso se completó («…y que había estado en la finca varias veces»), la de la vistilla empieza en «Y ya, pues, llegó un momento», la de Castro en «Hombre, de momento…» y la de Gabilondo en «Pero yo creo…». Resultado: voz con audio real por sección (12 min 9 s, con 2 min 43 s de audio real), subtítulos .srt por sección e informe con fuente, segundos y rótulo de cada cita, en 03_Voz/limpia del PC (79 archivos, md5 verificado). Previa completa para escuchar: 03_Voz/limpia/00_previa_voz_completa_con_audio_real.mp3. Para el montaje: en el fragmento C de EITB (1:55 a 1:57) hay fotos de huesos mientras habla Etxeberria; no van a pantalla."
     },
     "10": {
       "estado": "pendiente",
@@ -115,6 +115,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Video 8: guion v1 aprobado tal cual (7:50 p. m.) y títulos de la prueba A/B elegidos. Cobertura de material real: 94 % de las frases y 96 % de los segundos."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Video 8: voz grabada y limpia (pasos 8 y 9): 12 min 9 s, con 2 min 43 s de audio real en 21 fragmentos revisados con dos transcriptores. Previa completa en 03_Voz/limpia del PC."
     }
   ],
   "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
