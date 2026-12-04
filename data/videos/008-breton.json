@@ -71,10 +71,10 @@
    "nota": "Corte v1 terminado el 4 de diciembre de 2026 (12:00 a. m.), renderizado directamente en 4K (3840 × 2160, 30 fps): 13:11, 143 planos, sonido a −14,1 LUFS y −1,3 dBTP, subtítulos en español (SRT). Material real: 88,6 % de los segundos (700 de 791: video 421, documentos 237 y fotos 42) y 107 de 111 frases; 0 s de material de archivo; primeros 30 s: 22,6 s reales. revisar_planos.mjs sin errores. En el PC (md5 verificados): los 143 planos en 06_Edicion_Filmora/planos_v1, el proyecto caso_breton_v1.wfp con voz, música y efectos en tres pistas, los subtítulos y los textos de publicación. Máster 4K (1,8 GB, md5 5a5d3e5f…) en 07_Exportados y en YOUTUBE/TERMINADOS desde el 4 de diciembre de 2026 (6:04 a. m.), con el md5 comprobado en las dos carpetas. El intento armado en el PC con ffmpeg 4.4, que salió cortado a los 12:04, y su parte temporal quedaron en _to_delete/v8_intento_pc. Vista de cada miniatura con su título, como en YouTube en el celular: 08_Miniatura/video8_vista_miniaturas_con_titulo.jpg."
   },
   "11": {
-   "estado": "pendiente",
+   "estado": "hecho",
    "plan": "2026-12-23",
-   "real": null,
-   "nota": ""
+   "real": "2026-12-04",
+   "nota": "Subido y programado el 4 de diciembre de 2026 (7:57 a. m.): https://youtu.be/ohLPVGaH49o, público el jueves 24 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno. Archivo: máster en 4K de YOUTUBE/TERMINADOS (video8_el_error_que_casi_lo_libra_v1_4k.mp4, 13:11), ya procesado en 4K. Prueba A/B con tres títulos («Caso José Bretón: el error de la Policía que casi lo deja libre», «Dijeron que eran huesos de animales: el caso José Bretón» y «Tres fotos y un error: así se resolvió el caso José Bretón») y tres miniaturas (A «EL ERROR», B «¿ANIMALES?» v2 y C «3 FOTOS» v2), en ese orden; YouTube la activa cuando el video sea público. Descripción con capítulos y fuentes (4.242 caracteres), 16 etiquetas, categoría Noticias y política, idioma Español (Latinoamérica), subtítulos en español (el .srt con sus tiempos), pantalla final con suscripción y video recomendado (importada del video 7, últimos 17 s, sobre el gráfico de cierre), no creado para niños, sin promoción pagada e IA declarada. Verificación inicial de YouTube Studio: sin problemas de derechos de autor ni de lineamientos de la Comunidad. Comentario fijado listo en 09_Publicacion: se fija el 24 de diciembre, con el video ya público."
   },
   "12": {
    "estado": "en_curso",
@@ -92,7 +92,8 @@
  "fuentes": [],
  "enlaces": {
   "documento": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW",
-  "guion": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW#66ca4ad8-748f"
+  "guion": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW#66ca4ad8-748f",
+  "youtube": "https://youtu.be/ohLPVGaH49o"
  },
  "metricas": null,
  "bitacora": [
@@ -119,6 +120,10 @@
   {
    "fecha": "2026-12-03",
    "texto": "Video 8: voz grabada y limpia (pasos 8 y 9): 12 min 9 s, con 2 min 43 s de audio real en 21 fragmentos revisados con dos transcriptores. Previa completa en 03_Voz/limpia del PC."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "Video 8 subido y programado en YouTube para el jueves 24 de diciembre a las 6:00 p. m. (youtu.be/ohLPVGaH49o), con la prueba A/B de tres títulos y tres miniaturas, subtítulos y pantalla final; verificación de derechos de autor sin problemas."
   }
  ],
  "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
