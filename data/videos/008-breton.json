@@ -67,8 +67,8 @@
   "10": {
    "estado": "hecho",
    "plan": "2026-12-23",
-   "real": "2026-12-03",
-   "nota": "Corte v1 terminado el 3 de diciembre de 2026 (11:59 p. m.), renderizado directamente en 4K (3840 × 2160, 30 fps): 13:11, 143 planos, sonido a −14,1 LUFS y −1,3 dBTP, subtítulos en español (SRT). Material real: 88,6 % de los segundos (700 de 791: video 421, documentos 237 y fotos 42) y 107 de 111 frases; 0 s de material de archivo; primeros 30 s: 22,6 s reales. revisar_planos.mjs sin errores. En el PC (md5 verificados): los 143 planos en 06_Edicion_Filmora/planos_v1, el proyecto caso_breton_v1.wfp con voz, música y efectos en tres pistas, los subtítulos y los textos de publicación. El máster 4K (1,8 GB) quedó listo y revisado en la nube; la copia al PC (07_Exportados y TERMINADOS) queda pendiente porque el PC se desconectó. Ojo: en 07_Exportados quedó un primer intento armado en el PC con ffmpeg 4.4 que salió cortado (12:04); se reemplaza con la copia del máster."
+   "real": "2026-12-04",
+   "nota": "Corte v1 terminado el 4 de diciembre de 2026 (12:00 a. m.), renderizado directamente en 4K (3840 × 2160, 30 fps): 13:11, 143 planos, sonido a −14,1 LUFS y −1,3 dBTP, subtítulos en español (SRT). Material real: 88,6 % de los segundos (700 de 791: video 421, documentos 237 y fotos 42) y 107 de 111 frases; 0 s de material de archivo; primeros 30 s: 22,6 s reales. revisar_planos.mjs sin errores. En el PC (md5 verificados): los 143 planos en 06_Edicion_Filmora/planos_v1, el proyecto caso_breton_v1.wfp con voz, música y efectos en tres pistas, los subtítulos y los textos de publicación. El máster 4K (1,8 GB) quedó listo y revisado en la nube; la copia al PC (07_Exportados y TERMINADOS) queda pendiente porque el PC se desconectó. Ojo: en 07_Exportados quedó un primer intento armado en el PC con ffmpeg 4.4 que salió cortado (3 de diciembre, 11:57 p. m.); se reemplaza con la copia del máster."
   },
   "11": {
    "estado": "pendiente",
