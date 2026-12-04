@@ -146,6 +146,7 @@ Hasta el video 5, los cortes verticales salieron del plano horizontal reducido a
   - Texto: subtítulos de dos o tres palabras con la palabra clave en dorado, y ninguno mientras un gráfico ya trae la frase; arriba, solo la marca y la fuente, pequeñas. Barra de progreso dorada arriba. Cierre de 2 s con la miniatura.
   - Nada del momento del ataque; los rótulos de fuente y «IMAGEN DE ARCHIVO» se mantienen.
 - Material real de 720 px de alto (videos de la Policía en X): va como toma impresa sobre la mesa, porque a 9:16 pasaría de 2,5 veces su tamaño.
+- Marca de agua (pedido del creador del 3 de diciembre de 2026, 9:05 p. m.: «solo con el arroba y el avatar… con el tag de YouTube», para los reels nuevos y sin tocar nada de lo ya programado): desde los cortes verticales del video 8, cada corte lleva arriba a la izquierda, debajo de la zona de la interfaz (desde y = 232 en 1080 × 1920), una marca de agua con transparencia (62 %) con el avatar del canal y el @ de YouTube, «@Draco-fenix». Reemplaza la etiqueta de texto «DRACO FÉNIX · EXPEDIENTE 00X»; el rótulo de fuente va debajo de la marca. Archivos en 00_Plantilla_canal/marca_de_agua (`marca_de_agua.py`). Los cortes ya programados de los videos 1 a 7 se quedan como están.
 
 ## Doblaje automático de YouTube
 
