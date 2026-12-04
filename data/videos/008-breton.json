@@ -23,16 +23,16 @@
       "nota": "Investigación del 3 de diciembre de 2026 en el documento del caso (enlace en el tablero): cronología de 2011 a 2026, la versión del parque y lo que la contradijo (cuatro cámaras: nadie atrás a las 17:58; su ubicación a las 13:50 junto a la finca), la hoguera y el error forense (informe de noviembre de 2011: «pequeños animales»; Etxeberria, 17 de agosto de 2012: «seres humanos inmaduros»; Bermúdez de Castro: 6,22 años), el juicio (jurado unánime el 12 de julio de 2013), la sentencia (40 años; límite de cumplimiento de 25) y la confesión de 2025 con el libro retirado. Fuente oficial: nota del Supremo del 28 de julio de 2014. Quedan por confirmar en el paso 4: la hora de la llamada a Emergencias, las 142 fotografías y las sentencias completas en el CENDOJ."
     },
     "3": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-16",
-      "real": null,
-      "nota": "Material real en curso: canales oficiales de RTVE y Europa Press, nota y sentencia del Supremo, Commons (Ciudad de los Niños, Palacio de Justicia de Córdoba, Etxeberria) y páginas de prensa."
+      "real": "2026-12-03",
+      "nota": "Material real reunido el 3 de diciembre de 2026 y copiado al PC (05_Evidencias, con créditos, LEEME y md5 verificados): 24 videos (17 de prensa de RTVE, Europa Press, Canal Huelva, Ceres TV, Grupo INTV y El Mundo, y 7 fragmentos del documental de EITB «El lector de huesos», 2016), 12 fotos con licencia libre (Ciudad de los Niños, Audiencia Provincial de Córdoba, Etxeberria, Bermúdez de Castro, el ministro del Interior y Marchena), la sentencia del Supremo con 5 páginas clave y 26 capturas de 19 páginas oficiales y de prensa. Diez citas de audio real marcadas para el gancho y el expediente, con sus tiempos. Hueco: no hay foto libre de la finca Las Quemadillas. La segunda pasada se hace con el guion aprobado (lista de cobertura)."
     },
     "4": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-17",
       "real": null,
-      "nota": ""
+      "nota": "Verificación en curso: fechas de los informes confirmadas con el ministro del Interior (10 de noviembre de 2011, 17 y 22 de agosto de 2012) y horas de la tarde del 8 de octubre con la sentencia del Supremo (18:01, 18:18, 18:41 y 20:43). Pendiente: sentencias de la Audiencia de Córdoba y del TSJ de Andalucía en el CENDOJ y las fichas CONFIRMADO, EN DEBATE y ¿PURA CARRETA?."
     },
     "5": {
       "estado": "pendiente",
@@ -106,6 +106,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Video 8: investigación terminada en el documento del caso; empieza la descarga del material real (paso 3)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Video 8: material real del paso 3 listo en el PC (05_Evidencias). El ministro del Interior (27 de agosto de 2012) confirma las fechas de los tres informes y que la Policía encargó el tercero con autorización del juez; el Supremo confirma las 18:41 de la llamada al 112."
     }
   ],
   "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio."
