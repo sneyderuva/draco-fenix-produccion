@@ -26,7 +26,7 @@
    "estado": "en_curso",
    "plan": "2026-12-19",
    "real": null,
-   "nota": "Material real buscado el 4 de diciembre de 2026: la revista Huellas de la Fiscalía (PDF oficial, págs. 24 a 27), la foto de la captura de la Policía de Antioquia, la prensa de 2013 como evidencia citada (Semana, AP, RCN, El País, El Colombiano, El Nuevo Siglo) y fotos de los lugares en Wikimedia Commons. No se encontró en línea ningún video ni audio del caso. Falta descargarlo al PC (05_Evidencias, con créditos): ese día la terminal del PC no estaba conectada."
+   "nota": "Material real reunido el 4 de diciembre de 2026 en el PC (09_Viuda_Negra_Antioquia/05_Evidencias, con créditos, LEEME y md5): la revista Huellas n.º 78 de la Fiscalía completa (copia del Internet Archive, porque el enlace de la Fiscalía ya da 404) y las cuatro páginas del artículo a 300 ppp; la foto de la captura publicada por la Fiscalía en esa revista (ella sin difuminar, las agentes de la Sijín difuminadas); y 12 fotos de lugares con licencia libre de Wikimedia Commons (Ebéjico, Rionegro, Aranjuez, Jericó y un acto en Dabeiba). No existe en línea ningún video ni audio del caso. Faltan las páginas de prensa como evidencia citada y fotos de Dabeiba (el pueblo), Manrique, San Martín de Loba y El Pedregal: se buscan con la lista de cobertura del guion aprobado."
   },
   "4": {
    "estado": "hecho",
@@ -38,7 +38,7 @@
    "estado": "en_curso",
    "plan": "2026-12-21",
    "real": null,
-   "nota": "Guion v1 enviado al creador para aprobación el 4 de diciembre de 2026: unos 10 a 11 minutos (1.314 palabras de la voz), con pantalla por bloque y fichas. No hay audio real del caso en línea, y la meta de 15 minutos no se alcanza sin relleno."
+   "nota": "Guion v1 enviado al creador para aprobación el 4 de diciembre de 2026 y corregido ese mismo día con el artículo completo de la Fiscalía: las cuatro coincidencias exactas (entre ellas, que las familias no fueron a los funerales), la versión de «dos hombres» que ella dio en los dos primeros casos, el plan del tercer seguro (el anciano de Jericó, el libreto y el falso padrastro) y el tono amenazante de su frase al ir a la cárcel. Unos 11 minutos de voz, sin audio real del caso; la meta de 15 minutos no se alcanza sin relleno."
   },
   "6": {
    "estado": "en_curso",
@@ -153,6 +153,10 @@
   {
    "fecha": "2026-12-04",
    "texto": "Investigación y verificación del video 9 terminadas en su documento; guion v1 enviado al creador para aprobación. Material real identificado: falta descargarlo al PC."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "Material real del video 9 descargado al PC (revista de la Fiscalía, foto de la captura y lugares); guion v1 corregido con el artículo completo de la Fiscalía."
   }
  ],
  "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
