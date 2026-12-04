@@ -1,122 +1,159 @@
 {
-  "id": "009-viuda-negra-antioquia",
-  "numero": 9,
-  "caso": "Esneda Ruiz Cataño, «La Viuda Negra» o «La Depredadora» (Antioquia, 2001-2010)",
-  "titulo_trabajo": "La viuda de los tres esposos",
-  "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
-  "angulo": "Expediente de un solo caso, contado desde la investigación: tres esposos muertos en nueve años, los seguros de vida que la delataron y los dos años que la Policía tardó en encontrarla.",
-  "duracion_objetivo_min": 15,
-  "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
-  "demanda": "Pendiente de medir.",
-  "fecha_publicacion_plan": "2026-12-27",
-  "pasos": {
-    "1": {
-      "estado": "hecho",
-      "plan": "2026-12-17",
-      "real": "2026-12-02",
-      "nota": "Tema escogido por el creador el 2 de diciembre de 2026: «la viuda de los tres esposos», Esneda Ruiz Cataño («La Viuda Negra» o «La Depredadora»), Antioquia. Título de trabajo provisional."
-    },
-    "2": {
-      "estado": "pendiente",
-      "plan": "2026-12-18",
-      "real": null,
-      "nota": ""
-    },
-    "3": {
-      "estado": "pendiente",
-      "plan": "2026-12-19",
-      "real": null,
-      "nota": ""
-    },
-    "4": {
-      "estado": "pendiente",
-      "plan": "2026-12-20",
-      "real": null,
-      "nota": ""
-    },
-    "5": {
-      "estado": "pendiente",
-      "plan": "2026-12-21",
-      "real": null,
-      "nota": ""
-    },
-    "6": {
-      "estado": "en_curso",
-      "plan": "2026-12-22",
-      "real": null,
-      "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «La Viuda Negra de Antioquia: los seguros de vida que la delataron», «Tres esposos en nueve años: el caso de la Viuda Negra de Antioquia» y «Esneda Ruiz Cataño: cómo la investigación llegó a la Viuda Negra». El título 1 depende de confirmar en la investigación el papel de los seguros de vida. Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
-    },
-    "7": {
-      "estado": "pendiente",
-      "plan": "2026-12-23",
-      "real": null,
-      "nota": ""
-    },
-    "8": {
-      "estado": "pendiente",
-      "plan": "2026-12-24",
-      "real": null,
-      "nota": ""
-    },
-    "9": {
-      "estado": "pendiente",
-      "plan": "2026-12-25",
-      "real": null,
-      "nota": ""
-    },
-    "10": {
-      "estado": "pendiente",
-      "plan": "2026-12-26",
-      "real": null,
-      "nota": ""
-    },
-    "11": {
-      "estado": "pendiente",
-      "plan": "2026-12-26",
-      "real": null,
-      "nota": ""
-    },
-    "12": {
-      "estado": "pendiente",
-      "plan": "2026-12-27",
-      "real": null,
-      "nota": ""
-    },
-    "13": {
-      "estado": "pendiente",
-      "plan": "2027-01-03",
-      "real": null,
-      "nota": ""
-    }
+ "id": "009-viuda-negra-antioquia",
+ "numero": 9,
+ "caso": "Esneda Ruiz Cataño, «La Viuda Negra» o «La Depredadora» (Antioquia, 2001-2010)",
+ "titulo_trabajo": "La viuda de los tres esposos",
+ "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+ "angulo": "Expediente de un solo caso, contado desde la investigación: tres esposos muertos en nueve años, los seguros de vida que la delataron y los dos años que la Policía tardó en encontrarla.",
+ "duracion_objetivo_min": 15,
+ "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+ "demanda": "Pendiente de medir.",
+ "fecha_publicacion_plan": "2026-12-27",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2026-12-17",
+   "real": "2026-12-02",
+   "nota": "Tema escogido por el creador el 2 de diciembre de 2026: «la viuda de los tres esposos», Esneda Ruiz Cataño («La Viuda Negra» o «La Depredadora»), Antioquia. Título de trabajo provisional."
   },
-  "fuentes": [
-    {
-      "titulo": "Semana: «Así cayó la viuda asesina de Antioquia»",
-      "url": "https://www.semana.com/nacion/articulo/asi-cayo-viuda-asesina-antioquia/331195-3",
-      "nota": "Punto de partida, sin verificar: tres esposos entre 2001 y 2010, seguros de vida y dos años de búsqueda."
-    },
-    {
-      "titulo": "El Tiempo: «La historia de las únicas mujeres asesinas seriales en Colombia»",
-      "url": "https://www.eltiempo.com/justicia/delitos/colombia-historia-de-tres-mujeres-asesinas-en-serie-583670",
-      "nota": "Punto de partida, sin verificar: condena de 25 años por preacuerdos."
-    },
-    {
-      "titulo": "El Diario NY: «La Depredadora asesinó a tres esposos en Colombia»",
-      "url": "https://eldiariony.com/2013/01/30/la-depredadora-asesino-a-tres-esposos-en-colombia/",
-      "nota": "Captura anunciada el 30 de enero de 2013; montos de los seguros. Falta el boletín oficial de la Policía o la Fiscalía."
-    }
-  ],
-  "enlaces": {},
-  "metricas": null,
-  "bitacora": [
-    {
-      "fecha": "2026-12-02",
-      "texto": "El creador escoge para el video 9 el caso de «la viuda de los tres esposos»: Esneda Ruiz Cataño, Antioquia."
-    },
-    {
-      "fecha": "2026-12-04",
-      "texto": "El creador aprueba los tres títulos de la prueba A/B del video 9."
-    }
-  ],
-  "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
+  "2": {
+   "estado": "hecho",
+   "plan": "2026-12-18",
+   "real": "2026-12-04",
+   "nota": "Investigación terminada el 4 de diciembre de 2026 en el documento del caso: cronología verificada de 2001 a 2013 (16 hechos, cada uno con su fuente), cómo la Sijín unió los tres casos, las pólizas, las dos sentencias por preacuerdo y las fichas. Fuente oficial: la revista Huellas n.º 78 de la Fiscalía (agosto de 2013); prensa de la captura (enero de 2013) y de las sentencias (junio de 2013). La alerta salió de la aseguradora del tercer seguro, que no pagó: el título 1 queda confirmado."
+  },
+  "3": {
+   "estado": "en_curso",
+   "plan": "2026-12-19",
+   "real": null,
+   "nota": "Material real buscado el 4 de diciembre de 2026: la revista Huellas de la Fiscalía (PDF oficial, págs. 24 a 27), la foto de la captura de la Policía de Antioquia, la prensa de 2013 como evidencia citada (Semana, AP, RCN, El País, El Colombiano, El Nuevo Siglo) y fotos de los lugares en Wikimedia Commons. No se encontró en línea ningún video ni audio del caso. Falta descargarlo al PC (05_Evidencias, con créditos): ese día la terminal del PC no estaba conectada."
+  },
+  "4": {
+   "estado": "hecho",
+   "plan": "2026-12-20",
+   "real": "2026-12-04",
+   "nota": "Verificación terminada el 4 de diciembre de 2026: cada dato del guion v1 tiene su fuente abierta y revisada en el documento del caso, con sus fichas (CONFIRMADO, EN DEBATE y ¿PURA CARRETA?). Hallazgos: las condenas conocidas son dos, de 16 años y de 9 años y 2 meses (los «25 años» de la prensa son la suma); el tercer seguro nunca se pagó (la cifra de 150 millones es falsa); el tercer caso fue en 2010, no en 2006. Sin dato público, y el guion no lo afirma: la fecha de la primera sentencia, el desenlace del caso de 2001 y su situación en 2026."
+  },
+  "5": {
+   "estado": "en_curso",
+   "plan": "2026-12-21",
+   "real": null,
+   "nota": "Guion v1 enviado al creador para aprobación el 4 de diciembre de 2026: unos 10 a 11 minutos (1.314 palabras de la voz), con pantalla por bloque y fichas. No hay audio real del caso en línea, y la meta de 15 minutos no se alcanza sin relleno."
+  },
+  "6": {
+   "estado": "en_curso",
+   "plan": "2026-12-22",
+   "real": null,
+   "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «La Viuda Negra de Antioquia: los seguros de vida que la delataron», «Tres esposos en nueve años: el caso de la Viuda Negra de Antioquia» y «Esneda Ruiz Cataño: cómo la investigación llegó a la Viuda Negra». El título 1 depende de confirmar en la investigación el papel de los seguros de vida. Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
+  },
+  "7": {
+   "estado": "pendiente",
+   "plan": "2026-12-23",
+   "real": null,
+   "nota": ""
+  },
+  "8": {
+   "estado": "pendiente",
+   "plan": "2026-12-24",
+   "real": null,
+   "nota": ""
+  },
+  "9": {
+   "estado": "pendiente",
+   "plan": "2026-12-25",
+   "real": null,
+   "nota": ""
+  },
+  "10": {
+   "estado": "pendiente",
+   "plan": "2026-12-26",
+   "real": null,
+   "nota": ""
+  },
+  "11": {
+   "estado": "pendiente",
+   "plan": "2026-12-26",
+   "real": null,
+   "nota": ""
+  },
+  "12": {
+   "estado": "pendiente",
+   "plan": "2026-12-27",
+   "real": null,
+   "nota": ""
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2027-01-03",
+   "real": null,
+   "nota": ""
+  }
+ },
+ "fuentes": [
+  {
+   "titulo": "Fiscalía, revista Huellas n.º 78 (agosto de 2013): «La viuda negra», págs. 24 a 27",
+   "url": "https://www.fiscalia.gov.co/colombia/wp-content/uploads/H78Final1.pdf",
+   "nota": "Leída. Fuente oficial: la alerta de la aseguradora, los expedientes, las coincidencias, la captura y la primera condena."
+  },
+  {
+   "titulo": "Semana (29 de enero de 2013): «Así cayó la viuda asesina de Antioquia»",
+   "url": "https://www.semana.com/nacion/articulo/asi-cayo-viuda-asesina-antioquia/331195-3",
+   "nota": "Leída. La captura; el episodio del billar y la carta del tercer caso (solo esta fuente). Foto: cortesía de la Policía de Antioquia."
+  },
+  {
+   "titulo": "AP en El Diario NY (30 de enero de 2013): «La Depredadora asesinó a tres esposos en Colombia»",
+   "url": "https://eldiariony.com/2013/01/30/la-depredadora-asesino-a-tres-esposos-en-colombia/",
+   "nota": "Leída. La captura del 29 de enero, la detención preventiva y las declaraciones del subcomandante de la Policía de Antioquia."
+  },
+  {
+   "titulo": "RCN Radio: «Capturada mujer acusada de asesinar a sus esposos para cobrar millonarios seguros de vida»",
+   "url": "https://noticias.rcnradio.com/colombia/capturada-mujer-acusada-de-asesinar-sus-esposos-para-cobrar-millonarios-seguros-de-vida",
+   "nota": "Leída. Captura en Ebéjico por la Policía de Antioquia."
+  },
+  {
+   "titulo": "El País de Cali (30 de enero de 2013)",
+   "url": "https://www.elpais.com.co/judicial/mujer-habria-matado-a-sus-tres-esposos-para-cobrar-seguros-de-vida.html",
+   "nota": "Leída. Medida de aseguramiento de un juez penal municipal de Medellín."
+  },
+  {
+   "titulo": "El Colombiano (11 de junio de 2013): «Condenan por segunda vez a homicida que reclamaba seguros de vida»",
+   "url": "https://www.elcolombiano.com/historico/condenan_por_segunda_vez_a_homicida_que_reclamaba_seguros_de_vida-DBEC_246225",
+   "nota": "Leída. Segunda sentencia (9 años y 2 meses), el beneficiario que prestó su nombre y la fecha del tercer caso (2010)."
+  },
+  {
+   "titulo": "El Nuevo Siglo (11 de junio de 2013): «Condenada mujer por seguros de vida»",
+   "url": "https://www.elnuevosiglo.com.co/condenada-mujer-por-seguros-de-vida",
+   "nota": "Leída. Confirma las dos penas y las fechas."
+  },
+  {
+   "titulo": "El Tiempo (26 de abril de 2021): «La historia de las únicas mujeres asesinas seriales en Colombia»",
+   "url": "https://www.eltiempo.com/justicia/delitos/colombia-historia-de-tres-mujeres-asesinas-en-serie-583670",
+   "nota": "Leída. Solo para contrastar: «25 años» (la suma de las dos penas) y errores de fecha y de montos."
+  },
+  {
+   "titulo": "Infobae (16 de julio de 2023)",
+   "url": "https://www.infobae.com/colombia/2023/07/16/estas-mujeres-son-las-homicidas-seriales-mas-temidas-en-la-historia-de-colombia/",
+   "nota": "Leída. Última mención pública de su reclusión en El Pedregal; repite la cifra errada de 82.725 dólares."
+  }
+ ],
+ "enlaces": {
+  "documento": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp",
+  "guion": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp#m0n3ge4vcrw.17972"
+ },
+ "metricas": null,
+ "bitacora": [
+  {
+   "fecha": "2026-12-02",
+   "texto": "El creador escoge para el video 9 el caso de «la viuda de los tres esposos»: Esneda Ruiz Cataño, Antioquia."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "El creador aprueba los tres títulos de la prueba A/B del video 9."
+  },
+  {
+   "fecha": "2026-12-04",
+   "texto": "Investigación y verificación del video 9 terminadas en su documento; guion v1 enviado al creador para aprobación. Material real identificado: falta descargarlo al PC."
+  }
+ ],
+ "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
 }
