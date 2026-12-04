@@ -1,0 +1,102 @@
+{
+ "id": "014-casos-sin-resolver-latam",
+ "numero": 14,
+ "caso": "Los 25 casos sin resolver más famosos de Latinoamérica (lista larga)",
+ "titulo_trabajo": "Los 25 casos sin resolver más famosos de Latinoamérica",
+ "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+ "angulo": "Veinticinco casos de Latinoamérica que siguen sin resolver, contados desde la investigación: qué se sabe, qué se probó y qué sigue abierto en cada uno. La lista se arma en la investigación, con casos que el público ya reconoce al comienzo y los menos conocidos al final.",
+ "duracion_objetivo_min": 28,
+ "formato": "Lista larga: 25 casos en 25 a 30 minutos, alrededor de un minuto por caso, con capítulos con el nombre de cada caso y miniatura tipo catálogo con 8 a 10 casos reconocibles, en el mismo orden del video (fórmula del video de los 30 misterios de El Testigo, que tuvo 91 veces sus vistas habituales). El gancho mantiene la estructura obligatoria del canal: cualquier cambio, como arrancar sin introducción, lo decide el creador. Material real primero; archivo solo donde no exista.",
+ "demanda": "Pendiente de medir (los créditos de vidIQ se renuevan el 26 de diciembre de 2026).",
+ "fecha_publicacion_plan": "2027-01-14",
+ "fuentes": [
+  {
+   "titulo": "El Testigo: «Los 30 misterios sin resolver más grandes de la historia»",
+   "url": "https://www.youtube.com/watch?v=06_F3yBzVD4",
+   "nota": "Referencia de formato, no de contenido."
+  }
+ ],
+ "enlaces": {},
+ "metricas": null,
+ "contexto": "Decimocuarto video, jueves 14 de enero de 2027. La investigación empieza el 22 de diciembre de 2026, antes de los 10 días mínimos, porque son 25 casos. En casos sin condena nadie se nombra culpable: «señalado», «procesado» o «presunto responsable». Casos con víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrieron.",
+ "pasos": {
+  "1": {
+   "estado": "hecho",
+   "plan": "2026-12-22",
+   "real": "2026-12-03",
+   "nota": "Tema aprobado por el creador el 3 de diciembre de 2026 (10:46 p. m.), en lugar del robo del Louvre: lista larga de 25 casos sin resolver de Latinoamérica, a partir del análisis del video de los 30 misterios de El Testigo."
+  },
+  "2": {
+   "estado": "pendiente",
+   "plan": "2026-12-27",
+   "real": null,
+   "nota": ""
+  },
+  "3": {
+   "estado": "pendiente",
+   "plan": "2026-12-31",
+   "real": null,
+   "nota": ""
+  },
+  "4": {
+   "estado": "pendiente",
+   "plan": "2027-01-03",
+   "real": null,
+   "nota": ""
+  },
+  "5": {
+   "estado": "pendiente",
+   "plan": "2027-01-06",
+   "real": null,
+   "nota": ""
+  },
+  "6": {
+   "estado": "pendiente",
+   "plan": "2027-01-07",
+   "real": null,
+   "nota": ""
+  },
+  "7": {
+   "estado": "pendiente",
+   "plan": "2027-01-09",
+   "real": null,
+   "nota": ""
+  },
+  "8": {
+   "estado": "pendiente",
+   "plan": "2027-01-10",
+   "real": null,
+   "nota": ""
+  },
+  "9": {
+   "estado": "pendiente",
+   "plan": "2027-01-11",
+   "real": null,
+   "nota": ""
+  },
+  "10": {
+   "estado": "pendiente",
+   "plan": "2027-01-13",
+   "real": null,
+   "nota": ""
+  },
+  "11": {
+   "estado": "pendiente",
+   "plan": "2027-01-14",
+   "real": null,
+   "nota": ""
+  },
+  "12": {
+   "estado": "pendiente",
+   "plan": "2027-01-14",
+   "real": null,
+   "nota": ""
+  },
+  "13": {
+   "estado": "pendiente",
+   "plan": "2027-01-21",
+   "real": null,
+   "nota": ""
+  }
+ }
+}
