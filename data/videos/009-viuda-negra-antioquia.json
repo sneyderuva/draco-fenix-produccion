@@ -41,10 +41,10 @@
       "nota": "Guion v1 aprobado por el creador el 4 de diciembre de 2026, 10:05 p. m. («Continúa full»). Antes de grabar, la segunda verificación corrigió: el argumento del «futuro de las pequeñas» era del primer compañero (en el caso de Valencia la voz dice que en su oficio podía tener un accidente); se quitó «domingo» del 17 de septiembre y quedó «de 2023» en el cierre; la cita de AP quedó fiel al cable; se añadieron tres detalles de Semana, y el artículo 104 del Código Penal se verificó en la Secretaría del Senado. Los investigadores se nombran solo por su cargo. Texto grabado: en el documento del caso y en 02_Guion del PC."
     },
     "6": {
-      "estado": "en_curso",
+      "estado": "espera",
       "plan": "2026-12-22",
       "real": null,
-      "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «La Viuda Negra de Antioquia: los seguros de vida que la delataron», «Tres esposos en nueve años: el caso de la Viuda Negra de Antioquia» y «Esneda Ruiz Cataño: cómo la investigación llegó a la Viuda Negra». El título 1 depende de confirmar en la investigación el papel de los seguros de vida. Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
+      "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «La Viuda Negra de Antioquia: los seguros de vida que la delataron», «Tres esposos en nueve años: el caso de la Viuda Negra de Antioquia» y «Esneda Ruiz Cataño: cómo la investigación llegó a la Viuda Negra». La investigación confirmó el papel de los seguros (título 1). Del título 2, el creador decide si «tres esposos» se mantiene: la Fiscalía habla de compañeros sentimentales y las condenas conocidas son dos. Tres miniaturas propuestas el 4 de diciembre con la foto de la captura y el documento de la Fiscalía (tipografía Stardos Stencil): A «La delató un seguro» (VHS), B «3 muertes iguales» (fotocopia y círculo a color) y C «¿Quién cobraba?» (blanco y negro). En 08_Miniatura. Esperan la aprobación del creador y la calificación de vidIQ (créditos desde el 26 de diciembre)."
     },
     "7": {
       "estado": "hecho",
@@ -65,16 +65,16 @@
       "nota": "Limpieza terminada el 4 de diciembre de 2026: voz a −18 LUFS (48 kHz, filtro de graves a 70 Hz), una pista por sección y una vista previa completa en 03_Voz/limpia."
     },
     "10": {
+      "estado": "hecho",
+      "plan": "2026-12-26",
+      "real": "2026-12-05",
+      "nota": "Corte v1 terminado el 4 de diciembre de 2026 (11:55 p. m.), renderizado directamente en 4K (3840 × 2160, 30 fps): 11:22, 116 planos, sonido a −14,1 LUFS y −2,0 dBTP, subtítulos en español (SRT, 172 líneas). Material real: 80,1 % de los segundos (547 de 683: documentos 451 y fotos 96) y 79 de 86 frases; sin material de archivo; los primeros 30 s llevan 20 s de material real. No existe video ni audio público del caso. Difuminadas las personas ajenas al caso (agentes de la Sijín en las dos fotos de la captura y transeúntes). Máster de 602 MB en 07_Exportados y en YOUTUBE/TERMINADOS (md5 e787ef72…), planos y proyecto de Filmora (viuda_negra_antioquia_v1.wfp) en 06_Edicion_Filmora. Falta la revisión del creador."
+    },
+    "11": {
       "estado": "en_curso",
       "plan": "2026-12-26",
       "real": null,
-      "nota": "Corte v1 en render desde el 4 de diciembre de 2026, 11:05 p. m., directamente en 4K: 116 planos, 11:22. Sonido listo a −14,1 LUFS y −2,0 dBTP."
-    },
-    "11": {
-      "estado": "pendiente",
-      "plan": "2026-12-26",
-      "real": null,
-      "nota": ""
+      "nota": "Borradores del 4 de diciembre de 2026 en 09_Publicacion: descripción con capítulos, fuentes, aviso y créditos; etiquetas y comentario fijado. Esperan la aprobación del creador. La carga a YouTube necesita que el creador escoja el archivo en el PC."
     },
     "12": {
       "estado": "pendiente",
@@ -161,6 +161,10 @@
     {
       "fecha": "2026-12-04",
       "texto": "Guion v1 aprobado («Continúa full»), voz grabada y limpia, insumos listos y corte v1 en render."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Corte v1 del video 9 en 4K entregado al PC; miniaturas y textos de publicación en borrador."
     }
   ],
   "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
