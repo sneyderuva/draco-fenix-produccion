@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-27",
       "real": null,
-      "nota": "Piezas listas el 5 de diciembre de 2026, todas en borrador: cuatro cortes verticales 9:16 con el estilo aprobado y la marca de agua @Draco-fenix (S01 «La delató una aseguradora», 53 s; S02 «La copa de aguardiente», 51 s; S03 «Yo salgo de esta», 47 s; S04 «¿150 millones? Pura carreta», 33 s), carrusel de Instagram de 7 láminas (cinco pruebas con sus fichas y la miniatura A al final) y dos historias («hoy, 6:00 p. m.» y «ya en YouTube»). Solo material real, agentes difuminadas. En 10_Shorts_y_Reels y YOUTUBE/VERTICALES con sus textos; el enlace se pone al subir el video largo. Faltan la aprobación del creador y la programación."
+      "nota": "Programado todo el 5 de diciembre de 2026 (9:30 a 11:10 a. m.), tras el «cerremos video 9» del creador, con las fechas propuestas. Cuatro cortes verticales a la misma hora en YouTube Shorts, TikTok (TikTok Studio: público, con comentarios y etiqueta de IA) y reels de Facebook e Instagram (Business Suite): S01 «La delató una aseguradora» el martes 29 de diciembre, 7:00 p. m. (Short 8J6XUitTKrA); S02 «La copa de aguardiente» el miércoles 30, 7:00 p. m. (WPlxn5HAj3c); S03 «Yo salgo de esta» el viernes 1 de enero de 2027, 7:00 p. m. (r_4j6kfqCbM); S04 «¿150 millones? Pura carreta» el sábado 2 de enero, 12:00 p. m. (jpdVC2ImzNc). Los cuatro Shorts sin avisos en Studio, con IA declarada y el enlace del video largo en la descripción. Los ocho reels quedaron con su texto en la lista de programados (ninguno como «Your reel»). Carrusel de Instagram de 7 láminas: domingo 27 de diciembre, 6:30 p. m. Historias de Instagram: «hoy» a las 12:00 p. m. y «ya en YouTube» a las 8:00 p. m. del domingo 27. Nada de este video en vidIQ. Los archivos se cargaron desde la nube con SHA-256 comprobado contra YOUTUBE/VERTICALES. Falta para el 27 de diciembre, con el video ya público: fijar el comentario (texto en borrador, pendiente de aprobación) y poner el «Video relacionado» en los cuatro Shorts."
     },
     "13": {
       "estado": "pendiente",
@@ -139,7 +139,11 @@
   "enlaces": {
     "documento": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp",
     "guion": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp#m0n3ge4vcrw.17972",
-    "youtube": "https://youtu.be/bBcpmHYXQig"
+    "youtube": "https://youtu.be/bBcpmHYXQig",
+    "short_s01": "https://youtube.com/shorts/8J6XUitTKrA",
+    "short_s02": "https://youtube.com/shorts/WPlxn5HAj3c",
+    "short_s03": "https://youtube.com/shorts/r_4j6kfqCbM",
+    "short_s04": "https://youtube.com/shorts/jpdVC2ImzNc"
   },
   "metricas": null,
   "bitacora": [
@@ -178,6 +182,10 @@
     {
       "fecha": "2026-12-05",
       "texto": "Video 9 subido y programado para el domingo 27 de diciembre, 6:00 p. m."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Video 9: cortes, reels, carrusel e historias programados en YouTube, TikTok, Facebook e Instagram (29 de diciembre a 2 de enero; carrusel e historias el 27)."
     }
   ],
   "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
