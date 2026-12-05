@@ -86,14 +86,17 @@
    "estado": "pendiente",
    "plan": "2026-12-31",
    "real": null,
-   "nota": "Tarea programada para el jueves 31 de diciembre de 2026 a las 10:00 a. m.: resultados de la primera semana del video y de sus cortes en cada red, con tres lecciones para los siguientes videos."
+   "nota": "Lo hace la tarea única «Draco Fénix · Análisis del canal» (martes y sábados, 2:33 p. m.): registra las primeras 48 horas, cierra este paso en la primera corrida con 7 días cumplidos desde el estreno (cifras de la primera semana, comparación con los dos videos anteriores y tres lecciones) y vuelve al día 28."
   }
  },
  "fuentes": [],
  "enlaces": {
   "documento": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW",
   "guion": "https://claude.ai/artifact/6Wqqk5rJn22agdAbHEaBQW#66ca4ad8-748f",
-  "youtube": "https://youtu.be/ohLPVGaH49o"
+  "youtube": "https://youtu.be/ohLPVGaH49o",
+  "short_s01": "https://youtube.com/shorts/4aXSMJIhCFc",
+  "short_s02": "https://youtube.com/shorts/eNAMhfFAJM4",
+  "short_s03": "https://youtube.com/shorts/G4uEwKgqnd8"
  },
  "metricas": null,
  "bitacora": [

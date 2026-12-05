@@ -86,7 +86,7 @@
       "estado": "pendiente",
       "plan": "2026-12-27",
       "real": null,
-      "nota": "Programado para el domingo 27 de diciembre de 2026 a las 10:00 a. m. (tarea programada): resultados de la primera semana del video, de la prueba A/B y de los cortes en cada red, comparados con los videos 5 y 6, con tres lecciones para los siguientes videos."
+      "nota": "Lo hace la tarea única «Draco Fénix · Análisis del canal» (martes y sábados, 2:33 p. m.): registra las primeras 48 horas, cierra este paso en la primera corrida con 7 días cumplidos desde el estreno (cifras de la primera semana, comparación con los dos videos anteriores y tres lecciones) y vuelve al día 28."
     }
   },
   "fuentes": [
@@ -109,7 +109,12 @@
   "enlaces": {
     "documento": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL",
     "guion": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL#ce0a4ae9-bf34",
-    "cobertura_material_real": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL#7a43b666-b07a"
+    "cobertura_material_real": "https://claude.ai/artifact/Jk2z4VwEVCHyviwhxwHTjL#7a43b666-b07a",
+    "youtube": "https://youtu.be/x88lGUL9eOI",
+    "short_s01": "https://youtube.com/shorts/EiHGb_8dws0",
+    "short_s02": "https://youtube.com/shorts/GV7be-IgmHM",
+    "short_s03": "https://youtube.com/shorts/yJYiLxIQ1HA",
+    "short_s04": "https://youtube.com/shorts/Ddj7QURBocA"
   },
   "metricas": null,
   "bitacora": [

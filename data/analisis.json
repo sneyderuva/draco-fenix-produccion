@@ -1,0 +1,48 @@
+{
+  "tarea": {
+    "nombre": "Draco Fénix · Análisis del canal",
+    "frecuencia": "Martes y sábados, 2:33 p. m. (Bogotá)",
+    "desde": "2026-12-05",
+    "metodo": "Sección «Análisis del canal (una sola tarea programada)» de CLAUDE.md",
+    "reemplaza": "Las nueve tareas de análisis por video (videos 1 a 9), eliminadas el 5 de diciembre de 2026 por pedido del creador."
+  },
+  "puntos_de_control": {
+    "48h": "Primera corrida después del estreno.",
+    "semana_1": "Primera corrida con 7 días cumplidos; se mide el rango de los primeros 7 días y cierra el paso 13 del video.",
+    "dia_28": "Primera corrida con 28 días cumplidos."
+  },
+  "revisiones": [
+    {
+      "fecha": "2026-12-05",
+      "tipo": "Línea de base: revisión manual del cierre del video 9, antes de la primera corrida de la tarea.",
+      "canal": {
+        "videos_largos_publicos": 2,
+        "videos_largos_programados": 7,
+        "avisos_youtube_studio": 0
+      },
+      "videos": [
+        { "id": "001-pozzetto", "publicado_el": "2026-12-04", "vistas": 53 },
+        { "id": "002-top7-colombia", "publicado_el": "2026-11-29", "vistas": 45 }
+      ],
+      "redes": {
+        "tiktok": { "seguidores": 11 },
+        "instagram": { "seguidores": 5 },
+        "facebook": { "seguidores": 0 }
+      },
+      "programado": {
+        "cortes_por_red": 28,
+        "carruseles": 7,
+        "historias": 14,
+        "ventana": "Del 5 de diciembre de 2026 al 2 de enero de 2027"
+      },
+      "hallazgos": [],
+      "acciones": [],
+      "alertas": [
+        "La fila «Failed to publish» de Business Suite (reel de Facebook del video 2, 1 de diciembre) es un registro viejo: el reel sí salió. No se pulsa «Publish now»."
+      ],
+      "sin_leer": [
+        "Analytics detallado de YouTube (impresiones, CTR, retención y fuentes de tráfico): queda para la primera corrida de la tarea."
+      ]
+    }
+  ]
+}
