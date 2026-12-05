@@ -29,16 +29,16 @@
    "nota": "Tres entregas en el PC (10_Top7_Lista_Clinton/05_Evidencias, 312 archivos verificados con md5): 20 videos (11 oficiales de Presidencia, Fiscalía, Fuerzas Militares, MinDefensa y la Fiscalía federal de Brooklyn, y 9 fragmentos de 8 medios), 41 fotos (personas del conteo, cárceles, cortes, lugares y el afiche del FBI de Montoya), 20 documentos oficiales en PDF (con las cuatro páginas del Departamento de Justicia que guardó el creador), los comunicados de las condenas con el párrafo de cada cifra del guion (entre ellos, el del Departamento de Justicia en español sobre la extradición de Montoya), la página de la Casa Blanca de 1995, fichas de la OFAC y de prisiones, y prensa. La voz de Clinton entra con la retransmisión de C-SPAN. Por pedido del creador del 5 de diciembre (2:07 p. m.), todo fragmento de medios lleva el filtro de prensa: ese día se enviaron la hoja «antes y después» de los ocho medios y una prueba con audio. Audio real ya ubicado, con su tiempo en cada archivo: Clinton, Santos («ha caído el último de los grandes capos»), Duque («solamente comparable con la caída de Pablo Escobar»), el fiscal federal y el jefe de HSI en la rueda de prensa de Brooklyn, el embajador McKinley y Gilberto Rodríguez Orejuela en W Radio. Faltan: dos enlaces de medios sin bajar (captura de «Don Diego», AP Archive de 2007, y operativo de la extradición de «Otoniel», Noticias Caracol), la grabación original de la ONU (se pide con formulario) video oficial de la captura de Montoya y del puesto 6, y las fotos oficiales de la llegada de Mancuso (Migración Colombia y Policía, en X). Con el guion aprobado sigue la lista de cobertura, frase por frase."
   },
   "4": {
-   "estado": "espera",
+   "estado": "hecho",
    "plan": "2026-12-24",
-   "real": null,
-   "nota": "Verificación hecha contra fuentes primarias: lista vigente del Tesoro (descargada el 5 de diciembre), archivo de cambios de la OFAC, comunicados del Tesoro y del Departamento de Justicia y localizador de prisiones. El creador aprueba el orden del conteo (criterio: lo probado ante un juez) y las fichas CONFIRMADO, EN DEBATE y ¿PURA CARRETA? del documento."
+   "real": "2026-12-05",
+   "nota": "Verificación hecha contra fuentes primarias: lista vigente del Tesoro (descargada el 5 de diciembre), archivo de cambios de la OFAC, comunicados del Tesoro y del Departamento de Justicia y localizador de prisiones. El creador aprobó el orden del conteo (criterio: lo probado ante un juez) y las fichas con el guion, el 5 de diciembre de 2026 a las 2:55 p. m. La frase de Gilberto Rodríguez Orejuela sobre la lista (W Radio, 2004) quedó verificada contra el archivo de cambios de la OFAC: ficha «¿PURA CARRETA?», a medias."
   },
   "5": {
-   "estado": "espera",
+   "estado": "hecho",
    "plan": "2026-12-25",
-   "real": null,
-   "nota": "Guion v1 listo para aprobación en el documento: 2.048 palabras en diez secciones, unos 15 minutos con cortinillas y cerca de 12.100 créditos de voz. El creador aprueba el texto, la frase «esto no es un top de fama: es un conteo de expedientes» y si entra la línea de contexto sobre las designaciones de 2025. Propuestas nuevas del 5 de diciembre, con audio real ya ubicado (sección «Audio real ya ubicado» del documento): en el puesto 1, la voz de Gilberto Rodríguez Orejuela diciendo en 2004 que de la lista no había salido nadie, con su ficha de verificación; en el puesto 3, la advertencia del jefe de HSI en Nueva York como puente con el puesto 7."
+   "real": "2026-12-05",
+   "nota": "Guion aprobado por el creador el 5 de diciembre de 2026, 2:55 p. m. («Guion aprobado, avanza full»): el texto v1 con las dos propuestas de ese día (en el puesto 1, la voz de Gilberto Rodríguez Orejuela en 2004 con su ficha «¿PURA CARRETA?»; en el puesto 3, la advertencia del jefe de HSI en Nueva York como puente con el puesto 7) y seis entradas de audio real (Clinton dos veces, Santos, Duque, el jefe de HSI y Gilberto: 41 segundos). Copia de voz: 2.116 palabras y 12.969 caracteres en diez secciones. La línea de contexto sobre las designaciones de 2025 quedó por fuera: no estaba en el texto aprobado. Texto grabado: en el documento del video y en 02_Guion del PC."
   },
   "6": {
    "estado": "en_curso",
@@ -53,16 +53,16 @@
    "nota": ""
   },
   "8": {
-   "estado": "pendiente",
+   "estado": "hecho",
    "plan": "2026-12-28",
-   "real": null,
-   "nota": ""
+   "real": "2026-12-05",
+   "nota": "Voz grabada el 5 de diciembre de 2026 en ElevenLabs (David, Eleven v4, ajustes del piloto): 10 secciones, una toma cada una (13 min 55 s; 12.969 créditos). Revisada palabra por palabra con dos transcriptores: solo difieren cifras que el transcriptor escribe en números, nombres propios y siglas (AUC, JEP, AK-47). Dos puntos quedan para confirmar de oído, porque los modelos dudan aunque la frase es la del guion: «El América de Cali» (sección 09; se grabó un parche de dos tomas, 280 créditos, que dio la misma duda, y quedó la toma original) y «Repasa el conteo» (sección 10). En 03_Voz del PC; parche y revisiones en 99_Archivo_de_trabajo/voz_partes."
   },
   "9": {
-   "estado": "pendiente",
+   "estado": "hecho",
    "plan": "2026-12-29",
-   "real": null,
-   "nota": ""
+   "real": "2026-12-05",
+   "nota": "Voz limpia el 5 de diciembre de 2026: 48 kHz, filtro de graves y −18 LUFS por sección (pico máximo −1,5 dBFS). Seis fragmentos de audio real (41,4 s) cortados de los originales del PC, a −20,5 LUFS y sin alterar (solo filtro de graves, nivel y rampa), verificados con dos transcriptores y puestos en su pausa: Clinton en el gancho y en el puesto 1, Santos en el puesto 4, Duque y el jefe de HSI en el puesto 3, y Gilberto Rodríguez Orejuela en el puesto 1. Total con audio real: 14 min 32 s. El subtítulo de Gilberto quedó como se oye: «Pero en la Lista Clinton, en sí, no han salido ni empresas ni personas». Línea de tiempo y subtítulos en 03_Voz/limpia del PC (20 archivos de audio verificados)."
   },
   "10": {
    "estado": "pendiente",
@@ -139,6 +139,7 @@
  "enlaces": {
   "documento": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP",
   "guion": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.31667",
+  "voz": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.71993",
   "enlaces_material": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.56891",
   "audio_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.65471",
   "filtro_de_prensa": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.62360"
@@ -176,6 +177,10 @@
   {
    "fecha": "2026-12-05",
    "texto": "Criterios aprobados por el creador tras el análisis del canal del 5 de diciembre de 2026 (sección «Lecciones del análisis» de CLAUDE.md): entrada del gancho más corta para llegar antes a «Soy Draco Fénix», duración de 12 a 15 minutos, miniatura y título pensados para videos sugeridos (meta: 4 % de CTR) y cada Short con un nombre conocido al inicio del corte y del título; el S01 sale en YouTube a las 7:00 a. m."
+  },
+  {
+   "fecha": "2026-12-05",
+   "texto": "Guion aprobado por el creador (2:55 p. m.: «Guion aprobado, avanza full»). Ese mismo día: copia de voz con seis entradas de audio real, voz grabada en ElevenLabs (10 secciones, 13 min 55 s, 12.969 créditos, más un parche de 280), revisión con dos transcriptores, limpieza a −18 LUFS y fragmentos de audio real cortados de los originales (41 s). El video queda en 14 min 32 s de voz y audio real, antes de cortinillas. Por orden del creador (2:51 p. m.) se vació la carpeta _to_delete del video 10 en el PC (41 archivos, 715 MB); las de los videos 3, 6, 8 y 9 siguen sin tocar."
   }
  ],
  "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
