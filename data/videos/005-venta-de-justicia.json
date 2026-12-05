@@ -80,7 +80,7 @@
       "estado": "hecho",
       "plan": "2026-12-13",
       "real": "2026-11-30",
-      "nota": "Cuatro cortes 9:16 aprobados por el creador y programados en YouTube, TikTok, Instagram y Facebook: S01 «Esa voz es real» el lunes 14 de diciembre, S03 «Condenados… y en su casa» el martes 15 y S02 «2.000 millones por una absolución» el miércoles 16, a las 7:00 p. m., y S04 «¿Qué vendían?» el viernes 18 a las 12:00 p. m. (YouTube D8WnX6rtseU, g2HAT_JZYhs, XSDxDK9Eodc e iwF3xwPb2T4). Carrusel de Instagram de 7 láminas (diseño «expediente», con pruebas reales de la Corte Suprema y la Fiscalía) aprobado y programado en Business Suite para el domingo 13 de diciembre a las 6:30 p. m., solo en Instagram y sin canción (desde el computador no se puede agregar); está en 10_Shorts_y_Reels/carrusel_instagram y en el lienzo «Carruseles de Instagram · Draco Fénix», página «Video 5». Desde el 13 de diciembre: «Video relacionado» de los cuatro Shorts y, si el creador quiere canción en el carrusel, agregarla desde la app del celular."
+      "nota": "Cuatro cortes 9:16 aprobados por el creador y programados en YouTube, TikTok, Instagram y Facebook: S01 «Esa voz es real» el lunes 14 de diciembre, S03 «Condenados… y en su casa» el martes 15 y S02 «2.000 millones por una absolución» el miércoles 16, a las 7:00 p. m., y S04 «¿Qué vendían?» el viernes 18 a las 12:00 p. m. (YouTube D8WnX6rtseU, g2HAT_JZYhs, XSDxDK9Eodc e iwF3xwPb2T4). Carrusel de Instagram de 7 láminas (diseño «expediente», con pruebas reales de la Corte Suprema y la Fiscalía) aprobado y programado en Business Suite para el domingo 13 de diciembre a las 6:30 p. m., solo en Instagram y sin canción (desde el computador no se puede agregar); está en 10_Shorts_y_Reels/carrusel_instagram y en el lienzo «Carruseles de Instagram · Draco Fénix», página «Video 5». Desde el 13 de diciembre: «Video relacionado» de los cuatro Shorts y, si el creador quiere canción en el carrusel, agregarla desde la app del celular. Prueba de hora aprobada por el creador el 5 de diciembre de 2026: en YouTube, el Short S01 pasó de las 7:00 p. m. a las 7:00 a. m. del lunes 14 de diciembre (verificado en YouTube Studio); el reel de Instagram y Facebook y el TikTok de ese corte siguen a su hora."
     },
     "13": {
       "estado": "pendiente",
@@ -336,6 +336,10 @@
     {
       "fecha": "2026-12-05",
       "texto": "Video 5: historias de Instagram «hoy, 6:00 p. m.» y «ya en YouTube» diseñadas (carruseles/historias/gen_historia_v345.py) y programadas en Business Suite, solo en @dracofenix_, para el domingo 13 de diciembre a las 12:00 p. m. y a las 8:00 p. m., por pedido del creador («programa historias en meta»). En 10_Shorts_y_Reels/historias_instagram, con md5 comprobado."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Prueba de hora de los Shorts (aprobada por el creador tras el análisis del canal): el Short S01 sale en YouTube a las 7:00 a. m. del lunes 14 de diciembre, en lugar de las 7:00 p. m.. Solo cambia YouTube; Instagram, Facebook y TikTok siguen igual. El análisis del canal compara sus vistas con las de los demás Shorts del video."
     }
   ],
   "contexto": "Quinto video. El expediente 1 tiene condena en firme; los expedientes 2 y 3 siguen en proceso: todas las personas son presuntas responsables, se dice «según la Fiscalía» y las caras van difuminadas. Material real: tres videos oficiales de la Fiscalía (uno con la interceptación telefónica), las dos sentencias de la Corte Suprema, boletines y comunicados oficiales, y prensa como evidencia citada. Antes de grabar la voz: oír la interceptación para ajustar los subtítulos y revisar en qué va cada proceso."

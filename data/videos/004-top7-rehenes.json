@@ -80,7 +80,7 @@
       "estado": "hecho",
       "plan": "2026-12-02",
       "real": "2026-11-30",
-      "nota": "Tres cortes programados a las 12:00 p. m. en YouTube, Instagram, Facebook y TikTok: lunes 14 (Cartagena, SxZMMxyHs2I), martes 15 (Palacio, 9DEcOsPhAX0) y miércoles 16 de diciembre (Diputados, GSfKp0p31GI). TikTok se programó directo en TikTok Studio, con la etiqueta de contenido generado por IA. Carrusel de Instagram programado para el jueves 10 a las 6:30 p. m. Falta solo el video relacionado de los Shorts (desde el 10 de diciembre)."
+      "nota": "Tres cortes programados a las 12:00 p. m. en YouTube, Instagram, Facebook y TikTok: lunes 14 (Cartagena, SxZMMxyHs2I), martes 15 (Palacio, 9DEcOsPhAX0) y miércoles 16 de diciembre (Diputados, GSfKp0p31GI). TikTok se programó directo en TikTok Studio, con la etiqueta de contenido generado por IA. Carrusel de Instagram programado para el jueves 10 a las 6:30 p. m. Falta solo el video relacionado de los Shorts (desde el 10 de diciembre). Prueba de hora aprobada por el creador el 5 de diciembre de 2026: en YouTube, el Short S01 pasó de las 12:00 p. m. a las 7:00 a. m. del lunes 14 de diciembre (verificado en YouTube Studio); el reel de Instagram y Facebook y el TikTok de ese corte siguen a su hora."
     },
     "13": {
       "estado": "pendiente",
@@ -471,6 +471,10 @@
     {
       "fecha": "2026-12-05",
       "texto": "Video 4: historias de Instagram «hoy, 6:00 p. m.» y «ya en YouTube» diseñadas (carruseles/historias/gen_historia_v345.py) y programadas en Business Suite, solo en @dracofenix_, para el jueves 10 de diciembre a las 12:00 p. m. y a las 8:00 p. m., por pedido del creador («programa historias en meta»). En 10_Shorts_y_Reels/historias_instagram, con md5 comprobado."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Prueba de hora de los Shorts (aprobada por el creador tras el análisis del canal): el Short S01 sale en YouTube a las 7:00 a. m. del lunes 14 de diciembre, en lugar de las 12:00 p. m.. Solo cambia YouTube; Instagram, Facebook y TikTok siguen igual. El análisis del canal compara sus vistas con las de los demás Shorts del video."
     }
   ],
   "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla."

@@ -267,7 +267,18 @@
         "Horas calificadas del Programa de Socios al día: la página solo tenía datos hasta el 30 de noviembre.",
         "Retención de cada TikTok (solo se leyeron vistas, me gusta y comentarios) y vistas de las historias de Instagram posteriores al 30 de noviembre.",
         "vidIQ: no se consultó en esta corrida."
-      ]
+      ],
+      "decisiones_del_creador": {
+        "fecha": "2026-12-05",
+        "texto": "El creador aprobó las tres acciones y los cambios propuestos.",
+        "hecho": [
+          "YouTube: el Short S01 de los videos 3 a 9 quedó programado a las 7:00 a. m. de su misma fecha (8, 14, 14, 18, 21, 25 y 29 de diciembre); antes iban a las 12:00 p. m. (videos 3 y 4) y a las 7:00 p. m. (videos 5 a 9). Instagram, Facebook y TikTok no se tocaron.",
+          "Criterios de guion, miniatura, título y Shorts registrados en CLAUDE.md y en la bitácora de los videos 10 a 12."
+        ],
+        "pendiente": [
+          "Prueba A/B de Pozzetto: falta el permiso de la carpeta 01_Pozzetto en el computador para tomar las miniaturas A y C."
+        ]
+      }
     }
   ]
 }

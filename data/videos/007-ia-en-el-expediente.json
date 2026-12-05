@@ -80,7 +80,7 @@
       "estado": "hecho",
       "plan": "2026-12-20",
       "real": "2026-12-03",
-      "nota": "Cuatro cortes verticales v1 (rediseño aprobado el 2 de diciembre, 5:44 a. m.), aprobados por el creador el 3 de diciembre con sus fechas y programados a la misma hora en YouTube Shorts, TikTok Studio y reels de Facebook e Instagram (Business Suite): S01 «No era su hija» el lunes 21 y S02 «Su novia era una IA» el martes 22 de diciembre a las 7:00 p. m.; S03 «La Fiscalía investiga a ChatGPT» el miércoles 23 y S04 «La nueva arma de los extorsionistas» el sábado 26 a las 12:00 p. m. Shorts de YouTube: S01 EiHGb_8dws0, S02 GV7be-IgmHM, S03 yJYiLxIQ1HA y S04 Ddj7QURBocA, con el enlace al video completo en la descripción. TikTok: público, con comentarios y etiqueta de contenido generado por IA; nada de este video en vidIQ. Instagram (solo @dracofenix_), domingo 20 de diciembre: historia «hoy» a las 12:00 p. m., carrusel de 7 láminas a las 6:30 p. m. e historia «ya en YouTube» a las 8:00 p. m. Todo verificado el 3 de diciembre en las listas de programados de YouTube Studio, TikTok Studio y Business Suite, con su texto completo. Pendiente el 20 de diciembre, con el video largo ya público: «Video relacionado» en los cuatro Shorts."
+      "nota": "Cuatro cortes verticales v1 (rediseño aprobado el 2 de diciembre, 5:44 a. m.), aprobados por el creador el 3 de diciembre con sus fechas y programados a la misma hora en YouTube Shorts, TikTok Studio y reels de Facebook e Instagram (Business Suite): S01 «No era su hija» el lunes 21 y S02 «Su novia era una IA» el martes 22 de diciembre a las 7:00 p. m.; S03 «La Fiscalía investiga a ChatGPT» el miércoles 23 y S04 «La nueva arma de los extorsionistas» el sábado 26 a las 12:00 p. m. Shorts de YouTube: S01 EiHGb_8dws0, S02 GV7be-IgmHM, S03 yJYiLxIQ1HA y S04 Ddj7QURBocA, con el enlace al video completo en la descripción. TikTok: público, con comentarios y etiqueta de contenido generado por IA; nada de este video en vidIQ. Instagram (solo @dracofenix_), domingo 20 de diciembre: historia «hoy» a las 12:00 p. m., carrusel de 7 láminas a las 6:30 p. m. e historia «ya en YouTube» a las 8:00 p. m. Todo verificado el 3 de diciembre en las listas de programados de YouTube Studio, TikTok Studio y Business Suite, con su texto completo. Pendiente el 20 de diciembre, con el video largo ya público: «Video relacionado» en los cuatro Shorts. Prueba de hora aprobada por el creador el 5 de diciembre de 2026: en YouTube, el Short S01 pasó de las 7:00 p. m. a las 7:00 a. m. del lunes 21 de diciembre (verificado en YouTube Studio); el reel de Instagram y Facebook y el TikTok de ese corte siguen a su hora."
     },
     "13": {
       "estado": "pendiente",
@@ -193,6 +193,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Video 7 dado por terminado por el creador el 3 de diciembre de 2026: lo que depende de fechas sigue en tareas programadas (15 de diciembre, juez Neff; 19, derechos de autor; 20 a las 6:10 p. m., publicación, comentario fijado y Shorts enlazados; 27, análisis de resultados). Con su aprobación se vació la carpeta _to_delete del video 7 (6,4 GB)."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Prueba de hora de los Shorts (aprobada por el creador tras el análisis del canal): el Short S01 sale en YouTube a las 7:00 a. m. del lunes 21 de diciembre, en lugar de las 7:00 p. m.. Solo cambia YouTube; Instagram, Facebook y TikTok siguen igual. El análisis del canal compara sus vistas con las de los demás Shorts del video."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
