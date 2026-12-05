@@ -71,10 +71,10 @@
       "nota": "Corte v1 terminado el 4 de diciembre de 2026 (11:55 p. m.), renderizado directamente en 4K (3840 × 2160, 30 fps): 11:22, 116 planos, sonido a −14,1 LUFS y −2,0 dBTP, subtítulos en español (SRT, 172 líneas). Material real: 80,1 % de los segundos (547 de 683: documentos 451 y fotos 96) y 79 de 86 frases; sin material de archivo; los primeros 30 s llevan 20 s de material real. No existe video ni audio público del caso. Difuminadas las personas ajenas al caso (agentes de la Sijín en las dos fotos de la captura y transeúntes). Máster de 602 MB en 07_Exportados y en YOUTUBE/TERMINADOS (md5 e787ef72…), planos y proyecto de Filmora (viuda_negra_antioquia_v1.wfp) en 06_Edicion_Filmora. Falta la revisión del creador."
     },
     "11": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-26",
-      "real": null,
-      "nota": "Borradores del 4 de diciembre de 2026 en 09_Publicacion: descripción con capítulos, fuentes, aviso y créditos; etiquetas y comentario fijado. Esperan la aprobación del creador. La carga a YouTube necesita que el creador escoja el archivo en el PC."
+      "real": "2026-12-05",
+      "nota": "Subido y programado el 5 de diciembre de 2026 (9:10 a. m.): https://youtu.be/bBcpmHYXQig, público el domingo 27 de diciembre de 2026 a las 6:00 p. m. (Bogotá), sin estreno. El creador cargó el archivo (máster 4K de YOUTUBE/TERMINADOS, 11:23, procesado en 4K) y pidió cerrar el video. Título: «La Viuda Negra de Antioquia: los seguros de vida que la delataron». Prueba A/B solo de miniaturas, en el orden A «La delató un seguro», B «3 muertes iguales» y C «¿Quién cobraba?»; YouTube la activa cuando el video sea público. Los títulos 2 y 3 no entraron en la prueba: el creador decide si «tres esposos» se usa. Descripción con capítulos y fuentes (4.132 caracteres), 15 etiquetas, categoría Noticias y política, idioma Español (Latinoamérica), subtítulos en español (el .srt con sus tiempos), pantalla final importada del video 8 (suscripción y video recomendado, últimos 17 s, sobre el gráfico de cierre), no creado para niños, sin promoción pagada e IA declarada. Lineamientos de la Comunidad: sin problemas; la verificación de derechos de autor seguía en curso al programar y se revisa antes del estreno. Comentario fijado en 09_Publicacion, en borrador: se fija el 27 de diciembre con el texto que el creador apruebe."
     },
     "12": {
       "estado": "en_curso",
@@ -138,7 +138,8 @@
   ],
   "enlaces": {
     "documento": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp",
-    "guion": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp#m0n3ge4vcrw.17972"
+    "guion": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp#m0n3ge4vcrw.17972",
+    "youtube": "https://youtu.be/bBcpmHYXQig"
   },
   "metricas": null,
   "bitacora": [
@@ -173,6 +174,10 @@
     {
       "fecha": "2026-12-05",
       "texto": "Video 9: carrusel e historias entregados al PC, en borrador."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Video 9 subido y programado para el domingo 27 de diciembre, 6:00 p. m."
     }
   ],
   "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
