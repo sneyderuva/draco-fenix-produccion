@@ -26,7 +26,7 @@
    "estado": "en_curso",
    "plan": "2026-12-23",
    "real": null,
-   "nota": "Primera entrega copiada al PC (10_Top7_Lista_Clinton/05_Evidencias, 242 archivos verificados con md5): 16 documentos oficiales con sus páginas en alta resolución (Registro Federal, organigramas del Tesoro con fotos, informe de la OFAC), fichas vigentes del buscador de la OFAC, fichas del localizador de prisiones y 33 páginas oficiales y de prensa, con créditos. Faltan: seis videos oficiales ya ubicados (YouTube limitó las descargas desde la nube), la voz de Clinton en la ONU, fotos con licencia libre y las sentencias del Departamento de Justicia."
+   "nota": "Dos entregas en el PC (10_Top7_Lista_Clinton/05_Evidencias, 278 archivos verificados con md5): 9 videos oficiales (Presidencia, Fiscalía, Fuerzas Militares y MinDefensa), 39 fotos (personas del conteo, cárceles, cortes y lugares), los comunicados oficiales de las condenas (Departamento de Justicia, FBI y DEA) con el párrafo de cada cifra del guion, la página de la Casa Blanca de 1995, 16 documentos oficiales, fichas de la OFAC y de prisiones, y prensa. Faltan: la voz de Clinton (solo hay copias con marca de medio), la rueda de prensa de la Fiscalía federal de Brooklyn (YouTube pidió verificación) y lo que publican sitios que exigen verificación (afiche del FBI de Montoya, Ejército). Con el guion aprobado sigue la lista de cobertura, frase por frase."
   },
   "4": {
    "estado": "espera",
@@ -157,6 +157,10 @@
   {
    "fecha": "2026-12-05",
    "texto": "Investigación, verificación y guion v1 en un día. Hallazgos propios: Pablo Escobar nunca estuvo en la lista (buscador oficial: 0 resultados); Carlos Castaño, muerto desde 2004, sigue en ella; de la orden original de Clinton quedan 53 nombres; y el localizador de prisiones da la sede y la fecha de salida de los cuatro presos. Primera entrega de material real en el PC."
+  },
+  {
+   "fecha": "2026-12-05",
+   "texto": "Segunda entrega de material real: 101 archivos más (9 videos oficiales, 39 fotos, los comunicados oficiales de las condenas y la página de la Casa Blanca de 1995). Los videos y parte de las fotos se bajaron desde el PC, porque YouTube y Wikimedia limitaron la nube; cuando YouTube pidió verificación también en el PC, se paró ahí."
   }
  ],
  "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
