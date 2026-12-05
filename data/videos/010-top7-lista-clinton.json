@@ -26,7 +26,7 @@
    "estado": "en_curso",
    "plan": "2026-12-23",
    "real": null,
-   "nota": "Dos entregas en el PC (10_Top7_Lista_Clinton/05_Evidencias, 281 archivos verificados con md5): 9 videos oficiales (Presidencia, Fiscalía, Fuerzas Militares y MinDefensa), 40 fotos (personas del conteo, cárceles, cortes y lugares), los comunicados oficiales de las condenas (Departamento de Justicia, FBI y DEA) con el párrafo de cada cifra del guion, la página de la Casa Blanca de 1995, 16 documentos oficiales, fichas de la OFAC y de prisiones, y prensa. Faltan: la voz de Clinton (solo hay copias con marca de medio), la rueda de prensa de la Fiscalía federal de Brooklyn (YouTube pidió verificación) y lo que publican sitios que exigen verificación (afiche del FBI de Montoya, Ejército). Con el guion aprobado sigue la lista de cobertura, frase por frase. El documento del video trae la sección «Enlaces para descargar» (8 oficiales y 23 de medios): lo que baje el creador queda en 05_Evidencias/_por_clasificar para renombrarlo, verificarlo y acreditarlo."
+   "nota": "Tres entregas en el PC (10_Top7_Lista_Clinton/05_Evidencias, 309 archivos verificados con md5): 20 videos (11 oficiales de Presidencia, Fiscalía, Fuerzas Militares, MinDefensa y la Fiscalía federal de Brooklyn, y 9 fragmentos de 8 medios), 41 fotos (personas del conteo, cárceles, cortes, lugares y el afiche del FBI de Montoya), 20 documentos oficiales en PDF (con las cuatro páginas del Departamento de Justicia que guardó el creador), los comunicados de las condenas con el párrafo de cada cifra del guion, la página de la Casa Blanca de 1995, fichas de la OFAC y de prisiones, y prensa. La voz de Clinton entra con la retransmisión de C-SPAN. Por pedido del creador del 5 de diciembre (2:07 p. m.), todo fragmento de medios lleva el filtro de prensa: ese día se enviaron la hoja «antes y después» de los ocho medios y una prueba con audio. Audio real ya ubicado, con su tiempo en cada archivo: Clinton, Santos («ha caído el último de los grandes capos»), Duque («solamente comparable con la caída de Pablo Escobar»), el fiscal federal y el jefe de HSI en la rueda de prensa de Brooklyn, el embajador McKinley y Gilberto Rodríguez Orejuela en W Radio. Faltan: dos enlaces de medios sin bajar (captura de «Don Diego», AP Archive de 2007, y operativo de la extradición de «Otoniel», Noticias Caracol), la grabación original de la ONU (se pide con formulario) y material oficial de la captura de Montoya, de la llegada de Mancuso y del puesto 6. Con el guion aprobado sigue la lista de cobertura, frase por frase."
   },
   "4": {
    "estado": "espera",
@@ -38,7 +38,7 @@
    "estado": "espera",
    "plan": "2026-12-25",
    "real": null,
-   "nota": "Guion v1 listo para aprobación en el documento: 2.048 palabras en diez secciones, unos 15 minutos con cortinillas y cerca de 12.100 créditos de voz. El creador aprueba el texto, la frase «esto no es un top de fama: es un conteo de expedientes» y si entra la línea de contexto sobre las designaciones de 2025."
+   "nota": "Guion v1 listo para aprobación en el documento: 2.048 palabras en diez secciones, unos 15 minutos con cortinillas y cerca de 12.100 créditos de voz. El creador aprueba el texto, la frase «esto no es un top de fama: es un conteo de expedientes» y si entra la línea de contexto sobre las designaciones de 2025. Propuestas nuevas del 5 de diciembre, con audio real ya ubicado (sección «Audio real ya ubicado» del documento): en el puesto 1, la voz de Gilberto Rodríguez Orejuela diciendo en 2004 que de la lista no había salido nadie, con su ficha de verificación; en el puesto 3, la advertencia del jefe de HSI en Nueva York como puente con el puesto 7."
   },
   "6": {
    "estado": "en_curso",
@@ -139,7 +139,9 @@
  "enlaces": {
   "documento": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP",
   "guion": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.31667",
-  "enlaces_material": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.56891"
+  "enlaces_material": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.56891",
+  "audio_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.65471",
+  "filtro_de_prensa": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.62360"
  },
  "metricas": null,
  "bitacora": [
@@ -166,6 +168,10 @@
   {
    "fecha": "2026-12-05",
    "texto": "Pedido del creador (1:28 p. m.): usar Claude in Chrome cuando un sitio se bloquee y reunir los enlaces del material para descargarlo él también. Con Chrome se ubicaron 31 enlaces (video oficial de MinDefensa con licencia Creative Commons, AP Archive de 1995 y 2007, llegada de Mancuso, afiche del FBI) y se capturó la página oficial de la condena de Mancuso."
+  },
+  {
+   "fecha": "2026-12-05",
+   "texto": "Tercera entrega de material real (31 archivos; el banco queda en 309): las cuatro páginas del Departamento de Justicia que guardó el creador, la voz de Clinton en la ONU (C-SPAN, en Internet Archive), los nueve videos que bajó el creador y el afiche del FBI. Pedido del creador (2:07 p. m.): «distorsiona todo con filtros, para evitar reclamaciones»; todo fragmento de medios entra con el filtro de prensa del canal, y se enviaron la hoja «antes y después» de los ocho medios y una prueba de 20 segundos con la voz de Clinton. Con dos transcriptores se ubicaron nueve frases de audio real (Clinton, Santos, Duque, la rueda de prensa de Brooklyn, el embajador McKinley y Gilberto Rodríguez Orejuela). Hallazgo propio: en 2004 Gilberto dijo que de la Lista Clinton no había salido nadie, y el archivo de cambios de la OFAC muestra retiros de personas desde enero de 1997 (conteo preliminar)."
   }
  ],
  "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
