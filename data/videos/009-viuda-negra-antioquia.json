@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-27",
       "real": null,
-      "nota": "Cuatro cortes verticales 9:16 hechos el 5 de diciembre de 2026 con el estilo aprobado (viral_v9.py) y la marca de agua @Draco-fenix: S01 «La delató una aseguradora» (53 s), S02 «La copa de aguardiente» (51 s), S03 «Yo salgo de esta» (47 s) y S04 «¿150 millones? Pura carreta» (33 s). Solo material real (foto de la captura, documentos y fotos de lugares), agentes difuminadas, −14 LUFS. En 10_Shorts_y_Reels y en YOUTUBE/VERTICALES, con sus textos en borrador (el enlace se pone al subir el video largo). Faltan el carrusel, las historias, la aprobación del creador y la programación."
+      "nota": "Piezas listas el 5 de diciembre de 2026, todas en borrador: cuatro cortes verticales 9:16 con el estilo aprobado y la marca de agua @Draco-fenix (S01 «La delató una aseguradora», 53 s; S02 «La copa de aguardiente», 51 s; S03 «Yo salgo de esta», 47 s; S04 «¿150 millones? Pura carreta», 33 s), carrusel de Instagram de 7 láminas (cinco pruebas con sus fichas y la miniatura A al final) y dos historias («hoy, 6:00 p. m.» y «ya en YouTube»). Solo material real, agentes difuminadas. En 10_Shorts_y_Reels y YOUTUBE/VERTICALES con sus textos; el enlace se pone al subir el video largo. Faltan la aprobación del creador y la programación."
     },
     "13": {
       "estado": "pendiente",
@@ -169,6 +169,10 @@
     {
       "fecha": "2026-12-05",
       "texto": "Video 9: cuatro cortes verticales entregados al PC, en borrador."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Video 9: carrusel e historias entregados al PC, en borrador."
     }
   ],
   "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
