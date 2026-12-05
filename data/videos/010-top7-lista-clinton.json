@@ -17,28 +17,28 @@
    "nota": "Tema aprobado por el creador el 2 de diciembre de 2026 (11:43 p. m.): top 7 de los peores criminales de la Lista Clinton. Orden propuesto, por confirmar en la verificación: 7 «Chiquito Malo», 6 Wilber Varela «Jabón», 5 Diego Montoya «Don Diego», 4 Daniel «El Loco» Barrera, 3 «Otoniel», 2 Salvatore Mancuso y Carlos Castaño, 1 Gilberto y Miguel Rodríguez Orejuela."
   },
   "2": {
-   "estado": "en_curso",
+   "estado": "hecho",
    "plan": "2026-12-22",
-   "real": null,
-   "nota": "Investigación iniciada el 5 de diciembre de 2026, a pedido del creador («continuemos full con video 10»): qué es la Lista Clinton (orden ejecutiva 12978 de 1995 y Ley Kingpin de 1999), la designación de la OFAC de cada candidato, lo probado en sus procesos y su situación de hoy. Todo queda en el documento del video, con el material real desde el comienzo."
+   "real": "2026-12-05",
+   "nota": "Investigación terminada el 5 de diciembre de 2026: qué es la lista (Orden Ejecutiva 12978, primera lista de 80 nombres, Ley Kingpin), los siete expedientes con su fecha de entrada, lo probado en cada proceso y su situación de hoy, y la cronología 1995-2026. Todo en el documento del video, con sus fuentes."
   },
   "3": {
-   "estado": "pendiente",
+   "estado": "en_curso",
    "plan": "2026-12-23",
    "real": null,
-   "nota": ""
+   "nota": "Primera entrega copiada al PC (10_Top7_Lista_Clinton/05_Evidencias, 242 archivos verificados con md5): 16 documentos oficiales con sus páginas en alta resolución (Registro Federal, organigramas del Tesoro con fotos, informe de la OFAC), fichas vigentes del buscador de la OFAC, fichas del localizador de prisiones y 33 páginas oficiales y de prensa, con créditos. Faltan: seis videos oficiales ya ubicados (YouTube limitó las descargas desde la nube), la voz de Clinton en la ONU, fotos con licencia libre y las sentencias del Departamento de Justicia."
   },
   "4": {
-   "estado": "pendiente",
+   "estado": "espera",
    "plan": "2026-12-24",
    "real": null,
-   "nota": ""
+   "nota": "Verificación hecha contra fuentes primarias: lista vigente del Tesoro (descargada el 5 de diciembre), archivo de cambios de la OFAC, comunicados del Tesoro y del Departamento de Justicia y localizador de prisiones. El creador aprueba el orden del conteo (criterio: lo probado ante un juez) y las fichas CONFIRMADO, EN DEBATE y ¿PURA CARRETA? del documento."
   },
   "5": {
-   "estado": "pendiente",
+   "estado": "espera",
    "plan": "2026-12-25",
    "real": null,
-   "nota": ""
+   "nota": "Guion v1 listo para aprobación en el documento: 2.048 palabras en diez secciones, unos 15 minutos con cortinillas y cerca de 12.100 créditos de voz. El creador aprueba el texto, la frase «esto no es un top de fama: es un conteo de expedientes» y si entra la línea de contexto sobre las designaciones de 2025."
   },
   "6": {
    "estado": "en_curso",
@@ -137,7 +137,8 @@
   }
  ],
  "enlaces": {
-  "documento": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP"
+  "documento": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP",
+  "guion": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.31667"
  },
  "metricas": null,
  "bitacora": [
@@ -152,6 +153,10 @@
   {
    "fecha": "2026-12-05",
    "texto": "Video 10: arranca la investigación de la Lista Clinton y de los siete expedientes; documento del video creado."
+  },
+  {
+   "fecha": "2026-12-05",
+   "texto": "Investigación, verificación y guion v1 en un día. Hallazgos propios: Pablo Escobar nunca estuvo en la lista (buscador oficial: 0 resultados); Carlos Castaño, muerto desde 2004, sigue en ella; de la orden original de Clinton quedan 53 nombres; y el localizador de prisiones da la sede y la fecha de salida de los cuatro presos. Primera entrega de material real en el PC."
   }
  ],
  "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
