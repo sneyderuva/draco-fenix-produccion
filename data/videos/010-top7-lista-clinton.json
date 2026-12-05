@@ -17,10 +17,10 @@
    "nota": "Tema aprobado por el creador el 2 de diciembre de 2026 (11:43 p. m.): top 7 de los peores criminales de la Lista Clinton. Orden propuesto, por confirmar en la verificación: 7 «Chiquito Malo», 6 Wilber Varela «Jabón», 5 Diego Montoya «Don Diego», 4 Daniel «El Loco» Barrera, 3 «Otoniel», 2 Salvatore Mancuso y Carlos Castaño, 1 Gilberto y Miguel Rodríguez Orejuela."
   },
   "2": {
-   "estado": "pendiente",
+   "estado": "en_curso",
    "plan": "2026-12-22",
    "real": null,
-   "nota": ""
+   "nota": "Investigación iniciada el 5 de diciembre de 2026, a pedido del creador («continuemos full con video 10»): qué es la Lista Clinton (orden ejecutiva 12978 de 1995 y Ley Kingpin de 1999), la designación de la OFAC de cada candidato, lo probado en sus procesos y su situación de hoy. Todo queda en el documento del video, con el material real desde el comienzo."
   },
   "3": {
    "estado": "pendiente",
@@ -136,7 +136,9 @@
    "nota": "Sin condena: se nombra «señalado». Sigue prófugo."
   }
  ],
- "enlaces": {},
+ "enlaces": {
+  "documento": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP"
+ },
  "metricas": null,
  "bitacora": [
   {
@@ -146,6 +148,10 @@
   {
    "fecha": "2026-12-04",
    "texto": "El creador aprueba los tres títulos de la prueba A/B del video 10."
+  },
+  {
+   "fecha": "2026-12-05",
+   "texto": "Video 10: arranca la investigación de la Lista Clinton y de los siete expedientes; documento del video creado."
   }
  ],
  "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
