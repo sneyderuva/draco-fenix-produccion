@@ -90,6 +90,8 @@ Ejemplo, video 6 v1: audio real de la Gobernación del Cesar → entrada narrada
 
 Excepción del video 6 v2 (pedido del creador del 1 de diciembre de 2026, 8:01 p. m.): en un caso conocido, la entrada sí muestra y narra lo que pasó, para recordárselo a la gente y presentar bien el video. Se arma con parte del material real más fuerte (cámaras de seguridad y audio real del fiscal), sin mostrarlo todo al inicio, y corta antes del ataque: nada del momento de los disparos. El resto de ese material entra en el expediente donde la voz cuenta los hechos.
 
+Entrada corta, desde el video 10 (criterio aprobado por el creador el 5 de diciembre de 2026 tras el análisis del canal; la estructura no cambia): la entrada se escribe y se monta para llegar pronto a «Soy Draco Fénix». En el video 10 la voz ya estaba grabada con una entrada de 37 segundos: se acortó en el montaje, sin regrabar (`ENTRADA_CORTA` en `voz_v10_clinton/real_v10.py`: después del audio real de Clinton la voz sigue en la pregunta que cierra la entrada, y el párrafo que queda por fuera lo retoma la sección siguiente), y «Soy Draco Fénix» llega en el segundo 24. La versión completa queda en 99_Archivo_de_trabajo/voz_partes/entrada_completa. En los videos 11 y 12 la entrada ya se escribe corta: unas frases de contexto, el audio real y la pregunta.
+
 ## Calendario de publicación
 
 Meta del creador (26 de noviembre de 2026): dos videos largos por semana, jueves y domingo a las 6:00 p. m. (Bogotá), desde el domingo 29 de noviembre de 2026. Única excepción: Pozzetto sale el viernes 4 de diciembre de 2026, el día de los 40 años de la masacre, en lugar del jueves 3.
