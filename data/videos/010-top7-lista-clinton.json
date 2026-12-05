@@ -26,7 +26,7 @@
    "estado": "en_curso",
    "plan": "2026-12-23",
    "real": null,
-   "nota": "Dos entregas en el PC (10_Top7_Lista_Clinton/05_Evidencias, 278 archivos verificados con md5): 9 videos oficiales (Presidencia, Fiscalía, Fuerzas Militares y MinDefensa), 39 fotos (personas del conteo, cárceles, cortes y lugares), los comunicados oficiales de las condenas (Departamento de Justicia, FBI y DEA) con el párrafo de cada cifra del guion, la página de la Casa Blanca de 1995, 16 documentos oficiales, fichas de la OFAC y de prisiones, y prensa. Faltan: la voz de Clinton (solo hay copias con marca de medio), la rueda de prensa de la Fiscalía federal de Brooklyn (YouTube pidió verificación) y lo que publican sitios que exigen verificación (afiche del FBI de Montoya, Ejército). Con el guion aprobado sigue la lista de cobertura, frase por frase."
+   "nota": "Dos entregas en el PC (10_Top7_Lista_Clinton/05_Evidencias, 281 archivos verificados con md5): 9 videos oficiales (Presidencia, Fiscalía, Fuerzas Militares y MinDefensa), 40 fotos (personas del conteo, cárceles, cortes y lugares), los comunicados oficiales de las condenas (Departamento de Justicia, FBI y DEA) con el párrafo de cada cifra del guion, la página de la Casa Blanca de 1995, 16 documentos oficiales, fichas de la OFAC y de prisiones, y prensa. Faltan: la voz de Clinton (solo hay copias con marca de medio), la rueda de prensa de la Fiscalía federal de Brooklyn (YouTube pidió verificación) y lo que publican sitios que exigen verificación (afiche del FBI de Montoya, Ejército). Con el guion aprobado sigue la lista de cobertura, frase por frase. El documento del video trae la sección «Enlaces para descargar» (8 oficiales y 23 de medios): lo que baje el creador queda en 05_Evidencias/_por_clasificar para renombrarlo, verificarlo y acreditarlo."
   },
   "4": {
    "estado": "espera",
@@ -138,7 +138,8 @@
  ],
  "enlaces": {
   "documento": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP",
-  "guion": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.31667"
+  "guion": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.31667",
+  "enlaces_material": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.56891"
  },
  "metricas": null,
  "bitacora": [
@@ -161,6 +162,10 @@
   {
    "fecha": "2026-12-05",
    "texto": "Segunda entrega de material real: 101 archivos más (9 videos oficiales, 39 fotos, los comunicados oficiales de las condenas y la página de la Casa Blanca de 1995). Los videos y parte de las fotos se bajaron desde el PC, porque YouTube y Wikimedia limitaron la nube; cuando YouTube pidió verificación también en el PC, se paró ahí."
+  },
+  {
+   "fecha": "2026-12-05",
+   "texto": "Pedido del creador (1:28 p. m.): usar Claude in Chrome cuando un sitio se bloquee y reunir los enlaces del material para descargarlo él también. Con Chrome se ubicaron 31 enlaces (video oficial de MinDefensa con licencia Creative Commons, AP Archive de 1995 y 2007, llegada de Mancuso, afiche del FBI) y se capturó la página oficial de la condena de Mancuso."
   }
  ],
  "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
