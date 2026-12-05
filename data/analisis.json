@@ -43,6 +43,231 @@
       "sin_leer": [
         "Analytics detallado de YouTube (impresiones, CTR, retención y fuentes de tráfico): queda para la primera corrida de la tarea."
       ]
+    },
+    {
+      "fecha": "2026-12-05",
+      "lectura": "5 de diciembre de 2026, 2:36 p. m. (Bogotá)",
+      "tipo": "Primera corrida de la tarea «Draco Fénix · Análisis del canal».",
+      "canal": {
+        "suscriptores": 6,
+        "suscriptores_28_dias": 4,
+        "vistas_28_dias": 994,
+        "horas_28_dias": 19,
+        "publico_mensual": 476,
+        "vistas_ultimas_48h": 132,
+        "horas_videos_largos": 20.1,
+        "horas_calificadas_socios": 0,
+        "vistas_shorts_publicos": 896,
+        "vistas_shorts_calificadas_socios": 350,
+        "datos_socios_hasta": "2026-11-30",
+        "videos_largos_publicos": 2,
+        "videos_largos_programados": 7,
+        "shorts_publicos": 4,
+        "shorts_programados": 27,
+        "avisos_youtube_studio": 0
+      },
+      "videos": [
+        {
+          "id": "001-pozzetto",
+          "publicado_el": "2026-12-04",
+          "punto_de_control": "48h",
+          "vistas": 78,
+          "impresiones": 2800,
+          "ctr_pct": 1.7,
+          "duracion_media": "8:22",
+          "visto_pct": 34,
+          "horas": 10.5,
+          "suscriptores_ganados": 2,
+          "sugeridos_pct": 83.3,
+          "prueba_ab": "No aparece"
+        },
+        {
+          "id": "002-top7-colombia",
+          "publicado_el": "2026-11-29",
+          "punto_de_control": "48h",
+          "vistas": 51,
+          "impresiones": 206,
+          "ctr_pct": 4.4,
+          "duracion_media": "11:56",
+          "visto_pct": 59,
+          "retencion_30s_pct": 78,
+          "horas": 9.6,
+          "suscriptores_ganados": 1,
+          "sugeridos_pct": 51,
+          "prueba_ab": "En ejecución"
+        }
+      ],
+      "cortes": {
+        "youtube_shorts": [
+          {
+            "video": 2,
+            "corte": "Escobar (S01)",
+            "hora": "7:00 a. m.",
+            "vistas": 873,
+            "visto_pct": 57,
+            "suscriptores": 3
+          },
+          {
+            "video": 2,
+            "corte": "Viuda Negra (S02)",
+            "hora": "12:00 p. m.",
+            "vistas": 14
+          },
+          {
+            "video": 2,
+            "corte": "Garavito (S03)",
+            "hora": "6:00 p. m.",
+            "vistas": 9
+          },
+          {
+            "video": 1,
+            "corte": "Pozzetto (S01)",
+            "hora": "12:00 p. m.",
+            "vistas": 0,
+            "nota": "A las 2 horas y media de publicado."
+          }
+        ],
+        "tiktok": [
+          {
+            "video": 2,
+            "corte": "Escobar",
+            "vistas": 122
+          },
+          {
+            "video": 2,
+            "corte": "Viuda Negra",
+            "vistas": 1257
+          },
+          {
+            "video": 2,
+            "corte": "Garavito",
+            "vistas": 404
+          },
+          {
+            "video": 1,
+            "corte": "Pozzetto S01",
+            "vistas": 122
+          }
+        ],
+        "instagram_reels": [
+          {
+            "video": 2,
+            "corte": "Escobar",
+            "vistas": 196,
+            "alcance": 157,
+            "reproduccion_media_s": 15
+          },
+          {
+            "video": 2,
+            "corte": "Viuda Negra",
+            "vistas": 126,
+            "alcance": 104,
+            "reproduccion_media_s": 20,
+            "seguidores": 1
+          },
+          {
+            "video": 2,
+            "corte": "Garavito",
+            "vistas": 162,
+            "alcance": 144,
+            "reproduccion_media_s": 7
+          },
+          {
+            "video": 1,
+            "corte": "Pozzetto S01",
+            "vistas": 45,
+            "alcance": 17,
+            "reproduccion_media_s": 6
+          }
+        ],
+        "facebook_reels": [
+          {
+            "video": 2,
+            "corte": "Escobar",
+            "vistas": 241
+          },
+          {
+            "video": 2,
+            "corte": "Viuda Negra",
+            "vistas": 0
+          },
+          {
+            "video": 2,
+            "corte": "Garavito",
+            "vistas": 1
+          },
+          {
+            "video": 1,
+            "corte": "Pozzetto S01",
+            "vistas": 0
+          }
+        ],
+        "instagram_carrusel": [
+          {
+            "video": 1,
+            "vistas": 4,
+            "alcance": 2,
+            "interacciones": 2
+          }
+        ],
+        "historias": [
+          {
+            "video": 2,
+            "nota": "Las dos historias del 30 de noviembre figuran con 0 vistas en Business Suite."
+          }
+        ]
+      },
+      "redes": {
+        "tiktok": {
+          "seguidores": 11,
+          "vistas_7_dias": 3100,
+          "me_gusta_7_dias": 103,
+          "vistas_perfil_7_dias": 18
+        },
+        "instagram": {
+          "seguidores": 5
+        },
+        "facebook": {
+          "seguidores": 0,
+          "vistas_28_dias": 246,
+          "espectadores_28_dias": 221
+        }
+      },
+      "variacion": {
+        "frente_a": "Línea de base del 5 de diciembre de 2026 (mañana)",
+        "video_1_vistas": "+25 (de 53 a 78)",
+        "video_2_vistas": "+6 (de 45 a 51)",
+        "suscriptores_youtube": "6 (eran 0 el 29 de noviembre)",
+        "tiktok_seguidores": "0 (11)",
+        "instagram_seguidores": "0 (5)",
+        "facebook_seguidores": "0 (0)"
+      },
+      "hallazgos": [
+        "El problema hoy es el clic, no la exposición: YouTube mostró Pozzetto 2.800 veces en 20 horas (13 veces más que el video 2 en seis días), el 83 % en videos sugeridos de crimen real, y solo el 1,7 % hizo clic. El video 2 convierte el 4,4 % con 206 impresiones.",
+        "Quien entra se queda: 11:56 de duración media en el video 2 (59 % de 20:13) y 8:22 en Pozzetto (34 % de unos 24 minutos). La cifra del video 2 sale de solo 7 usuarios únicos y está inflada por repeticiones; la de Pozzetto es más confiable.",
+        "El video 2 pierde cerca de una cuarta parte del público en los primeros 36 segundos (queda en un 74 %) y después baja despacio; el escalón más claro está hacia el minuto 10 (de un 70 % a un 61 %). Lectura aproximada de la curva.",
+        "Un solo Short trajo la mitad de los suscriptores: el de Escobar (título con nombre conocido, publicado a las 7:00 a. m.) lleva 873 vistas y 3 de los 6 suscriptores; los de las 12:00 p. m. y las 6:00 p. m. del mismo día, 14 y 9. Es una sola muestra.",
+        "Cada red premió un corte distinto: TikTok, la Viuda Negra (1.257); YouTube y Facebook, Escobar (873 y 241); Instagram, Escobar (196). En Instagram el reel de la Viuda Negra retiene más (20 s de media) y el de Garavito, menos (7 s).",
+        "Ritmo hacia los anuncios: 20,1 horas en seis días (unas 3,4 al día) y 6 suscriptores. A ese ritmo, al 31 de enero de 2027 habría unas 210 horas de las 4.000 y unos 60 suscriptores de los 1.000: la meta del nivel 2 antes del cambio de reglas no se alcanza sin que un video o un Short despegue. Para llegar harían falta unas 70 horas y 17 suscriptores al día."
+      ],
+      "acciones": [
+        "Miniatura y título pensados para videos sugeridos (videos 10 y 11, y propuesta para Pozzetto): la meta es pasar del 1,7 % al 4 % de CTR. Propuesta que espera aprobación: activar una prueba A/B en Pozzetto con una segunda miniatura que muestre el caso (la fachada del restaurante o la foto de prensa de 1986) y un título con «Masacre de Pozzetto», que es como la gente lo busca.",
+        "Shorts del video 10 (Lista Clinton): abrir cada corte y cada título con un nombre conocido (Escobar, Mancuso, «Otoniel»), como el Short que funcionó. Propuesta que espera aprobación: probar las 7:00 a. m. con un Short por video para comprobar si la hora pesa.",
+        "Primeros 30 segundos y duración (guiones de los videos 10 a 12): entrada de material real más corta para llegar antes a «Soy Draco Fénix», y duración objetivo de 12 a 15 minutos; el video 2 (20 minutos) y Pozzetto (24) pierden la mayor parte del público antes de la mitad."
+      ],
+      "alertas": [
+        "Los reels de la página de Facebook casi no se muestran: 0, 1 y 0 vistas en los del 1, 2 y 5 de diciembre (solo el de Escobar, del 30 de noviembre, llegó a 241). La página tiene 0 seguidores.",
+        "Pozzetto no tiene prueba A/B visible en YouTube Studio; el video 2 sí la tiene en ejecución.",
+        "En TikTok, las copias en «Solo yo» de los tres cortes del video 2 siguen ahí (155, 136 y 143 vistas): no se tocan.",
+        "Sin avisos, reclamos ni restricciones visibles en YouTube Studio; 0 comentarios en los videos y en los Shorts."
+      ],
+      "sin_leer": [
+        "Retención de Pozzetto (YouTube la procesa hasta dos días después del estreno) y de los Shorts con menos de 15 vistas.",
+        "Resultado de la prueba A/B del video 2: sigue en ejecución.",
+        "Horas calificadas del Programa de Socios al día: la página solo tenía datos hasta el 30 de noviembre.",
+        "Retención de cada TikTok (solo se leyeron vistas, me gusta y comentarios) y vistas de las historias de Instagram posteriores al 30 de noviembre.",
+        "vidIQ: no se consultó en esta corrida."
+      ]
     }
   ]
 }
