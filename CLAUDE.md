@@ -46,6 +46,7 @@ Sin material real el video queda sin evidencias ni pruebas y parece falso. El ma
 - Los videos ya subidos no se modifican: las mejoras se aplican desde el siguiente video (decisión del creador del 26 de noviembre de 2026). Excepción pedida por el creador el 1 de diciembre de 2026: el video 6, subido pero aún sin publicar, se rehace (corte v2) y se sube de nuevo; YouTube no deja reemplazar el archivo, así que la v2 tiene enlace nuevo y la v1 pasa a privado. Enlace de la v2: https://youtu.be/sDQfMkzKKig (programado para el jueves 17 de diciembre de 2026, 6:00 p. m.).
 - Desde el video 3: cortinilla v3 (fotos reales de stock en lugar de ilustraciones), la carpeta del expediente para «Abramos el expediente» y las fichas de verificación EN DEBATE, CONFIRMADO y ¿PURA CARRETA?. Están en 00_Plantilla_canal; la carpeta se genera con el número y el asunto de cada video.
 - Canva Pro contratado por el creador el 25 de noviembre de 2026: sus fotos y videos de archivo son la fuente principal del material de apoyo. Fuera de Canva, solo recursos gratuitos; ninguna otra compra sin que el creador la pida.
+- Herramientas (decisión del creador del 6 de diciembre de 2026): se siguen usando ElevenLabs, Canva Pro y Filmora; Higgsfield no se contrata ni se vuelve a proponer por ahora. El avatar del canal con animaciones y recreaciones de vanguardia queda para enero de 2027 (idea en `data/canal.json`).
 
 ### Material de archivo sin repetir (decisiones del creador del 26 y del 27 de noviembre de 2026, desde el video 3)
 

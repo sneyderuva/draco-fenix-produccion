@@ -154,7 +154,7 @@
    "otras_funciones_pct": 3.9,
    "otras_pct": 1.3
   },
-  "prueba_ab": "No aparece ninguna prueba A/B en la pestaña Alcance del video.",
+  "prueba_ab": "En ejecución desde el 6 de diciembre de 2026 (título y miniatura): 1) «Pasó el día despidiéndose y nadie entendió por qué | Caso Pozzetto» con D «¿Quién era?»; 2) «Masacre de Pozzetto: pasó el día despidiéndose y nadie entendió por qué» con A «Mesa 20»; 3) «Masacre de Pozzetto: ¿veterano de Vietnam? La carta que no cuadra» con C «La carta».",
   "restricciones": "Ninguna visible en la lista de contenido.",
   "shorts": {
    "short_s01": {
@@ -359,6 +359,10 @@
   {
    "fecha": "2026-12-05",
    "texto": "El creador aprobó la prueba A/B de Pozzetto (título con «Masacre de Pozzetto» y miniaturas que muestran el caso). Las miniaturas A «Mesa 20» y C «La carta» ya estaban aprobadas para la prueba junto con la D; falta tomarlas de 08_Miniatura del PC: el permiso de la carpeta quedó esperando en el computador."
+  },
+  {
+   "fecha": "2026-12-06",
+   "texto": "Prueba A/B de título y miniatura activada en YouTube Studio, aprobada por el creador: 1) título actual con D «¿Quién era?»; 2) «Masacre de Pozzetto: pasó el día despidiéndose y nadie entendió por qué» con A «Mesa 20»; 3) «Masacre de Pozzetto: ¿veterano de Vietnam? La carta que no cuadra» con C «La carta». Miniaturas tomadas de 08_Miniatura con md5 comprobado. El análisis del canal lee el resultado."
   }
  ],
  "contexto": "El 4 de diciembre de 2026 se cumplen 40 años del caso. Netflix estrenó una serie inspirada en él en diciembre de 2025."
