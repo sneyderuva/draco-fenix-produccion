@@ -279,6 +279,113 @@
           "Prueba A/B de Pozzetto: falta el permiso de la carpeta 01_Pozzetto en el computador para tomar las miniaturas A y C."
         ]
       }
+    },
+    {
+      "fecha": "2026-12-11",
+      "lectura": "11 de diciembre de 2026, 8:55 a. m. (Bogotá)",
+      "tipo": "Revisión manual pedida por el creador («revisa el canal y las pruebas A/B»). No reemplaza los puntos de control de la tarea.",
+      "canal": {
+        "suscriptores": 7,
+        "vistas_28_dias": 1500,
+        "horas_28_dias": 100.2,
+        "suscriptores_28_dias": 7,
+        "vistas_ultimas_48h": 134,
+        "horas_calificadas_socios": 45,
+        "vistas_shorts_calificadas_socios": 501,
+        "datos_socios_hasta": "2026-12-06"
+      },
+      "videos": [
+        {
+          "id": "002-top7-colombia",
+          "vistas": 369,
+          "impresiones": 2400,
+          "ctr_pct": 3.5,
+          "duracion_media": "11:24",
+          "visto_pct": 56,
+          "horas": 62.7,
+          "suscriptores_ganados": 2,
+          "sugeridos_pct": 73.2,
+          "vistas_ultimas_48h": 110,
+          "prueba_ab": "Solo miniatura (G «La llamada», H «Un grito», I «Un zapato»): en ejecución, sin resultado; quedan unos 2 días y 9 horas."
+        },
+        {
+          "id": "001-pozzetto",
+          "vistas": 193,
+          "impresiones": 7600,
+          "ctr_pct": 1.6,
+          "duracion_media": "9:21",
+          "visto_pct": 38,
+          "horas": 30.5,
+          "suscriptores_ganados": 2,
+          "sugeridos_pct": 86,
+          "prueba_ab": "Título y miniatura (desde el 6 de diciembre): en ejecución, sin resultado; quedan unos 9 días y 12 horas.",
+          "terminos_busqueda": "pozzetto (28,6 %), la masacre de pozzetto (14,3 %)"
+        },
+        {
+          "id": "003-chapo-isidro",
+          "vistas": 9,
+          "impresiones": 51,
+          "ctr_pct": 7.8,
+          "duracion_media": "7:37",
+          "visto_pct": 40,
+          "horas": 0.8,
+          "prueba_ab": "Solo miniatura: en ejecución; quedan unos 9 días y 9 horas."
+        },
+        {
+          "id": "004-top7-rehenes",
+          "vistas": 1,
+          "impresiones": 31,
+          "ctr_pct": 0,
+          "horas": 0,
+          "nota": "A las 15 horas del estreno.",
+          "prueba_ab": "Solo miniatura: en ejecución; quedan unos 13 días y 9 horas."
+        }
+      ],
+      "cortes": {
+        "youtube_shorts": [
+          {
+            "corte": "Pozzetto S01",
+            "vistas": 18
+          },
+          {
+            "corte": "Pozzetto S02 (Vietnam)",
+            "vistas": 2
+          },
+          {
+            "corte": "Chapo S01 (7:00 a. m., prueba de hora)",
+            "vistas": 1
+          },
+          {
+            "corte": "Chapo S02",
+            "vistas": 1
+          },
+          {
+            "corte": "Garavito",
+            "vistas": 11
+          }
+        ]
+      },
+      "variacion": {
+        "frente_a": "Corrida del 5 de diciembre",
+        "video_2_vistas": "+318 (de 51 a 369)",
+        "video_1_vistas": "+115 (de 78 a 193)",
+        "horas_28_dias": "+81,2 (de 19,0 a 100,2)",
+        "suscriptores": "+1 (de 6 a 7)"
+      },
+      "hallazgos": [
+        "El video 2 despegó en videos sugeridos: 110 vistas en 48 horas, 3,5 % de CTR y 11:24 de duración media; ya suma 62,7 horas.",
+        "Pozzetto sigue con mucha exposición y poco clic: 7.600 impresiones y 1,6 % de CTR. La prueba A/B de título y miniatura todavía no da resultado.",
+        "Los videos 3 y 4 casi no se muestran: 51 y 31 impresiones. Con tan pocas impresiones sus pruebas A/B no van a dar resultado pronto.",
+        "Los Shorts nuevos no arrancan: el S01 del Chapo a las 7:00 a. m. lleva 1 vista; la prueba de hora todavía no muestra ventaja."
+      ],
+      "alertas": [
+        "No hay registro de la corrida del martes 8 de diciembre de la tarea de análisis: el punto «semana_1» del video 2 no quedó anotado.",
+        "En la página de los videos 3 y 4, «Calidad de video» aparece vacía (en Pozzetto mostraba SD y HD): revisar si YouTube terminó de procesarlos."
+      ],
+      "sin_leer": [
+        "TikTok, Instagram y Facebook (la revisión fue solo de YouTube).",
+        "Retención de los videos 3 y 4 (pocos datos)."
+      ]
     }
   ]
 }
