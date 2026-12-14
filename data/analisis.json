@@ -21,13 +21,27 @@
         "avisos_youtube_studio": 0
       },
       "videos": [
-        { "id": "001-pozzetto", "publicado_el": "2026-12-04", "vistas": 53 },
-        { "id": "002-top7-colombia", "publicado_el": "2026-11-29", "vistas": 45 }
+        {
+          "id": "001-pozzetto",
+          "publicado_el": "2026-12-04",
+          "vistas": 53
+        },
+        {
+          "id": "002-top7-colombia",
+          "publicado_el": "2026-11-29",
+          "vistas": 45
+        }
       ],
       "redes": {
-        "tiktok": { "seguidores": 11 },
-        "instagram": { "seguidores": 5 },
-        "facebook": { "seguidores": 0 }
+        "tiktok": {
+          "seguidores": 11
+        },
+        "instagram": {
+          "seguidores": 5
+        },
+        "facebook": {
+          "seguidores": 0
+        }
       },
       "programado": {
         "cortes_por_red": 28,
@@ -385,6 +399,96 @@
       "sin_leer": [
         "TikTok, Instagram y Facebook (la revisión fue solo de YouTube).",
         "Retención de los videos 3 y 4 (pocos datos)."
+      ]
+    },
+    {
+      "fecha": "2026-12-14",
+      "lectura": "14 de diciembre de 2026, 11:05 a. m. (Bogotá)",
+      "tipo": "Revisión manual pedida por el creador («revisa el análisis»).",
+      "canal": {
+        "suscriptores": 9,
+        "vistas_28_dias": 1705,
+        "horas_28_dias": 133.6,
+        "suscriptores_28_dias": 9,
+        "impresiones_28_dias": 12894,
+        "ctr_pct_28_dias": 1.9,
+        "duracion_media_28_dias": "6:18",
+        "vistas_ultimas_48h": 130,
+        "sugeridos_pct": 75,
+        "exploracion_pct": 11,
+        "publico_nuevo_pct": 99
+      },
+      "videos": [
+        {
+          "id": "002-top7-colombia",
+          "vistas": 495,
+          "impresiones": 3274,
+          "ctr_pct": 3.2,
+          "duracion_media": "11:24",
+          "horas": 86.9,
+          "suscriptores_ganados": 3
+        },
+        {
+          "id": "001-pozzetto",
+          "vistas": 236,
+          "impresiones": 7911,
+          "ctr_pct": 1.6,
+          "duracion_media": "10:24",
+          "horas": 39.1,
+          "suscriptores_ganados": 2
+        },
+        {
+          "id": "003-chapo-isidro",
+          "vistas": 16,
+          "impresiones": 127,
+          "ctr_pct": 3.2,
+          "duracion_media": "8:28",
+          "horas": 1.7
+        }
+      ],
+      "cortes": {
+        "youtube_shorts": [
+          {
+            "corte": "Escobar (video 2)",
+            "vistas": 875,
+            "ctr_pct": 1.0,
+            "suscriptores": 3
+          },
+          {
+            "corte": "Viuda Negra (video 2)",
+            "vistas": 20
+          },
+          {
+            "corte": "Pozzetto S01",
+            "vistas": 19
+          },
+          {
+            "corte": "Chapo, la noche del 20 de noviembre",
+            "vistas": 12
+          }
+        ],
+        "instagram_reels": "De 66 a 208 vistas cada uno (Business Suite, 12 de diciembre); Facebook, 0 a 1."
+      },
+      "variacion": {
+        "frente_a": "Revisión del 11 de diciembre",
+        "suscriptores": "+2 (de 7 a 9)",
+        "vistas_28_dias": "+205 (de 1.500 a 1.705)",
+        "horas_28_dias": "+33,4 (de 100,2 a 133,6)"
+      },
+      "hallazgos": [
+        "El video 2 sigue siendo el motor del canal: 87 de las 134 horas y 3,2 % de CTR en sugeridos.",
+        "Pozzetto recibe la mayor exposición (7.911 impresiones) y convierte poco (1,6 %).",
+        "Los cortes no funcionan, salvo el de Escobar (un nombre conocido): el resto suma entre 12 y 20 vistas en YouTube.",
+        "El 99 % del público es nuevo: todavía no hay audiencia que vuelva."
+      ],
+      "decisiones": [
+        "El creador pausa los cortes que solo recortan el video largo: primero los videos de YouTube; al terminarlos, reels propios que cierran invitando al video completo."
+      ],
+      "alertas": [
+        "La tarea de análisis no dejó registro de las corridas del martes 8 ni del sábado 12 de diciembre: revisar la tarea programada."
+      ],
+      "sin_leer": [
+        "TikTok y la retención por video (revisión rápida)."
       ]
     }
   ]
