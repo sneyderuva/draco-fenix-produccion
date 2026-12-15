@@ -267,9 +267,9 @@
         "nombre": "Instagram",
         "cuenta": "@dracofenix_",
         "url": "https://www.instagram.com/dracofenix_/",
-        "seguidores": 5,
+        "seguidores": 13,
         "medida": "seguidores",
-        "fecha_dato": "2026-12-05",
+        "fecha_dato": "2026-12-14",
         "programas": [
           {
             "nombre": "Regalos en reels",
@@ -310,7 +310,7 @@
         "url": "https://www.facebook.com/dracofenix.oficial",
         "seguidores": 0,
         "medida": "seguidores",
-        "fecha_dato": "2026-12-05",
+        "fecha_dato": "2026-12-14",
         "programas": [
           {
             "nombre": "Estrellas",
@@ -343,6 +343,48 @@
             }
           }
         ]
+      }
+    ]
+  },
+  "resumen_redes": {
+    "actualizado": "2026-12-14",
+    "nota": "Cada red mide «vistas» a su manera y con su propio periodo; el total suma las cuatro cifras.",
+    "redes": [
+      {
+        "nombre": "YouTube",
+        "vistas": 1705,
+        "periodo": "16 nov. – 13 dic. (28 días, casi todo el canal)",
+        "seguidores": 9,
+        "medida": "suscriptores",
+        "destacado": "«Los 7 asesinos más peligrosos de Colombia»: 495 vistas",
+        "fuente": "YouTube Studio"
+      },
+      {
+        "nombre": "TikTok",
+        "vistas": 5766,
+        "periodo": "Desde la primera publicación, 30 nov. – 14 dic.",
+        "seguidores": 14,
+        "medida": "seguidores",
+        "destacado": "«Esa voz es real» (video 5): 2.524 vistas en 3 horas",
+        "fuente": "TikTok Studio"
+      },
+      {
+        "nombre": "Instagram",
+        "vistas": 2779,
+        "periodo": "14 nov. – 13 dic. (30 días)",
+        "seguidores": 13,
+        "medida": "seguidores",
+        "destacado": "Reel del Chapo Isidro, «cuatro lugares de nacimiento»: 1.200 vistas",
+        "fuente": "Meta Business Suite"
+      },
+      {
+        "nombre": "Facebook",
+        "vistas": 251,
+        "periodo": "14 nov. – 13 dic. (30 días)",
+        "seguidores": 0,
+        "medida": "seguidores",
+        "destacado": "225 espectadores; 32 minutos de reproducción",
+        "fuente": "Meta Business Suite"
       }
     ]
   }

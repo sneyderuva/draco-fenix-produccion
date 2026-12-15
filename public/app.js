@@ -86,6 +86,22 @@ function primerasMetas() {
   return items;
 }
 
+// Alcance: vistas de todas las redes, con su total.
+function alcance() {
+  const r = datos.canal.resumen_redes;
+  if (!r || !(r.redes || []).length) return '';
+  const total = r.redes.reduce((a, x) => a + (Number(x.vistas) || 0), 0);
+  return `<section class="alcance" aria-labelledby="t-alcance">
+    <div class="medidores-cabeza"><h2 id="t-alcance">Vistas en todas las redes</h2><span class="sub">Al ${fmtFecha(r.actualizado, DIA_MES)}</span></div>
+    <div class="alcance-total"><b>${num(total)}</b><span>vistas sumadas en YouTube, TikTok, Instagram y Facebook${r.nota ? `. ${esc(r.nota)}` : ''}</span></div>
+    <div class="medidores-fila">${r.redes.map((x) => `<div class="medidor red"><b>${esc(x.nombre)}</b>
+      <span class="vistas"><strong>${num(x.vistas)}</strong> vistas</span>
+      <span class="programa">${esc(x.periodo)}</span>
+      <span class="cuenta">${num(x.seguidores)} ${esc(x.medida || 'seguidores')}</span>
+      ${x.destacado ? `<span class="destacado">${esc(x.destacado)}</span>` : ''}</div>`).join('')}</div>
+  </section>`;
+}
+
 function medidores() {
   const items = primerasMetas();
   if (!items.length) return '';
@@ -109,7 +125,7 @@ function tablero() {
       `<li><a href="#videos/${esc(v.id)}">Video ${esc(v.numero)}: ${esc(v.caso)}</a><span>${fmtFecha(v.fecha_publicacion_plan, LARGO)}</span></li>`).join('')}</ul></details>`
     : '';
   return `<div class="cabeza"><h1>Tablero</h1><p class="sub">Lo que falta en cada caso, del video más reciente al primero. Lo terminado queda plegado.</p></div>
-    ${alerta}${medidores()}
+    ${alerta}${alcance()}${medidores()}
     <h2>Casos en producción</h2>
     ${abiertos.length ? `<div class="expedientes">${abiertos.map(expediente).join('')}</div>` : '<p class="sub">No hay casos abiertos. El siguiente caso se registra con su archivo en data/videos.</p>'}
     ${archivo}`;

@@ -151,6 +151,16 @@ p { margin: 0 0 12px; }
 .medidor .programa { color: var(--niebla); font-size: 13px; min-height: 2.6em; }
 .medidor .cuenta { font-size: 13px; }
 
+/* Tablero: vistas en todas las redes */
+.alcance { margin-bottom: 28px; }
+.alcance-total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 14px; }
+.alcance-total b { font: 700 64px/1 var(--f-titulo); color: var(--oro-claro); letter-spacing: .01em; }
+.alcance-total span { color: var(--niebla); font-size: 14px; max-width: 46ch; }
+.medidor.red .vistas { font-size: 14px; color: var(--niebla); }
+.medidor.red .vistas strong { font: 700 30px/1 var(--f-titulo); color: var(--papel); margin-right: 4px; }
+.medidor.red .programa { min-height: 0; }
+.medidor.red .destacado { font-size: 13px; color: var(--oro-claro); border-top: 1px solid var(--linea); padding-top: 8px; margin-top: 2px; }
+
 /* Tablero: expedientes de manila */
 .expedientes {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
