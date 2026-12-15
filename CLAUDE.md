@@ -74,6 +74,7 @@ Meta a corto plazo del creador (24 de noviembre de 2026): monetizar pronto, con 
 - Crímenes contra menores: el hecho, la cifra y la investigación, nunca cómo ocurrieron. El contenido centrado en el abuso infantil sigue sin anuncios completos.
 - Otros temas sensibles (abuso sexual, violencia doméstica, suicidio) se pueden nombrar de paso y sin detalle gráfico: así reciben anuncios completos. Si uno de ellos es el foco de un segmento, los anuncios se limitan aunque el tratamiento sea documental.
 - Título, miniatura y primeros segundos: tensión sí, imagen o palabra gráfica no.
+- Indignación (observación del creador del 15 de diciembre de 2026, con el corte de corrupción judicial del video 5 en TikTok: «los casos que escandalizan a las personas y las indignan generan más interacción, porque comentan y comparten»): se priorizan casos donde una autoridad o institución traiciona la confianza pública (jueces, fiscales, policías, funcionarios, empresas) y casos de impunidad, contados con audio o documento real y la cifra que indigna. La indignación va contra el hecho, nunca contra grupos de personas: sin generalizar, sin señalar a quien no tiene condena ("presunto responsable") y sin invitar a acosar a nadie. Cada corte cierra con una pregunta que pida opinión sobre el caso, para que la gente comente.
 - El asesino nunca es el héroe: la protagonista es la investigación.
 
 ## Gancho (dirección del creador del 30 de noviembre de 2026, desde el video 5)
