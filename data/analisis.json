@@ -483,10 +483,10 @@
               "me_gusta": 45
             },
             {
-              "corte": "Video 5 S01 «Esa voz es real», 14 de diciembre, 7:00 p. m. (a las 3 horas)",
-              "vistas": 715,
-              "me_gusta": 39,
-              "comentarios": 2
+              "corte": "Video 5 S01 «Esa voz es real», 14 de diciembre, 7:00 p. m.: salió dos veces a la misma hora (dos publicaciones públicas)",
+              "vistas": "1.807 y 717 (2.524 entre las dos, a las 3 horas)",
+              "me_gusta": "55 y 40",
+              "comentarios": "0 y 2"
             },
             {
               "corte": "Guardaba cosas de sus víctimas (video 2), 2 de diciembre",
@@ -498,7 +498,8 @@
               "vistas": "123 a 157 cada uno"
             }
           ],
-          "programados": "19 cortes, del 15 de diciembre al 2 de enero (videos 5 a 9), todos públicos a su hora; los tres cortes del video 2 siguen en pares (uno público y otro en «Solo yo»)."
+          "programados": "20 cortes, del 15 de diciembre al 2 de enero (videos 4 a 9), cada uno una sola vez y públicos a su hora; los tres cortes del video 2 siguen en pares (uno público y otro en «Solo yo»).",
+          "nota_7_dias": "Las estadísticas de 7 días de TikTok Studio cubren del 7 al 13 de diciembre: el 14 todavía no entra en la cifra de 977 vistas."
         }
       },
       "variacion": {
@@ -512,13 +513,14 @@
         "Pozzetto recibe la mayor exposición (7.911 impresiones) y convierte poco (1,6 %).",
         "Los cortes no funcionan, salvo el de Escobar (un nombre conocido): el resto suma entre 12 y 20 vistas en YouTube.",
         "El 99 % del público es nuevo: todavía no hay audiencia que vuelva.",
-        "TikTok rinde más que YouTube Shorts con los mismos cortes: cada corte publicado suma de 123 a 1.266 vistas (en YouTube, de 12 a 20, salvo Escobar). El S01 del video 5 («Esa voz es real», con audio real) llevaba 715 vistas a las 3 horas: el audio real y un gancho de prueba funcionan."
+        "TikTok rinde más que YouTube Shorts con los mismos cortes: cada corte publicado suma de 123 a 1.266 vistas (en YouTube, de 12 a 20, salvo Escobar). El S01 del video 5 («Esa voz es real», con audio real) salió dos veces el 14 de diciembre a las 7:00 p. m. y sumaba 2.524 vistas a las 3 horas (1.807 y 717): es el mejor arranque del canal en TikTok. Las 977 vistas de 7 días no lo incluyen, porque la cifra llega hasta el 13."
       ],
       "decisiones": [
         "El creador pausa los cortes que solo recortan el video largo: primero los videos de YouTube; al terminarlos, reels propios que cierran invitando al video completo."
       ],
       "alertas": [
-        "La tarea de análisis no dejó registro de las corridas del martes 8 ni del sábado 12 de diciembre: revisar la tarea programada."
+        "La tarea de análisis no dejó registro de las corridas del martes 8 ni del sábado 12 de diciembre: revisar la tarea programada.",
+        "Publicación doble en TikTok: el S01 del video 5 salió dos veces el 14 de diciembre a las 7:00 p. m. Lo publicado no se toca sin decisión del creador; los 20 cortes programados restantes se revisaron uno por uno y no tienen copia."
       ],
       "sin_leer": [
         "TikTok y la retención por video (revisión rápida)."
