@@ -467,7 +467,39 @@
             "vistas": 12
           }
         ],
-        "instagram_reels": "De 66 a 208 vistas cada uno (Business Suite, 12 de diciembre); Facebook, 0 a 1."
+        "instagram_reels": "De 66 a 208 vistas cada uno (Business Suite, 12 de diciembre); Facebook, 0 a 1.",
+        "tiktok": {
+          "lectura": "TikTok Studio (@dracofenix_), 14 de diciembre de 2026, 10:25 p. m.",
+          "seguidores": 14,
+          "seguidores_netos_7_dias": 1,
+          "vistas_7_dias": 977,
+          "variacion_7_dias": "−2.300 vistas (−69,9 %) frente a los 7 días anteriores",
+          "me_gusta_7_dias": 39,
+          "trafico": "Para ti 97,4 %; perfil 1,3 %; búsqueda 1,3 % (consultas: «drako fenix», «sus 3 esposas murieron», «el asesino que guardaba los sesos en frascos», «video de la captura del Chapo Isidro», «sicaria»)",
+          "publicados": [
+            {
+              "corte": "Viuda Negra (video 2), 1 de diciembre",
+              "vistas": 1266,
+              "me_gusta": 45
+            },
+            {
+              "corte": "Video 5 S01 «Esa voz es real», 14 de diciembre, 7:00 p. m. (a las 3 horas)",
+              "vistas": 715,
+              "me_gusta": 39,
+              "comentarios": 2
+            },
+            {
+              "corte": "Guardaba cosas de sus víctimas (video 2), 2 de diciembre",
+              "vistas": 410,
+              "me_gusta": 19
+            },
+            {
+              "corte": "Demás cortes publicados (5 al 14 de diciembre)",
+              "vistas": "123 a 157 cada uno"
+            }
+          ],
+          "programados": "19 cortes, del 15 de diciembre al 2 de enero (videos 5 a 9), todos públicos a su hora; los tres cortes del video 2 siguen en pares (uno público y otro en «Solo yo»)."
+        }
       },
       "variacion": {
         "frente_a": "Revisión del 11 de diciembre",
@@ -479,7 +511,8 @@
         "El video 2 sigue siendo el motor del canal: 87 de las 134 horas y 3,2 % de CTR en sugeridos.",
         "Pozzetto recibe la mayor exposición (7.911 impresiones) y convierte poco (1,6 %).",
         "Los cortes no funcionan, salvo el de Escobar (un nombre conocido): el resto suma entre 12 y 20 vistas en YouTube.",
-        "El 99 % del público es nuevo: todavía no hay audiencia que vuelva."
+        "El 99 % del público es nuevo: todavía no hay audiencia que vuelva.",
+        "TikTok rinde más que YouTube Shorts con los mismos cortes: cada corte publicado suma de 123 a 1.266 vistas (en YouTube, de 12 a 20, salvo Escobar). El S01 del video 5 («Esa voz es real», con audio real) llevaba 715 vistas a las 3 horas: el audio real y un gancho de prueba funcionan."
       ],
       "decisiones": [
         "El creador pausa los cortes que solo recortan el video largo: primero los videos de YouTube; al terminarlos, reels propios que cierran invitando al video completo."
