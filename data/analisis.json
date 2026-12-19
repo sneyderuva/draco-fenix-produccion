@@ -529,6 +529,29 @@
       "sin_leer": [
         "TikTok y la retención por video (revisión rápida)."
       ]
+    },
+    {
+      "fecha": "2026-12-19",
+      "tipo": "revisión pedida por el creador",
+      "totales": {
+        "youtube": 1900,
+        "tiktok": 15400,
+        "instagram": 10292,
+        "facebook": 2000,
+        "total": 29592
+      },
+      "pruebas_ab": {
+        "video1_pozzetto": "Terminada (6 al 19 de diciembre), título y miniatura: ganó «Pasó el día despidiéndose y nadie entendió por qué | Caso Pozzetto» con 52,4 % del tiempo de reproducción; «Masacre de Pozzetto: pasó el día…» 30,7 %; «Masacre de Pozzetto: ¿veterano de Vietnam?…» 16,9 %. YouTube dice que todas rindieron bien.",
+        "video5_corrupcion": "En curso (títulos).",
+        "video6_lora": "En curso (títulos).",
+        "video3_chapo_y_video4_tomas": "Sin prueba A/B activa a la vista."
+      },
+      "hallazgos": [
+        "TikTok pasó de 977 vistas semanales a 11.600 en los últimos 7 días (+1.282 %), con 26 compartidos y 14 comentarios: el corte de corrupción judicial («Esa voz es real») suma 6.300 vistas y los otros dos de corrupción, 527 y 452. Se confirma el hallazgo de la indignación.",
+        "Instagram llegó a 10.292 vistas en 30 días (pico de 4.591 el 15 de diciembre) y a 61 seguidores (13 el 14 de diciembre).",
+        "Total sumado de las cuatro redes: 29.592 vistas (el 14 de diciembre eran 10.501).",
+        "Posible publicación doble en TikTok del corte «SP278-2026» (2.000 millones): aparece dos veces (527 y 166 vistas)."
+      ]
     }
   ]
 }

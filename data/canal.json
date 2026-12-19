@@ -4,18 +4,18 @@
   "url": "https://www.youtube.com/@Draco-fenix",
   "lema": "No cuento el crimen. Cuento la investigación.",
   "metricas": {
-    "suscriptores": 9,
+    "suscriptores": 10,
     "horas_reproduccion": 20.1,
     "videos_publicados": 5,
     "videos_90_dias": 5,
     "vistas_shorts_90_dias": 896,
-    "actualizado": "2026-12-14",
-    "fuente": "YouTube Studio, revisión del 14 de diciembre de 2026 (11:05 a. m.)",
+    "actualizado": "2026-12-19",
+    "fuente": "YouTube Studio, 19 de diciembre de 2026",
     "suscriptores_28_dias": 9,
-    "vistas_28_dias": 1705,
-    "horas_28_dias": 133.6,
+    "vistas_28_dias": 1900,
+    "horas_28_dias": 165.9,
     "publico_mensual": 476,
-    "vistas_ultimas_48h": 130,
+    "vistas_ultimas_48h": 67,
     "horas_calificadas_socios": 0,
     "vistas_shorts_calificadas_socios": 350,
     "datos_socios_hasta": "2026-11-30",
@@ -217,7 +217,7 @@
     }
   ],
   "metas_plataformas": {
-    "actualizado": "2026-12-14",
+    "actualizado": "2026-12-19",
     "nota": "Requisitos publicados por cada plataforma o por medios especializados en noviembre de 2026. La elegibilidad final la confirma el panel de monetización de cada app.",
     "plataformas": [
       {
@@ -225,9 +225,9 @@
         "nombre": "TikTok",
         "cuenta": "@dracofenix_",
         "url": "https://www.tiktok.com/@dracofenix_",
-        "seguidores": 14,
+        "seguidores": 25,
         "medida": "seguidores",
-        "fecha_dato": "2026-12-14",
+        "fecha_dato": "2026-12-19",
         "programas": [
           {
             "nombre": "Regalos en LIVE",
@@ -267,9 +267,9 @@
         "nombre": "Instagram",
         "cuenta": "@dracofenix_",
         "url": "https://www.instagram.com/dracofenix_/",
-        "seguidores": 13,
+        "seguidores": 61,
         "medida": "seguidores",
-        "fecha_dato": "2026-12-14",
+        "fecha_dato": "2026-12-19",
         "programas": [
           {
             "nombre": "Regalos en reels",
@@ -308,9 +308,9 @@
         "nombre": "Facebook",
         "cuenta": "Página Draco Fénix",
         "url": "https://www.facebook.com/dracofenix.oficial",
-        "seguidores": 0,
+        "seguidores": 1,
         "medida": "seguidores",
-        "fecha_dato": "2026-12-14",
+        "fecha_dato": "2026-12-19",
         "programas": [
           {
             "nombre": "Estrellas",
@@ -347,43 +347,43 @@
     ]
   },
   "resumen_redes": {
-    "actualizado": "2026-12-14",
+    "actualizado": "2026-12-19",
     "nota": "Cada red mide «vistas» a su manera y con su propio periodo; el total suma las cuatro cifras.",
     "redes": [
       {
         "nombre": "YouTube",
-        "vistas": 1705,
-        "periodo": "16 nov. – 13 dic. (28 días, casi todo el canal)",
-        "seguidores": 9,
+        "vistas": 1900,
+        "periodo": "Desde el inicio del canal, al 18 dic. (cifra redondeada por YouTube: 1,9 mil)",
+        "seguidores": 10,
         "medida": "suscriptores",
-        "destacado": "«Los 7 asesinos más peligrosos de Colombia»: 495 vistas",
+        "destacado": "Pozzetto: 292 vistas; prueba A/B terminada",
         "fuente": "YouTube Studio"
       },
       {
         "nombre": "TikTok",
-        "vistas": 5766,
-        "periodo": "Desde la primera publicación, 30 nov. – 14 dic.",
-        "seguidores": 14,
+        "vistas": 15400,
+        "periodo": "Desde la primera publicación, al 18 dic. (15,4 mil)",
+        "seguidores": 25,
         "medida": "seguidores",
-        "destacado": "«Esa voz es real» (video 5): 2.524 vistas en 3 horas",
+        "destacado": "«Esa voz es real» (corrupción judicial): 6.300 vistas en 5 días",
         "fuente": "TikTok Studio"
       },
       {
         "nombre": "Instagram",
-        "vistas": 2779,
-        "periodo": "14 nov. – 13 dic. (30 días)",
-        "seguidores": 13,
+        "vistas": 10292,
+        "periodo": "19 nov. – 18 dic. (30 días, casi toda la cuenta)",
+        "seguidores": 61,
         "medida": "seguidores",
-        "destacado": "Reel del Chapo Isidro, «cuatro lugares de nacimiento»: 1.200 vistas",
+        "destacado": "Mejor día: 15 de diciembre, 4.591 vistas",
         "fuente": "Meta Business Suite"
       },
       {
         "nombre": "Facebook",
-        "vistas": 251,
-        "periodo": "14 nov. – 13 dic. (30 días)",
-        "seguidores": 0,
+        "vistas": 2000,
+        "periodo": "19 nov. – 18 dic. (30 días; 2,0 mil)",
+        "seguidores": 1,
         "medida": "seguidores",
-        "destacado": "225 espectadores; 32 minutos de reproducción",
+        "destacado": "1.751 espectadores; mejor día el 14 de diciembre (499)",
         "fuente": "Meta Business Suite"
       }
     ]
