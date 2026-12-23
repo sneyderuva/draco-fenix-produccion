@@ -23,10 +23,10 @@
       "nota": "Investigación hecha con la acusación de la Fiscalía (comunicado del 23 de abril de 2026), los dos días de testimonio del acusado y el veredicto del 18 de diciembre: culpable de fraude electrónico y absuelto de los otros cuatro cargos. Sentencia: 25 de junio de 2027."
     },
     "3": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-14",
-      "real": null,
-      "nota": "Material oficial y de licencia libre en el PC (05_Evidencias, con créditos): la acusación completa (US v. Van Dyke), la rueda de prensa de la Casa Blanca del 3 de enero (anuncio y «van en un barco»), fotos oficiales de esa noche, Maduro a bordo del Iwo Jima, el Iwo Jima, Fort Bragg, Caracas y Polymarket. Wikimedia limita la descarga: faltan por bajar algunos videos y fotos de la lista. Faltan también las imágenes de Van Dyke y del tribunal, y las capturas de prensa."
+      "real": "2026-12-23",
+      "nota": "Material real cerrado el 23 de diciembre de 2026: 53 fotos oficiales y de licencia libre, la acusación completa, el audio de la Casa Blanca y cuatro páginas de prensa citadas. Créditos al día en 05_Evidencias."
     },
     "4": {
       "estado": "hecho",
@@ -47,10 +47,10 @@
       "nota": "Títulos (94, 92 y 88) y miniaturas (A «ÉL IBA AHÍ» 91, B «¿QUIÉN FUE?» 92, C «7¢ → $1» 92) aprobados por el creador el 23 de diciembre a las 10:02 a. m. La prueba A/B se configura al subir el video."
     },
     "7": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-24",
-      "real": null,
-      "nota": "Insumos en curso desde el 23 de diciembre: lista de cobertura por frase, gráficos, música y efectos de papel."
+      "real": "2026-12-23",
+      "nota": "Gráficos, documentos resaltados, carpeta 016, música (Kevin MacLeod) y efectos de papel listos el 23 de diciembre de 2026."
     },
     "8": {
       "estado": "hecho",
@@ -65,10 +65,10 @@
       "nota": "Voz limpia el 23 de diciembre de 2026: 48 kHz, −18 LUFS, 11 min 29 s. En la sección 4 se cortó «hacia las dos de la mañana», sin regrabar. Falta insertar el audio real de la Casa Blanca, que entra en el montaje."
     },
     "10": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-28",
       "real": null,
-      "nota": ""
+      "nota": "Corte v1 en 4K armado el 23 de diciembre de 2026 (12:19, 146 planos, −14 LUFS), con subtítulos en español. Segundos: 476 de foto real (157 de ellos oscurecidos bajo un letrero), 149 de gráficos, 97 de texto y 18 de cortinilla. En revisión del creador."
     },
     "11": {
       "estado": "pendiente",
