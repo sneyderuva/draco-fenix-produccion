@@ -83,10 +83,10 @@
       "nota": "Tres cortes programados a las 12:00 p. m. en YouTube, Instagram, Facebook y TikTok: lunes 14 (Cartagena, SxZMMxyHs2I), martes 15 (Palacio, 9DEcOsPhAX0) y miércoles 16 de diciembre (Diputados, GSfKp0p31GI). TikTok se programó directo en TikTok Studio, con la etiqueta de contenido generado por IA. Carrusel de Instagram programado para el jueves 10 a las 6:30 p. m. «Video relacionado» de los tres Shorts (SxZMMxyHs2I, 9DEcOsPhAX0 y GSfKp0p31GI) apunta al video completo desde el 12 de diciembre de 2026 (verificado en YouTube Studio). El carrusel de Instagram salió el jueves 10 a las 6:30 p. m. (Business Suite). Prueba de hora aprobada por el creador el 5 de diciembre de 2026: en YouTube, el Short S01 pasó de las 12:00 p. m. a las 7:00 a. m. del lunes 14 de diciembre (verificado en YouTube Studio); el reel de Instagram y Facebook y el TikTok de ese corte siguen a su hora."
     },
     "13": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-17",
-      "real": null,
-      "nota": "Lo hace la tarea única «Draco Fénix · Análisis del canal» (martes y sábados, 2:33 p. m.): registra las primeras 48 horas, cierra este paso en la primera corrida con 7 días cumplidos desde el estreno (cifras de la primera semana, comparación con los dos videos anteriores y tres lecciones) y vuelve al día 28."
+      "real": "2026-12-23",
+      "nota": "Primera semana (10 al 16 de diciembre): 4 vistas, 55 impresiones, CTR 0 %, duración media 0:40 (5,7 %) y 0,0 horas. La semana más floja: 4 vistas y 55 impresiones, frente a 11 y 95 del video 3 y 193 y 7.630 de Pozzetto. Lecciones: 1) El título genérico («Las 7 peores tomas de rehenes…») no nombra ningún caso que la gente busque. 2) Un top no basta por sí solo: el del video 2 llevaba nombres conocidos. 3) Con 55 impresiones no hay muestra para juzgar el contenido: el problema es de entrega y de empaque. Falta el punto del día 28, que se registra sin reabrir este paso."
     }
   },
   "fuentes": [
@@ -382,7 +382,40 @@
     "short_s02": "https://youtube.com/shorts/9DEcOsPhAX0",
     "short_s03": "https://youtube.com/shorts/GSfKp0p31GI"
   },
-  "metricas": null,
+  "metricas": {
+    "vistas": 13,
+    "ctr_pct": 0.8,
+    "retencion_pct": 44,
+    "actualizado": "2026-12-23",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 22 de diciembre)",
+    "impresiones": 129,
+    "duracion_media": "5:05",
+    "horas_reproduccion": 0.9,
+    "suscriptores_ganados": 0,
+    "comentarios": 0,
+    "prueba_ab": "En curso, sin ganador todavía.",
+    "restricciones": "Ninguna visible en la lista de contenido.",
+    "puntos_de_control": {
+      "semana_1": {
+        "fecha": "2026-12-23",
+        "lectura": "23 de diciembre de 2026, 9:25 a. m. (Bogotá)",
+        "nota": "Primeros 7 días (10 al 16 de diciembre), leídos en modo avanzado.",
+        "vistas": 4,
+        "impresiones": 55,
+        "ctr_pct": 0,
+        "duracion_media": "0:40",
+        "visto_pct": 5.7,
+        "horas_reproduccion": 0.0,
+        "suscriptores_ganados": 0,
+        "comparacion": "La semana más floja: 4 vistas y 55 impresiones, frente a 11 y 95 del video 3 y 193 y 7.630 de Pozzetto.",
+        "lecciones": [
+          "El título genérico («Las 7 peores tomas de rehenes…») no nombra ningún caso que la gente busque.",
+          "Un top no basta por sí solo: el del video 2 llevaba nombres conocidos.",
+          "Con 55 impresiones no hay muestra para juzgar el contenido: el problema es de entrega y de empaque."
+        ]
+      }
+    }
+  },
   "bitacora": [
     {
       "fecha": "2026-11-28",
@@ -479,6 +512,10 @@
     {
       "fecha": "2026-12-12",
       "texto": "Video 4 público desde el jueves 10 de diciembre, 6:00 p. m. (verificado el 12 de diciembre en YouTube Studio: público, sin avisos, prueba A/B en curso, hasta 1080p). Carrusel de Instagram publicado el 10 de diciembre a las 6:30 p. m. «Video relacionado» de los tres Shorts apuntado al video completo."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Análisis del canal: semana 1 registrada y paso 13 cerrado. Hoy suma 13 vistas."
     }
   ],
   "contexto": "Cuarto video y segundo top 7 del canal, después de «Los 7 asesinos más peligrosos de Colombia» (29 de noviembre). Nace de la toma del Éxito de Cartagena (24 y 25 de noviembre de 2026), que disparó las búsquedas de «rehenes». Dos casos son del M-19 y varios de las FARC y el ELN: cada hecho va con su fuente judicial o de memoria histórica, sin opiniones políticas. En La María había niños entre los rehenes: solo el hecho y la cifra. Nada de cuerpos ni heridas en pantalla.",

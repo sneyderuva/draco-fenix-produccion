@@ -117,7 +117,34 @@
     "short_s03": "https://youtube.com/shorts/yJYiLxIQ1HA",
     "short_s04": "https://youtube.com/shorts/Ddj7QURBocA"
   },
-  "metricas": null,
+  "metricas": {
+    "vistas": 48,
+    "ctr_pct": 2.2,
+    "retencion_pct": 33,
+    "actualizado": "2026-12-23",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 22 de diciembre)",
+    "impresiones": 557,
+    "duracion_media": "4:53",
+    "horas_reproduccion": 1.2,
+    "suscriptores_ganados": 1,
+    "comentarios": 0,
+    "prueba_ab": "En curso, sin ganador todavía.",
+    "restricciones": "Ninguna visible en la lista de contenido.",
+    "puntos_de_control": {
+      "48h": {
+        "fecha": "2026-12-23",
+        "lectura": "23 de diciembre de 2026, 9:25 a. m. (Bogotá)",
+        "nota": "Primera lectura después del estreno: 2 días y 15 horas.",
+        "vistas": 48,
+        "impresiones": 557,
+        "ctr_pct": 2.2,
+        "duracion_media": "4:53",
+        "visto_pct": 33,
+        "horas_reproduccion": 1.2,
+        "suscriptores_ganados": 1
+      }
+    }
+  },
   "bitacora": [
     {
       "fecha": "2026-12-02",
@@ -214,6 +241,10 @@
     {
       "fecha": "2026-12-23",
       "texto": "Prueba A/B en curso, sin ganador (faltan unos 11 días según YouTube). Desde el estreno: 573 impresiones, 46 vistas y 2,3 % de CTR; 73,9 % de las vistas llega por funciones de exploración."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Análisis del canal: primera lectura registrada (48 vistas, 557 impresiones, CTR 2,2 %)."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."

@@ -143,7 +143,34 @@
     "short_s04": "https://youtube.com/shorts/sd5lsX4cI5c",
     "short_s01_anterior_privado": "https://youtube.com/shorts/Yq7s1o4u8b0"
   },
-  "metricas": null,
+  "metricas": {
+    "vistas": 14,
+    "ctr_pct": 1.2,
+    "retencion_pct": 55,
+    "actualizado": "2026-12-23",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 22 de diciembre)",
+    "impresiones": 83,
+    "duracion_media": "7:53",
+    "horas_reproduccion": 0.7,
+    "suscriptores_ganados": 0,
+    "comentarios": 0,
+    "prueba_ab": "En curso, sin ganador todavía.",
+    "restricciones": "Ninguna visible en la lista de contenido.",
+    "puntos_de_control": {
+      "48h": {
+        "fecha": "2026-12-23",
+        "lectura": "23 de diciembre de 2026, 9:25 a. m. (Bogotá)",
+        "nota": "Primera lectura después del estreno: 5 días y 15 horas.",
+        "vistas": 14,
+        "impresiones": 83,
+        "ctr_pct": 1.2,
+        "duracion_media": "7:53",
+        "visto_pct": 55,
+        "horas_reproduccion": 0.7,
+        "suscriptores_ganados": 0
+      }
+    }
+  },
   "bitacora": [
     {
       "fecha": "2026-11-30",
@@ -264,6 +291,10 @@
     {
       "fecha": "2026-12-17",
       "texto": "Publicado a las 6:00 p. m. Prueba A/B de títulos en ejecución y «Video relacionado» puesto en los cuatro Shorts. Business Suite no se pudo revisar: el Chrome disponible no tenía la sesión de Meta abierta (carrusel e historias sin confirmar)."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Análisis del canal: primera lectura registrada (14 vistas, 83 impresiones, CTR 1,2 %). En TikTok, dos cortes de la familia Lora suman unas 39.000 vistas; en YouTube el video largo lleva 14."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas.",

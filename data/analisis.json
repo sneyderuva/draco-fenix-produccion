@@ -552,6 +552,113 @@
         "Total sumado de las cuatro redes: 29.592 vistas (el 14 de diciembre eran 10.501).",
         "Posible publicación doble en TikTok del corte «SP278-2026» (2.000 millones): aparece dos veces (527 y 166 vistas)."
       ]
+    },
+    {
+      "fecha": "2026-12-23",
+      "lectura": "23 de diciembre de 2026, 9:25 a. m. (Bogotá)",
+      "tipo": "Revisión general pedida por el creador («Ejecuta la tarea en este momento»), hecha en la conversación con el método de la tarea.",
+      "totales": {
+        "youtube": 2364,
+        "tiktok": 55400,
+        "instagram": 27873,
+        "facebook": 2869,
+        "total": 88506
+      },
+      "variacion": {
+        "desde": "2026-12-19",
+        "youtube": "+464 (la cifra anterior estaba redondeada)",
+        "tiktok": "+40.000 (antes 15.400 en el panel; ahora suma de publicaciones)",
+        "instagram": "+17.581",
+        "facebook": "+869",
+        "total": "de 29.592 a 88.506"
+      },
+      "seguidores": {
+        "youtube": 11,
+        "tiktok": 155,
+        "instagram": 160,
+        "facebook": 1
+      },
+      "monetizacion_youtube": "11 de 500 suscriptores y 145 de 3.000 horas calificadas (datos al 18 de diciembre).",
+      "videos": [
+        {
+          "id": "001",
+          "vistas": 316,
+          "impresiones": 8510,
+          "ctr_pct": 1.5,
+          "duracion_media": "11:30",
+          "horas": 58.1
+        },
+        {
+          "id": "002",
+          "vistas": 621,
+          "impresiones": 4271,
+          "ctr_pct": 3.0,
+          "duracion_media": "10:56",
+          "horas": 104.7
+        },
+        {
+          "id": "003",
+          "vistas": 44,
+          "impresiones": 634,
+          "ctr_pct": 3.6,
+          "duracion_media": "5:32",
+          "horas": 3.3
+        },
+        {
+          "id": "004",
+          "vistas": 13,
+          "impresiones": 129,
+          "ctr_pct": 0.8,
+          "duracion_media": "5:05",
+          "horas": 0.9
+        },
+        {
+          "id": "005",
+          "vistas": 19,
+          "impresiones": 53,
+          "ctr_pct": 17.0,
+          "duracion_media": "4:53",
+          "horas": 1.1
+        },
+        {
+          "id": "006",
+          "vistas": 14,
+          "impresiones": 83,
+          "ctr_pct": 1.2,
+          "duracion_media": "7:53",
+          "horas": 0.7
+        },
+        {
+          "id": "007",
+          "vistas": 48,
+          "impresiones": 557,
+          "ctr_pct": 2.2,
+          "duracion_media": "4:53",
+          "horas": 1.2
+        }
+      ],
+      "hallazgos": [
+        "La familia Lora es el caso más visto en vertical: 24.000 y 15.000 vistas en TikTok y 12.470 en Instagram. TikTok pasó de 25 a 155 seguidores e Instagram de 61 a 160 en cuatro días.",
+        "Esa atención no llega a YouTube: el video largo del mismo caso lleva 14 vistas.",
+        "YouTube casi no muestra los videos 4, 5 y 6 (entre 53 y 129 impresiones), frente a 8.510 de Pozzetto y 4.271 del top 7.",
+        "Los videos 1 y 2 dan el 91 % de las horas del canal y su curva se aplanó en los últimos días.",
+        "Los casos con víctimas colombianas conocidas e impunidad superan a los internacionales en las redes verticales."
+      ],
+      "acciones": [
+        "Llevar el público de los cortes virales al video de la familia Lora: comentario con el título del video y respuesta a quien preguntó qué pasó con el caso (espera aprobación).",
+        "Hacer un reel propio de seguimiento del caso Lora como primera pieza de los reels propios.",
+        "Para los videos 16 y 10, títulos con el nombre que la gente busca, y cortes que abran con la víctima, la persona o la pregunta, no con la fecha."
+      ],
+      "alertas": [
+        "En TikTok hay dos cortes publicados dos veces el mismo día y a la misma hora: «Según la Fiscalía, es la voz…» (14 de diciembre) y «En esta investigación…» (22 de diciembre). La segunda copia se creó segundos antes de la hora programada, pero no figura en vidIQ ni en la lista de TikTok Studio: el origen queda por identificar y podría repetirse.",
+        "El resumen semanal de Meta (13 al 19 de diciembre) cuenta 0 historias de Instagram: falta confirmar si salieron las de los videos 5 y 6."
+      ],
+      "sin_leer": [
+        "Porcentaje por variante de las pruebas A/B terminadas de los videos 2 y 3.",
+        "Retención de los videos 4 a 7 en el segundo 30 y puntos de caída por bloque.",
+        "Retención de cada reel y de cada TikTok.",
+        "Comentarios de YouTube, Instagram y Facebook."
+      ]
     }
   ]
 }

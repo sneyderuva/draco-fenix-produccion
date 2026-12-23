@@ -83,10 +83,10 @@
       "nota": "Carrusel de Instagram (6 láminas) aprobado y programado en Meta Business Suite para el domingo 6 de diciembre a las 6:30 p. m. «Video relacionado» de los cuatro Shorts (lXiD-c0AssE, btJnt_yu3KI, Ao9vpGGy1hw y BZ_8TnJVwyw) apunta al video completo desde el 12 de diciembre de 2026 (verificado en YouTube Studio). TikTok: los cuatro cortes quedaron programados directo en TikTok Studio el 30 de noviembre (8, 9, 11 y 12 de diciembre, 12:00 p. m., con etiqueta de contenido generado por IA). Miniaturas: prueba A/B nueva con tres miniaturas de fotos reales («ANTES DEL CHAPO» con fondo del operativo, «ANTES DEL CHAPO» primera versión y «$5 MILLONES»), 84, 84 y 85 en vidIQ; reemplaza la prueba anterior. Prueba de hora aprobada por el creador el 5 de diciembre de 2026: en YouTube, el Short S01 pasó de las 12:00 p. m. a las 7:00 a. m. del martes 8 de diciembre (verificado en YouTube Studio); el reel de Instagram y Facebook y el TikTok de ese corte siguen a su hora."
     },
     "13": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-13",
-      "real": null,
-      "nota": "Lo hace la tarea única «Draco Fénix · Análisis del canal» (martes y sábados, 2:33 p. m.): registra las primeras 48 horas, cierra este paso en la primera corrida con 7 días cumplidos desde el estreno (cifras de la primera semana, comparación con los dos videos anteriores y tres lecciones) y vuelve al día 28."
+      "real": "2026-12-23",
+      "nota": "Primera semana (6 al 12 de diciembre): 11 vistas, 95 impresiones, CTR 4,2 %, duración media 5:44 (30,5 %) y 0,8 horas. Frente a los videos 1 y 2: 95 impresiones en la semana (7.630 y 379) y la retención más baja de los tres (30,5 % frente a 38,2 % y 57,0 %), con el mejor CTR (4,2 %). Lecciones: 1) El público que hace clic se va: el caso mexicano con muchos datos de expediente retiene menos que los casos colombianos. 2) Las impresiones suben despacio y sin parar (637 al día 17): conviene dejarlo correr. 3) 19 minutos son demasiados para este tema; se mantiene la meta de 12 a 15. Falta el punto del día 28, que se registra sin reabrir este paso."
     }
   },
   "fuentes": [
@@ -185,7 +185,40 @@
     "short_s03": "https://youtube.com/shorts/Ao9vpGGy1hw",
     "short_s04": "https://youtube.com/shorts/BZ_8TnJVwyw"
   },
-  "metricas": null,
+  "metricas": {
+    "vistas": 44,
+    "ctr_pct": 3.6,
+    "retencion_pct": 29,
+    "actualizado": "2026-12-23",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 22 de diciembre)",
+    "impresiones": 634,
+    "duracion_media": "5:32",
+    "horas_reproduccion": 3.3,
+    "suscriptores_ganados": 0,
+    "comentarios": 0,
+    "prueba_ab": "Terminada (6 al 20 de diciembre).",
+    "restricciones": "Ninguna visible en la lista de contenido.",
+    "puntos_de_control": {
+      "semana_1": {
+        "fecha": "2026-12-23",
+        "lectura": "23 de diciembre de 2026, 9:25 a. m. (Bogotá)",
+        "nota": "Primeros 7 días (6 al 12 de diciembre), leídos en modo avanzado.",
+        "vistas": 11,
+        "impresiones": 95,
+        "ctr_pct": 4.2,
+        "duracion_media": "5:44",
+        "visto_pct": 30.5,
+        "horas_reproduccion": 0.8,
+        "suscriptores_ganados": 0,
+        "comparacion": "Frente a los videos 1 y 2: 95 impresiones en la semana (7.630 y 379) y la retención más baja de los tres (30,5 % frente a 38,2 % y 57,0 %), con el mejor CTR (4,2 %).",
+        "lecciones": [
+          "El público que hace clic se va: el caso mexicano con muchos datos de expediente retiene menos que los casos colombianos.",
+          "Las impresiones suben despacio y sin parar (637 al día 17): conviene dejarlo correr.",
+          "19 minutos son demasiados para este tema; se mantiene la meta de 12 a 15."
+        ]
+      }
+    }
+  },
   "bitacora": [
     {
       "fecha": "2026-11-26",
@@ -322,6 +355,10 @@
     {
       "fecha": "2026-12-12",
       "texto": "Video 3 público desde el domingo 6 de diciembre, 6:00 p. m. (verificado el 12 de diciembre en YouTube Studio: público, sin avisos, prueba A/B en curso, hasta 1080p). Carrusel de Instagram publicado el 6 de diciembre a las 6:30 p. m. «Video relacionado» de los cuatro Shorts apuntado al video completo."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Análisis del canal: semana 1 registrada y paso 13 cerrado. Hoy suma 44 vistas."
     }
   ],
   "contexto": "Tercer video del canal y primero fuera de Colombia. El caso sigue abierto (juicio en México y extradición pedida por EE. UU.), así que el video lleva fecha de corte.",
