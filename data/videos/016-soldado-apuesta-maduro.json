@@ -1,184 +1,184 @@
 {
- "id": "016-soldado-apuesta-maduro",
- "numero": 16,
- "caso": "El soldado que apostó por la captura de Maduro (Polymarket, 2025-2026)",
- "titulo_trabajo": "Apostó a la captura de Maduro… y él estaba en la operación",
- "titulo_nota": "Título de trabajo; los títulos de la prueba A/B se proponen y se califican en el paso 6.",
- "angulo": "Un sargento maestro de las Fuerzas Especiales de EE. UU. que ayudó a planear la Operación Absolute Resolve abre una cuenta en Polymarket, apuesta unos 33.000 dólares en 13 apuestas a que Maduro cae y gana cerca de 410.000. La investigación sigue el rastro: las apuestas de última hora, el dinero que pasa por una bóveda cripto y una cuenta de corretaje, la cuenta que intenta borrar y el primer caso penal de información privilegiada en un mercado de predicción. Es un proceso abierto: se dice «acusado» y «la Fiscalía sostiene»; se declaró no culpable.",
- "duracion_objetivo_min": 13,
- "formato": "Caso único (elegido por el creador el 7 de diciembre de 2026): entrada corta con material real, «Soy Draco Fénix…», expedientes por etapa (la operación, las apuestas, el rastro del dinero, la acusación, el juicio) y cierre con el veredicto o el estado del proceso.",
- "demanda": "Caso de actualidad: el juicio empezó el 7 de diciembre de 2026 en el tribunal federal de Manhattan, con cobertura de Reuters, ABC, NBC y la prensa latinoamericana. Pendiente de medir en vidIQ (quedan 30 créditos; se renuevan el 26 de diciembre).",
- "fecha_publicacion_plan": "2026-12-31",
- "pasos": {
-  "1": {
-   "estado": "hecho",
-   "plan": "2026-12-07",
-   "real": "2026-12-07",
-   "nota": "Tema y formato aprobados por el creador el 7 de diciembre de 2026: caso único, «lo antes posible». Sale el jueves 31 de diciembre, en el lugar del video 10 (Lista Clinton pasa al 3 de enero), para no desprogramar los videos 8 y 9."
+  "id": "016-soldado-apuesta-maduro",
+  "numero": 16,
+  "caso": "El soldado que apostó por la captura de Maduro (Polymarket, 2025-2026)",
+  "titulo_trabajo": "Apostó a la captura de Maduro… y él estaba en la operación",
+  "titulo_nota": "Título de trabajo; los títulos de la prueba A/B se proponen y se califican en el paso 6.",
+  "angulo": "Un sargento maestro de las Fuerzas Especiales de EE. UU. que ayudó a planear la Operación Absolute Resolve abre una cuenta en Polymarket, apuesta unos 33.000 dólares en 13 apuestas a que Maduro cae y gana cerca de 410.000. La investigación sigue el rastro: las apuestas de última hora, el dinero que pasa por una bóveda cripto y una cuenta de corretaje, la cuenta que intenta borrar y el primer caso penal de información privilegiada en un mercado de predicción. Es un proceso abierto: se dice «acusado» y «la Fiscalía sostiene»; se declaró no culpable.",
+  "duracion_objetivo_min": 13,
+  "formato": "Caso único (elegido por el creador el 7 de diciembre de 2026): entrada corta con material real, «Soy Draco Fénix…», expedientes por etapa (la operación, las apuestas, el rastro del dinero, la acusación, el juicio) y cierre con el veredicto o el estado del proceso.",
+  "demanda": "Caso de actualidad: el juicio empezó el 7 de diciembre de 2026 en el tribunal federal de Manhattan, con cobertura de Reuters, ABC, NBC y la prensa latinoamericana. Pendiente de medir en vidIQ (quedan 30 créditos; se renuevan el 26 de diciembre).",
+  "fecha_publicacion_plan": "2026-12-31",
+  "pasos": {
+    "1": {
+      "estado": "hecho",
+      "plan": "2026-12-07",
+      "real": "2026-12-07",
+      "nota": "Tema y formato aprobados por el creador el 7 de diciembre de 2026: caso único, «lo antes posible». Sale el jueves 31 de diciembre, en el lugar del video 10 (Lista Clinton pasa al 3 de enero), para no desprogramar los videos 8 y 9."
+    },
+    "2": {
+      "estado": "hecho",
+      "plan": "2026-12-12",
+      "real": "2026-12-23",
+      "nota": "Investigación hecha con la acusación de la Fiscalía (comunicado del 23 de abril de 2026), los dos días de testimonio del acusado y el veredicto del 18 de diciembre: culpable de fraude electrónico y absuelto de los otros cuatro cargos. Sentencia: 25 de junio de 2027."
+    },
+    "3": {
+      "estado": "en_curso",
+      "plan": "2026-12-14",
+      "real": null,
+      "nota": "Material oficial y de licencia libre en el PC (05_Evidencias, con créditos): la acusación completa (US v. Van Dyke), la rueda de prensa de la Casa Blanca del 3 de enero (anuncio y «van en un barco»), fotos oficiales de esa noche, Maduro a bordo del Iwo Jima, el Iwo Jima, Fort Bragg, Caracas y Polymarket. Wikimedia limita la descarga: faltan por bajar algunos videos y fotos de la lista. Faltan también las imágenes de Van Dyke y del tribunal, y las capturas de prensa."
+    },
+    "4": {
+      "estado": "hecho",
+      "plan": "2026-12-21",
+      "real": "2026-12-23",
+      "nota": "Todos los datos de la voz verificados. La acusación completa confirma las 13 apuestas (del 27 de diciembre al 2 de enero, la última hacia las 9:58 p. m. del este), los 33.934 dólares, los montos, la VPN, la ganancia de 409.881, la bóveda, la cuenta de inversiones y los correos. Salieron dos datos: la salida de Fort Bragg el 15 de diciembre (una sola fuente) y el regreso «hacia las dos de la mañana» (no cuadra con la cronología pública, 2:01 a 4:29)."
+    },
+    "5": {
+      "estado": "hecho",
+      "plan": "2026-12-22",
+      "real": "2026-12-23",
+      "nota": "Guion aprobado por el creador el 23 de diciembre de 2026 (7:49 a. m.: «aprobado»). En 02_Guion del PC."
+    },
+    "6": {
+      "estado": "hecho",
+      "plan": "2026-12-23",
+      "real": "2026-12-23",
+      "nota": "Títulos (94, 92 y 88) y miniaturas (A «ÉL IBA AHÍ» 91, B «¿QUIÉN FUE?» 92, C «7¢ → $1» 92) aprobados por el creador el 23 de diciembre a las 10:02 a. m. La prueba A/B se configura al subir el video."
+    },
+    "7": {
+      "estado": "en_curso",
+      "plan": "2026-12-24",
+      "real": null,
+      "nota": "Insumos en curso desde el 23 de diciembre: lista de cobertura por frase, gráficos, música y efectos de papel."
+    },
+    "8": {
+      "estado": "hecho",
+      "plan": "2026-12-25",
+      "real": "2026-12-23",
+      "nota": "Voz grabada el 23 de diciembre de 2026 en ElevenLabs (David, Eleven v4, ajustes del canal): 10 secciones, una toma cada una, 5.372 créditos. Revisada contra el guion con dos transcriptores."
+    },
+    "9": {
+      "estado": "hecho",
+      "plan": "2026-12-26",
+      "real": "2026-12-23",
+      "nota": "Voz limpia el 23 de diciembre de 2026: 48 kHz, −18 LUFS, 11 min 29 s. En la sección 4 se cortó «hacia las dos de la mañana», sin regrabar. Falta insertar el audio real de la Casa Blanca, que entra en el montaje."
+    },
+    "10": {
+      "estado": "pendiente",
+      "plan": "2026-12-28",
+      "real": null,
+      "nota": ""
+    },
+    "11": {
+      "estado": "pendiente",
+      "plan": "2026-12-29",
+      "real": null,
+      "nota": ""
+    },
+    "12": {
+      "estado": "pendiente",
+      "plan": "2026-12-30",
+      "real": null,
+      "nota": ""
+    },
+    "13": {
+      "estado": "pendiente",
+      "plan": "2027-01-07",
+      "real": null,
+      "nota": ""
+    }
   },
-  "2": {
-   "estado": "hecho",
-   "plan": "2026-12-12",
-   "real": "2026-12-23",
-   "nota": "Investigación hecha con la acusación de la Fiscalía (comunicado del 23 de abril de 2026), los dos días de testimonio del acusado y el veredicto del 18 de diciembre: culpable de fraude electrónico y absuelto de los otros cuatro cargos. Sentencia: 25 de junio de 2027."
-  },
-  "3": {
-   "estado": "en_curso",
-   "plan": "2026-12-14",
-   "real": null,
-   "nota": "Material oficial y de licencia libre en el PC (05_Evidencias, con créditos): la acusación completa (US v. Van Dyke), la rueda de prensa de la Casa Blanca del 3 de enero (anuncio y «van en un barco»), fotos oficiales de esa noche, Maduro a bordo del Iwo Jima, el Iwo Jima, Fort Bragg, Caracas y Polymarket. Wikimedia limita la descarga: faltan por bajar algunos videos y fotos de la lista. Faltan también las imágenes de Van Dyke y del tribunal, y las capturas de prensa."
-  },
-  "4": {
-   "estado": "hecho",
-   "plan": "2026-12-21",
-   "real": "2026-12-23",
-   "nota": "Todos los datos de la voz verificados. La acusación completa confirma las 13 apuestas (del 27 de diciembre al 2 de enero, la última hacia las 9:58 p. m. del este), los 33.934 dólares, los montos, la VPN, la ganancia de 409.881, la bóveda, la cuenta de inversiones y los correos. Salieron dos datos: la salida de Fort Bragg el 15 de diciembre (una sola fuente) y el regreso «hacia las dos de la mañana» (no cuadra con la cronología pública, 2:01 a 4:29)."
-  },
-  "5": {
-   "estado": "hecho",
-   "plan": "2026-12-22",
-   "real": "2026-12-23",
-   "nota": "Guion aprobado por el creador el 23 de diciembre de 2026 (7:49 a. m.: «aprobado»). En 02_Guion del PC."
-  },
-  "6": {
-   "estado": "espera",
-   "plan": "2026-12-23",
-   "real": null,
-   "nota": "Títulos calificados en vidIQ el 23 de diciembre de 2026 (mínimo pedido por el creador: 88): 1) «Apostó 33.000 dólares a la caída de Maduro. Él iba en la operación» (94); 2) «El soldado que apostó por la captura de Maduro y ganó 400.000 dólares» (92); 3) «Ganó 400.000 dólares con la captura de Maduro: así lo descubrieron» (88). Descartados: «Apostó a que Maduro caía. Él iba en la operación» (85), «El soldado que apostó a que Maduro caía… y luego fue a capturarlo» (84) y «Sabía que iban por Maduro y apostó: el soldado que ganó 400.000 dólares» (84). Títulos aprobados por el creador (9:08 a. m.). Miniaturas calificadas en vidIQ, cada una con su título: A «ÉL IBA AHÍ» con el título 1 (91), B «¿QUIÉN FUE?» con el título 3 (92) y C «7¢ → $1» con el título 2 (92). Solo llevan la foto oficial del USS Iwo Jima (U.S. Navy, 2008, dominio público) y datos de la acusación; sin caras. En 08_Miniatura del PC. Esperan el visto bueno del creador."
-  },
-  "7": {
-   "estado": "pendiente",
-   "plan": "2026-12-24",
-   "real": null,
-   "nota": ""
-  },
-  "8": {
-   "estado": "hecho",
-   "plan": "2026-12-25",
-   "real": "2026-12-23",
-   "nota": "Voz grabada el 23 de diciembre de 2026 en ElevenLabs (David, Eleven v4, ajustes del canal): 10 secciones, una toma cada una, 5.372 créditos. Revisada contra el guion con dos transcriptores."
-  },
-  "9": {
-   "estado": "hecho",
-   "plan": "2026-12-26",
-   "real": "2026-12-23",
-   "nota": "Voz limpia el 23 de diciembre de 2026: 48 kHz, −18 LUFS, 11 min 29 s. En la sección 4 se cortó «hacia las dos de la mañana», sin regrabar. Falta insertar el audio real de la Casa Blanca, que entra en el montaje."
-  },
-  "10": {
-   "estado": "pendiente",
-   "plan": "2026-12-28",
-   "real": null,
-   "nota": ""
-  },
-  "11": {
-   "estado": "pendiente",
-   "plan": "2026-12-29",
-   "real": null,
-   "nota": ""
-  },
-  "12": {
-   "estado": "pendiente",
-   "plan": "2026-12-30",
-   "real": null,
-   "nota": ""
-  },
-  "13": {
-   "estado": "pendiente",
-   "plan": "2027-01-07",
-   "real": null,
-   "nota": ""
-  }
- },
- "fuentes": [
-  {
-   "titulo": "Fiscalía del Distrito Sur de Nueva York: «U.S. Soldier Charged With Using Classified Information To Profit From Prediction Market Bets» (comunicado 26-109, 23 de abril de 2026)",
-   "url": "https://www.justice.gov/usao-sdny/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
-   "nota": "Leída (texto completo). Fuente oficial principal: cifras, fechas, cargos y declaraciones."
-  },
-  {
-   "titulo": "Departamento de Justicia (Oficina de Asuntos Públicos), mismo comunicado",
-   "url": "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
-   "nota": "Por leer. Desde la nube justice.gov pide verificación: se abre en el Chrome del PC."
-  },
-  {
-   "titulo": "PBS NewsHour / AP: «U.S. soldier charged with using classified intel to win more than $400K in bet on Maduro raid» (23 de abril de 2026)",
-   "url": "https://www.pbs.org/newshour/nation/u-s-soldier-charged-with-using-classified-intel-to-win-more-than-400k-in-bet-on-maduro-raid",
-   "nota": "Leída."
-  },
-  {
-   "titulo": "Military Times / Reuters: «US soldier faces trial on charges of gambling on Maduro ouster» (7 de diciembre de 2026)",
-   "url": "https://www.militarytimes.com/news/2026/12/07/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster/",
-   "nota": "Leída: jueza Margaret Garnett, juicio de menos de dos semanas, defensa de Mark Geragos («la información estaba por ahí»), Polymarket alertó a las autoridades."
-  },
-  {
-   "titulo": "ABC News: «Jury selection starts in trial of soldier who placed Polymarket bets on Maduro raid» (7 de diciembre de 2026)",
-   "url": "https://abcnews.com/US/jury-selection-starts-trial-soldier-polymarket-bets-maduro/story?id=138722113",
-   "nota": "Leída: no culpable; moción de la defensa para desestimar (los contratos no serían swaps) rechazada."
-  },
-  {
-   "titulo": "Debevoise & Plimpton: análisis de los cargos penales y de la demanda paralela de la CFTC (abril de 2026)",
-   "url": "https://www.debevoise.com/insights/publications/2026/04/polymarket-insider-trading-charges-illustrate-doj",
-   "nota": "Leída: cinco cargos, primera demanda de la CFTC por información privilegiada en contratos de eventos."
-  },
-  {
-   "titulo": "El Espectador: «Escándalo en Polymarket: soldado involucrado en captura de Maduro apostó y se hizo rico»",
-   "url": "https://www.elespectador.com/mundo/venezuela/escandalo-en-polymarket-soldado-involucrado-en-captura-de-maduro-aposto-y-se-hizo-rico-ya-fue-arrestado/",
-   "nota": "Por leer: cobertura en español para el público del canal."
-  },
-  {
-   "titulo": "BBC Mundo (vía La Prensa): «El apostador anónimo que ganó US$436.000 con la captura de Nicolás Maduro» (enero de 2026)",
-   "url": "https://www.prensa.com/bbc/el-apostador-anonimo-que-gano-us436000-con-la-captura-de-nicolas-maduro/",
-   "nota": "Por leer: la apuesta cuando aún era anónima, antes de la acusación. Cifra distinta (436.000): se aclara cuál es la de la Fiscalía."
-  },
-  {
-   "titulo": "ABC News: veredicto (18 de diciembre de 2026)",
-   "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
-   "nota": "Leída."
-  },
-  {
-   "titulo": "ABC News: testimonio del acusado (15 de diciembre de 2026)",
-   "url": "https://abcnews.com/US/soldier-charged-polymarket-bets-testifies-defense/story?id=138949848",
-   "nota": "Leída."
-  },
-  {
-   "titulo": "PBS NewsHour / AP: condena por fraude electrónico",
-   "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
-   "nota": "Leída: el jurado dio por probado el uso de información confidencial."
-  },
-  {
-   "titulo": "CBS News: montos de las apuestas y testimonio",
-   "url": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
-   "nota": "Leída."
-  },
-  {
-   "titulo": "Lawyer Herald: análisis del veredicto (21 de diciembre de 2026)",
-   "url": "https://www.lawyerherald.com/articles/64247/20261221/polymarket-insider-case-ends-wire-fraud-verdict-leaving-swap-question-open.htm",
-   "nota": "Leída."
-  }
- ],
- "enlaces": {},
- "metricas": null,
- "bitacora": [
-  {
-   "fecha": "2026-12-07",
-   "texto": "El creador pide un video sobre el soldado que apostó por la captura de Maduro, «lo antes posible», como caso único. Queda para el jueves 31 de diciembre de 2026 (en el lugar de la Lista Clinton, que pasa al domingo 3 de enero; «El robo del siglo» pasa al jueves 21 de enero). Ese mismo día empezó el juicio en Manhattan."
-  },
-  {
-   "fecha": "2026-12-23",
-   "texto": "Con el veredicto del 18 de diciembre se cerró la investigación y el guion v1 quedó enviado al creador para su aprobación."
-  },
-  {
-   "fecha": "2026-12-23",
-   "texto": "Guion v2: datos pendientes cerrados con segunda fuente y dos frases corregidas."
-  },
-  {
-   "fecha": "2026-12-23",
-   "texto": "Guion aprobado, datos verificados con la acusación completa, voz grabada y limpia (11 min 29 s, 5.372 créditos) y primera entrega de material real oficial. Sigue: completar evidencias, miniaturas y montaje."
-  },
-  {
-   "fecha": "2026-12-23",
-   "texto": "Tres miniaturas diseñadas y calificadas en vidIQ (91, 92 y 92) para la prueba A/B."
-  }
- ],
- "contexto": "Decimosexto video del tablero, en el lugar del jueves 31 de diciembre de 2026 (Nochevieja). Veredicto del 18 de diciembre de 2026: Gannon Ken Van Dyke, culpable de fraude electrónico y absuelto de otros cuatro cargos; la sentencia es el 25 de junio de 2027 y puede apelar. Lo que el jurado no dio por probado se dice «según la Fiscalía». La foto del acusado en cubierta, de uniforme y con un fusil, viene de la acusación: sale sin difuminar (persona del caso), con su fuente; los demás militares de las fotos oficiales se difuminan. Material real primero: comunicado y acusación de la Fiscalía, demanda de la CFTC, fotos y videos oficiales de la Operación Absolute Resolve (Casa Blanca, Departamento de Guerra), capturas del mercado de Polymarket y dibujos del tribunal publicados por la prensa como evidencia citada."
+  "fuentes": [
+    {
+      "titulo": "Fiscalía del Distrito Sur de Nueva York: «U.S. Soldier Charged With Using Classified Information To Profit From Prediction Market Bets» (comunicado 26-109, 23 de abril de 2026)",
+      "url": "https://www.justice.gov/usao-sdny/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
+      "nota": "Leída (texto completo). Fuente oficial principal: cifras, fechas, cargos y declaraciones."
+    },
+    {
+      "titulo": "Departamento de Justicia (Oficina de Asuntos Públicos), mismo comunicado",
+      "url": "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
+      "nota": "Por leer. Desde la nube justice.gov pide verificación: se abre en el Chrome del PC."
+    },
+    {
+      "titulo": "PBS NewsHour / AP: «U.S. soldier charged with using classified intel to win more than $400K in bet on Maduro raid» (23 de abril de 2026)",
+      "url": "https://www.pbs.org/newshour/nation/u-s-soldier-charged-with-using-classified-intel-to-win-more-than-400k-in-bet-on-maduro-raid",
+      "nota": "Leída."
+    },
+    {
+      "titulo": "Military Times / Reuters: «US soldier faces trial on charges of gambling on Maduro ouster» (7 de diciembre de 2026)",
+      "url": "https://www.militarytimes.com/news/2026/12/07/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster/",
+      "nota": "Leída: jueza Margaret Garnett, juicio de menos de dos semanas, defensa de Mark Geragos («la información estaba por ahí»), Polymarket alertó a las autoridades."
+    },
+    {
+      "titulo": "ABC News: «Jury selection starts in trial of soldier who placed Polymarket bets on Maduro raid» (7 de diciembre de 2026)",
+      "url": "https://abcnews.com/US/jury-selection-starts-trial-soldier-polymarket-bets-maduro/story?id=138722113",
+      "nota": "Leída: no culpable; moción de la defensa para desestimar (los contratos no serían swaps) rechazada."
+    },
+    {
+      "titulo": "Debevoise & Plimpton: análisis de los cargos penales y de la demanda paralela de la CFTC (abril de 2026)",
+      "url": "https://www.debevoise.com/insights/publications/2026/04/polymarket-insider-trading-charges-illustrate-doj",
+      "nota": "Leída: cinco cargos, primera demanda de la CFTC por información privilegiada en contratos de eventos."
+    },
+    {
+      "titulo": "El Espectador: «Escándalo en Polymarket: soldado involucrado en captura de Maduro apostó y se hizo rico»",
+      "url": "https://www.elespectador.com/mundo/venezuela/escandalo-en-polymarket-soldado-involucrado-en-captura-de-maduro-aposto-y-se-hizo-rico-ya-fue-arrestado/",
+      "nota": "Por leer: cobertura en español para el público del canal."
+    },
+    {
+      "titulo": "BBC Mundo (vía La Prensa): «El apostador anónimo que ganó US$436.000 con la captura de Nicolás Maduro» (enero de 2026)",
+      "url": "https://www.prensa.com/bbc/el-apostador-anonimo-que-gano-us436000-con-la-captura-de-nicolas-maduro/",
+      "nota": "Por leer: la apuesta cuando aún era anónima, antes de la acusación. Cifra distinta (436.000): se aclara cuál es la de la Fiscalía."
+    },
+    {
+      "titulo": "ABC News: veredicto (18 de diciembre de 2026)",
+      "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
+      "nota": "Leída."
+    },
+    {
+      "titulo": "ABC News: testimonio del acusado (15 de diciembre de 2026)",
+      "url": "https://abcnews.com/US/soldier-charged-polymarket-bets-testifies-defense/story?id=138949848",
+      "nota": "Leída."
+    },
+    {
+      "titulo": "PBS NewsHour / AP: condena por fraude electrónico",
+      "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+      "nota": "Leída: el jurado dio por probado el uso de información confidencial."
+    },
+    {
+      "titulo": "CBS News: montos de las apuestas y testimonio",
+      "url": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
+      "nota": "Leída."
+    },
+    {
+      "titulo": "Lawyer Herald: análisis del veredicto (21 de diciembre de 2026)",
+      "url": "https://www.lawyerherald.com/articles/64247/20261221/polymarket-insider-case-ends-wire-fraud-verdict-leaving-swap-question-open.htm",
+      "nota": "Leída."
+    }
+  ],
+  "enlaces": {},
+  "metricas": null,
+  "bitacora": [
+    {
+      "fecha": "2026-12-07",
+      "texto": "El creador pide un video sobre el soldado que apostó por la captura de Maduro, «lo antes posible», como caso único. Queda para el jueves 31 de diciembre de 2026 (en el lugar de la Lista Clinton, que pasa al domingo 3 de enero; «El robo del siglo» pasa al jueves 21 de enero). Ese mismo día empezó el juicio en Manhattan."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Con el veredicto del 18 de diciembre se cerró la investigación y el guion v1 quedó enviado al creador para su aprobación."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Guion v2: datos pendientes cerrados con segunda fuente y dos frases corregidas."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Guion aprobado, datos verificados con la acusación completa, voz grabada y limpia (11 min 29 s, 5.372 créditos) y primera entrega de material real oficial. Sigue: completar evidencias, miniaturas y montaje."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Tres miniaturas diseñadas y calificadas en vidIQ (91, 92 y 92) para la prueba A/B."
+    }
+  ],
+  "contexto": "Decimosexto video del tablero, en el lugar del jueves 31 de diciembre de 2026 (Nochevieja). Veredicto del 18 de diciembre de 2026: Gannon Ken Van Dyke, culpable de fraude electrónico y absuelto de otros cuatro cargos; la sentencia es el 25 de junio de 2027 y puede apelar. Lo que el jurado no dio por probado se dice «según la Fiscalía». La foto del acusado en cubierta, de uniforme y con un fusil, viene de la acusación: sale sin difuminar (persona del caso), con su fuente; los demás militares de las fotos oficiales se difuminan. Material real primero: comunicado y acusación de la Fiscalía, demanda de la CFTC, fotos y videos oficiales de la Operación Absolute Resolve (Casa Blanca, Departamento de Guerra), capturas del mercado de Polymarket y dibujos del tribunal publicados por la prensa como evidencia citada."
 }
