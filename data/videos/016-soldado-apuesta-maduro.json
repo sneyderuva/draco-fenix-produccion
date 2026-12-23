@@ -17,34 +17,34 @@
    "nota": "Tema y formato aprobados por el creador el 7 de diciembre de 2026: caso único, «lo antes posible». Sale el jueves 31 de diciembre, en el lugar del video 10 (Lista Clinton pasa al 3 de enero), para no desprogramar los videos 8 y 9."
   },
   "2": {
-   "estado": "en_curso",
+   "estado": "hecho",
    "plan": "2026-12-12",
-   "real": null,
-   "nota": "Investigación iniciada el 7 de diciembre de 2026 con el comunicado de la Fiscalía del Distrito Sur de Nueva York (23 de abril de 2026) y la cobertura del inicio del juicio. Falta: la acusación formal completa (PDF), la demanda civil de la CFTC, el expediente judicial y la cobertura diaria del juicio hasta el veredicto."
+   "real": "2026-12-23",
+   "nota": "Investigación hecha con la acusación de la Fiscalía (comunicado del 23 de abril de 2026), los dos días de testimonio del acusado y el veredicto del 18 de diciembre: culpable de fraude electrónico y absuelto de los otros cuatro cargos. Sentencia: 25 de junio de 2027."
   },
   "3": {
-   "estado": "pendiente",
+   "estado": "en_curso",
    "plan": "2026-12-14",
    "real": null,
-   "nota": ""
+   "nota": "Lista del material real por conseguir en el guion; carpeta creada en el PC (16_Soldado_que_aposto_por_Maduro). Falta descargarlo."
   },
   "4": {
-   "estado": "pendiente",
+   "estado": "en_curso",
    "plan": "2026-12-21",
    "real": null,
-   "nota": "Se cierra con el veredicto del juicio (previsto hacia el 18 de diciembre; el juicio dura menos de dos semanas)."
+   "nota": "Tabla de verificación en el guion v1. Pendientes antes de grabar: segunda fuente para las fechas del embarque y de la autorización en Navidad, la apuesta de más de 14.000 dólares, la VPN, los cursos de ética, la suspensión de la demanda civil y las cifras de Kalshi."
   },
   "5": {
-   "estado": "pendiente",
+   "estado": "espera",
    "plan": "2026-12-22",
    "real": null,
-   "nota": ""
+   "nota": "Guion v1 enviado al creador el 23 de diciembre de 2026 (unas 1.700 palabras, cerca de 12 minutos). Espera su aprobación."
   },
   "6": {
-   "estado": "pendiente",
+   "estado": "espera",
    "plan": "2026-12-23",
    "real": null,
-   "nota": ""
+   "nota": "Tres títulos propuestos con el guion, sin calificar en vidIQ (los créditos se renuevan el 26 de diciembre). Esperan la aprobación del creador."
   },
   "7": {
    "estado": "pendiente",
@@ -129,6 +129,31 @@
    "titulo": "BBC Mundo (vía La Prensa): «El apostador anónimo que ganó US$436.000 con la captura de Nicolás Maduro» (enero de 2026)",
    "url": "https://www.prensa.com/bbc/el-apostador-anonimo-que-gano-us436000-con-la-captura-de-nicolas-maduro/",
    "nota": "Por leer: la apuesta cuando aún era anónima, antes de la acusación. Cifra distinta (436.000): se aclara cuál es la de la Fiscalía."
+  },
+  {
+   "titulo": "ABC News: veredicto (18 de diciembre de 2026)",
+   "url": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
+   "nota": "Leída."
+  },
+  {
+   "titulo": "ABC News: testimonio del acusado (15 de diciembre de 2026)",
+   "url": "https://abcnews.com/US/soldier-charged-polymarket-bets-testifies-defense/story?id=138949848",
+   "nota": "Leída."
+  },
+  {
+   "titulo": "PBS NewsHour / AP: condena por fraude electrónico",
+   "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+   "nota": "Leída: el jurado dio por probado el uso de información confidencial."
+  },
+  {
+   "titulo": "CBS News: montos de las apuestas y testimonio",
+   "url": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
+   "nota": "Leída."
+  },
+  {
+   "titulo": "Lawyer Herald: análisis del veredicto (21 de diciembre de 2026)",
+   "url": "https://www.lawyerherald.com/articles/64247/20261221/polymarket-insider-case-ends-wire-fraud-verdict-leaving-swap-question-open.htm",
+   "nota": "Leída."
   }
  ],
  "enlaces": {},
@@ -137,7 +162,11 @@
   {
    "fecha": "2026-12-07",
    "texto": "El creador pide un video sobre el soldado que apostó por la captura de Maduro, «lo antes posible», como caso único. Queda para el jueves 31 de diciembre de 2026 (en el lugar de la Lista Clinton, que pasa al domingo 3 de enero; «El robo del siglo» pasa al jueves 21 de enero). Ese mismo día empezó el juicio en Manhattan."
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "Con el veredicto del 18 de diciembre se cerró la investigación y el guion v1 quedó enviado al creador para su aprobación."
   }
  ],
- "contexto": "Decimosexto video del tablero, en el lugar del jueves 31 de diciembre de 2026 (Nochevieja). Proceso penal abierto: Gannon Ken Van Dyke se declaró no culpable; mientras no haya veredicto se dice «acusado», «según la Fiscalía» o «la acusación sostiene». Si el veredicto sale antes del guion, se cuenta con su resultado. La foto del acusado en cubierta, de uniforme y con un fusil, viene de la acusación: sale sin difuminar (persona del caso), con su fuente; los demás militares de las fotos oficiales se difuminan. Material real primero: comunicado y acusación de la Fiscalía, demanda de la CFTC, fotos y videos oficiales de la Operación Absolute Resolve (Casa Blanca, Departamento de Guerra), capturas del mercado de Polymarket y dibujos del tribunal publicados por la prensa como evidencia citada."
+ "contexto": "Decimosexto video del tablero, en el lugar del jueves 31 de diciembre de 2026 (Nochevieja). Veredicto del 18 de diciembre de 2026: Gannon Ken Van Dyke, culpable de fraude electrónico y absuelto de otros cuatro cargos; la sentencia es el 25 de junio de 2027 y puede apelar. Lo que el jurado no dio por probado se dice «según la Fiscalía». La foto del acusado en cubierta, de uniforme y con un fusil, viene de la acusación: sale sin difuminar (persona del caso), con su fuente; los demás militares de las fotos oficiales se difuminan. Material real primero: comunicado y acusación de la Fiscalía, demanda de la CFTC, fotos y videos oficiales de la Operación Absolute Resolve (Casa Blanca, Departamento de Guerra), capturas del mercado de Polymarket y dibujos del tribunal publicados por la prensa como evidencia citada."
 }
