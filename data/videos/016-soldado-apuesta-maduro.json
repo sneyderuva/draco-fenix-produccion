@@ -32,13 +32,13 @@
    "estado": "en_curso",
    "plan": "2026-12-21",
    "real": null,
-   "nota": "Tabla de verificación en el guion v1. Pendientes antes de grabar: segunda fuente para las fechas del embarque y de la autorización en Navidad, la apuesta de más de 14.000 dólares, la VPN, los cursos de ética, la suspensión de la demanda civil y las cifras de Kalshi."
+   "nota": "Tabla de verificación en el guion v2 (23 de diciembre): corregida la fecha de aprobación de la operación (22 de diciembre, CNN) y quitado el monto de la última apuesta. Queda un dato con una sola fuente: la salida de Fort Bragg el 15 de diciembre."
   },
   "5": {
    "estado": "espera",
    "plan": "2026-12-22",
    "real": null,
-   "nota": "Guion v1 enviado al creador el 23 de diciembre de 2026 (unas 1.700 palabras, cerca de 12 minutos). Espera su aprobación."
+   "nota": "Guion v2 enviado al creador el 23 de diciembre de 2026. Espera su aprobación."
   },
   "6": {
    "estado": "espera",
@@ -166,6 +166,10 @@
   {
    "fecha": "2026-12-23",
    "texto": "Con el veredicto del 18 de diciembre se cerró la investigación y el guion v1 quedó enviado al creador para su aprobación."
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "Guion v2: datos pendientes cerrados con segunda fuente y dos frases corregidas."
   }
  ],
  "contexto": "Decimosexto video del tablero, en el lugar del jueves 31 de diciembre de 2026 (Nochevieja). Veredicto del 18 de diciembre de 2026: Gannon Ken Van Dyke, culpable de fraude electrónico y absuelto de otros cuatro cargos; la sentencia es el 25 de junio de 2027 y puede apelar. Lo que el jurado no dio por probado se dice «según la Fiscalía». La foto del acusado en cubierta, de uniforme y con un fusil, viene de la acusación: sale sin difuminar (persona del caso), con su fuente; los demás militares de las fotos oficiales se difuminan. Material real primero: comunicado y acusación de la Fiscalía, demanda de la CFTC, fotos y videos oficiales de la Operación Absolute Resolve (Casa Blanca, Departamento de Guerra), capturas del mercado de Polymarket y dibujos del tribunal publicados por la prensa como evidencia citada."

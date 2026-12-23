@@ -139,7 +139,7 @@
   "enlaces": {
     "documento": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp",
     "guion": "https://claude.ai/artifact/Ddj7Yo8Axgczg96LYtFGqp#m0n3ge4vcrw.17972",
-    "youtube": "https://youtu.be/bBcpmHYXQig",
+    "youtube": "https://youtu.be/Cet7CMlPFUw",
     "short_s01": "https://youtube.com/shorts/8J6XUitTKrA",
     "short_s02": "https://youtube.com/shorts/WPlxn5HAj3c",
     "short_s03": "https://youtube.com/shorts/r_4j6kfqCbM",
@@ -198,6 +198,10 @@
     {
       "fecha": "2026-12-05",
       "texto": "Corte v2 (pedido del creador: «demasiado texto, necesita más fotos reales»): 11:29 en 4K, páginas de texto de 451 s a 117 s e imagen real de 96 s a 437 s (104 s de video de la captura, Noticias RCN del 30 de enero de 2013, y la voz real del coronel Fernando Restrepo). Vista previa enviada al creador. El video programado (bBcpmHYXQig) no se ha cambiado: reemplazarlo, pasar la v1 a privado y reapuntar los Shorts espera su aprobación. Evidencias nuevas en el PC (93 archivos verificados)."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Corregido el enlace de YouTube en el tablero: apunta a la v2 (Cet7CMlPFUw), programada para el 27 de diciembre a las 6:00 p. m. La v1 (bBcpmHYXQig) está en privado."
     }
   ],
   "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio."
