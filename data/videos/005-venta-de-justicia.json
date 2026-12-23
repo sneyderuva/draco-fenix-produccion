@@ -275,6 +275,59 @@
           "El tema de indignación funciona en vertical; en YouTube falta que el título lleve el nombre del caso."
         ]
       }
+    },
+    "me_gusta": 0,
+    "compartidos": 3,
+    "usuarios_unicos": 11,
+    "retencion_30s_pct": null,
+    "retencion_nota": "Curva con muy pocas vistas: baja a cerca del 40 % antes del primer minuto (lectura aproximada).",
+    "fuentes_trafico": {
+      "busqueda_youtube_pct": 57.9,
+      "canales_pct": 26.3,
+      "directa_pct": 10.5,
+      "shorts_pct": 5.3
+    },
+    "shorts": {
+      "Esa voz es real": {
+        "vistas": 5,
+        "visto_pct": 30.6
+      },
+      "2.000 millones por una absolución": {
+        "vistas": 5,
+        "visto_pct": 16.7
+      },
+      "Condenados en su casa": {
+        "vistas": 1,
+        "visto_pct": 96.5
+      },
+      "Vendían «tranquilidad»": {
+        "vistas": 6,
+        "visto_pct": 73.6
+      }
+    },
+    "otras_redes": {
+      "tiktok": {
+        "esa_voz_es_real": 6390,
+        "esa_voz_es_real_copia_publica": 801,
+        "condenados_en_su_casa": 468,
+        "2000_millones": 555,
+        "nueve_capturas": 2265
+      },
+      "instagram_reels": {
+        "esa_voz_es_real": 3979,
+        "condenados_en_su_casa": 1778,
+        "2000_millones": 701,
+        "nueve_capturas": 1180
+      },
+      "instagram_carrusel": {
+        "vistas": 1
+      },
+      "facebook_reels": {
+        "esa_voz_es_real": 295,
+        "condenados_en_su_casa": 223,
+        "2000_millones": 242,
+        "nueve_capturas": 223
+      }
     }
   },
   "bitacora": [

@@ -108,54 +108,58 @@
     "duracion_media": "10:56",
     "duracion_video": "20:13",
     "horas_reproduccion": 104.7,
-    "usuarios_unicos": 7,
+    "usuarios_unicos": 501,
     "suscriptores_ganados": 3,
-    "me_gusta": 1,
+    "me_gusta": 7,
     "comentarios": 0,
     "retencion_30s_pct": 82.1,
     "fuentes_trafico": {
-      "videos_sugeridos_pct": 51,
-      "exploracion_pct": 11.8,
-      "canales_pct": 11.8,
-      "busqueda_youtube_pct": 9.8,
-      "otras_pct": 15.7
+      "videos_sugeridos_pct": 80.8,
+      "exploracion_pct": 11.0,
+      "directa_pct": 4.5,
+      "otras_funciones_pct": 1.9,
+      "otras_pct": 1.8
     },
     "prueba_ab": "Terminada (29 de noviembre al 13 de diciembre).",
     "restricciones": "Ninguna visible en la lista de contenido.",
     "shorts": {
       "short_s01": {
-        "vistas": 873,
+        "vistas": 880,
         "publicado": "2026-11-30 7:00 a. m.",
         "duracion_media": "0:32",
-        "visto_pct": 57,
+        "visto_pct": 57.7,
         "se_quedaron_pct": 59.8,
         "me_gusta": 12,
         "suscriptores_ganados": 3,
         "horas": 4.7
       },
       "short_s02": {
-        "vistas": 14,
+        "vistas": 23,
         "publicado": "2026-11-30 12:00 p. m.",
         "se_quedaron_pct": 62.5,
-        "me_gusta": 1
+        "me_gusta": 1,
+        "visto_pct": 17.5
       },
       "short_s03": {
-        "vistas": 9,
+        "vistas": 12,
         "publicado": "2026-11-30 6:00 p. m.",
-        "se_quedaron_pct": 60
+        "se_quedaron_pct": 60,
+        "visto_pct": 39.7
       }
     },
     "otras_redes": {
       "tiktok": {
         "escobar": 122,
-        "viuda_negra": 1257,
+        "viuda_negra": 1272,
         "garavito": 404,
-        "nota": "Vistas de la copia pública de cada corte; la copia en «Solo yo» sumó 155, 136 y 143."
+        "nota": "Vistas de la copia pública de cada corte; la copia en «Solo yo» sumó 155, 136 y 143.",
+        "garavito_monstruo_de_la_soga": 419
       },
       "instagram_reels": {
         "escobar": 196,
-        "viuda_negra": 126,
-        "garavito": 162
+        "viuda_negra": 132,
+        "garavito": 162,
+        "monstruo_de_la_soga": 171
       },
       "facebook_reels": {
         "escobar": 241,
@@ -196,7 +200,8 @@
           "El 82 % sigue en el segundo 30: el gancho con el error del asesino funciona."
         ]
       }
-    }
+    },
+    "retencion_nota": "Leída en YouTube Studio: baja suave y sin escalones bruscos hasta los últimos minutos."
   },
   "bitacora": [
     {

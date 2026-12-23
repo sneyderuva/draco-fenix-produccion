@@ -143,6 +143,41 @@
         "horas_reproduccion": 1.2,
         "suscriptores_ganados": 1
       }
+    },
+    "me_gusta": 2,
+    "retencion_30s_pct": null,
+    "retencion_nota": "La curva de retención aún no está lista.",
+    "fuentes_trafico": {
+      "exploracion_pct": 87,
+      "videos_sugeridos_pct": 7,
+      "otras_pct": 5,
+      "nota": "Últimas 48 horas."
+    },
+    "shorts": {
+      "«Mamá, estos hombres malos me tienen»": {
+        "vistas": 7,
+        "visto_pct": 106.7
+      },
+      "Castillo de Windsor": {
+        "vistas": 0
+      }
+    },
+    "otras_redes": {
+      "tiktok": {
+        "voz_clonada": 649,
+        "windsor": 399
+      },
+      "instagram_reels": {
+        "voz_clonada": 990,
+        "windsor": 157
+      },
+      "instagram_carrusel": {
+        "vistas": 7
+      },
+      "facebook_reels": {
+        "voz_clonada": 220,
+        "windsor": 236
+      }
     }
   },
   "bitacora": [

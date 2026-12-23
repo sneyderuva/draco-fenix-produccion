@@ -217,6 +217,56 @@
           "19 minutos son demasiados para este tema; se mantiene la meta de 12 a 15."
         ]
       }
+    },
+    "me_gusta": 0,
+    "usuarios_unicos": 28,
+    "retencion_30s_pct": null,
+    "retencion_nota": "Curva con muy pocas vistas: cae por debajo del 60 % en el primer minuto (lectura aproximada).",
+    "fuentes_trafico": {
+      "videos_sugeridos_pct": 68.3,
+      "exploracion_pct": 9.8,
+      "canales_pct": 7.3,
+      "busqueda_youtube_pct": 7.3,
+      "otras_pct": 7.3
+    },
+    "shorts": {
+      "4 veces detenido, 4 veces libre": {
+        "vistas": 4,
+        "visto_pct": 74.2
+      },
+      "La caída en Guasave": {
+        "vistas": 12,
+        "visto_pct": 58.3
+      },
+      "5.000 pesos contra 5 millones de dólares": {
+        "vistas": 1
+      },
+      "¿Dónde nació?": {
+        "vistas": 1
+      }
+    },
+    "otras_redes": {
+      "tiktok": {
+        "cuatro_detenciones": 159,
+        "5000_pesos": 166,
+        "guasave": 150,
+        "lugares_de_nacimiento": 159
+      },
+      "instagram_reels": {
+        "cuatro_detenciones": 152,
+        "5000_pesos": 139,
+        "guasave": 215,
+        "lugares_de_nacimiento": 1479
+      },
+      "instagram_carrusel": {
+        "vistas": 1
+      },
+      "facebook_reels": {
+        "cuatro_detenciones": 1,
+        "5000_pesos": 1,
+        "guasave": 2,
+        "lugares_de_nacimiento": 1
+      }
     }
   },
   "bitacora": [

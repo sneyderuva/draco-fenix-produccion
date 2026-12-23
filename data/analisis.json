@@ -659,6 +659,63 @@
         "Retención de cada reel y de cada TikTok.",
         "Comentarios de YouTube, Instagram y Facebook."
       ]
+    },
+    {
+      "fecha": "2026-12-23",
+      "lectura": "23 de diciembre de 2026, 9:20 a. m. (Bogotá)",
+      "tipo": "Corrida de la tarea «Draco Fénix · Análisis del canal», lanzada a mano. Complementa la revisión del mismo día (9:25 a. m.), hecha en otra conversación: los puntos de control, el paso 13 y las cifras del tablero son los de esa revisión y no se repiten.",
+      "complementa": "Revisión del 23 de diciembre de 2026, 9:25 a. m.",
+      "agregado": "Fuentes de tráfico, retención, usuarios únicos y vistas por corte en cada red (metricas.shorts y metricas.otras_redes de los videos 1 a 7).",
+      "redes": {
+        "tiktok": {
+          "vistas_7_dias": 20100,
+          "rango_7_dias": "15 al 21 de diciembre",
+          "me_gusta_7_dias": 420,
+          "comentarios_7_dias": 18,
+          "compartidos_7_dias": 42,
+          "trafico_para_ti_pct": 98.5
+        },
+        "instagram": {
+          "alcance_30_dias": 17600,
+          "interacciones_30_dias": 958,
+          "no_seguidores_pct": 98.8,
+          "publico": "79,3 % hombres; grupos principales: 35 a 44 y 45 a 54 años"
+        },
+        "facebook": {
+          "espectadores_30_dias": 2495,
+          "reproducciones_3s": 906
+        }
+      },
+      "variacion": {
+        "frente_a": "Revisión del 19 de diciembre de 2026",
+        "suscriptores_youtube": "+1 (de 10 a 11)",
+        "horas_28_dias": "+10,0 (de 165,9 a 175,9)",
+        "nota": "La diferencia en TikTok (55.400 en el tablero y unas 57.000 en esta lectura) corresponde a las copias en «Solo yo»."
+      },
+      "hallazgos": [
+        "Las horas de reproducción del canal bajan casi a la mitad: 86,8 en la semana del 6 al 12 de diciembre y 45,4 en la del 13 al 19. El video 2 pasó de 67,4 a 24,0 y los estrenos no lo reemplazan: los videos 3 a 7 suman 7,2 horas entre todos.",
+        "«A un metro» (familia Lora) retiene y convierte: en TikTok, 23,3 s de media, 29,2 % lo vio completo y 109 seguidores nuevos; en Instagram, 37 s de media en un corte de 46 s y 85 seguidores. «¿Por qué ellos?» sumó 51 seguidores en TikTok con 14,6 s de media.",
+        "Quien llega a los videos 5 y 6 en YouTube los busca: la búsqueda da el 57,9 % y el 71,4 % de sus vistas. El video 7, en cambio, recibe el 87 % por funciones de exploración en las últimas 48 horas.",
+        "Retención a los 30 segundos: 82,1 % en el video 2 y 81,4 % en Pozzetto. Los videos 3 y 5 caen mucho más en el primer minuto (lectura aproximada, con muy pocas vistas).",
+        "Las pruebas A/B de los videos 2 y 3 terminaron y YouTube Studio no muestra porcentajes ni ganadora. En los videos 4 a 7 siguen en ejecución.",
+        "Los carruseles de Instagram casi no se muestran: entre 1 y 8 vistas cada uno.",
+        "Ritmo hacia los anuncios: 145 de 4.000 horas calificadas y 11 de 1.000 suscriptores. Las horas de 28 días crecieron 10 en cuatro días; a unas 2,5 al día habría cerca de 250 al 31 de enero. Para llegar antes del cambio de reglas harían falta unas 100 horas y 25 suscriptores al día."
+      ],
+      "acciones": [
+        "Videos 16 y 10: un corte propio con la fórmula de «A un metro»: menos de 50 segundos, un lugar o un objeto concreto en la primera frase, un dato inesperado y una pregunta abierta al final.",
+        "Videos 16, 10 y 12: cerrar cada corte con las palabras exactas para buscar el video en YouTube y usar esas mismas palabras en el título.",
+        "Propuesta que espera aprobación del creador: comentario fijado en los cortes de la familia Lora con el título del video completo."
+      ],
+      "alertas": [
+        "El reel de Facebook «60 días» (19 de diciembre) figura con 0 vistas y 0 segundos de reproducción: conviene comprobar que esté visible en la página.",
+        "Las dos copias de «¿Por qué ellos?» (unas 15.000 y 581 vistas) y las dos de «Esa voz es real» (6.390 y 801) siguen públicas en TikTok. Los nueve cortes programados aparecen una sola vez.",
+        "La tarea no dejó registro de sus corridas programadas del 8, 12, 15 y 22 de diciembre."
+      ],
+      "sin_leer": [
+        "Retención a los 30 segundos de los videos 4, 6 y 7: YouTube Studio todavía no muestra la curva.",
+        "Resultado de las historias de Instagram: no aparecen en la lista de contenido de Business Suite.",
+        "vidIQ: no se gastaron créditos."
+      ]
     }
   ]
 }

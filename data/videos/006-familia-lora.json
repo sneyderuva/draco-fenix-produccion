@@ -169,6 +169,60 @@
         "horas_reproduccion": 0.7,
         "suscriptores_ganados": 0
       }
+    },
+    "me_gusta": 0,
+    "usuarios_unicos": 5,
+    "retencion_30s_pct": null,
+    "retencion_nota": "YouTube Studio todavía no muestra la curva: muy pocas vistas.",
+    "fuentes_trafico": {
+      "busqueda_youtube_pct": 71.4,
+      "videos_sugeridos_pct": 14.3,
+      "directa_pct": 7.1,
+      "canales_pct": 7.1
+    },
+    "shorts": {
+      "¿A quién buscaba el sicario?": {
+        "vistas": 18,
+        "visto_pct": 56.0
+      },
+      "60 días": {
+        "vistas": 2,
+        "visto_pct": 73.8
+      },
+      "A un metro": {
+        "vistas": 12,
+        "visto_pct": 65.8
+      },
+      "¿Por qué ellos?": {
+        "vistas": 19,
+        "visto_pct": 68.8
+      }
+    },
+    "otras_redes": {
+      "tiktok": {
+        "a_quien_buscaba": 463,
+        "60_dias": 532,
+        "a_un_metro": 24000,
+        "por_que_ellos": 15000,
+        "por_que_ellos_copia_publica": 581,
+        "nota": "Cifras de 24.000 y 15.000 redondeadas por TikTok. «A un metro»: 23,3 s de media, 29,2 % lo vio completo y 109 seguidores nuevos; «¿Por qué ellos?»: 14,6 s, 14,9 % y 51 seguidores."
+      },
+      "instagram_reels": {
+        "a_quien_buscaba": 211,
+        "60_dias": 2295,
+        "a_un_metro": 12470,
+        "por_que_ellos": 1659,
+        "nota": "«A un metro»: 37 s de media en un corte de 46 s y 85 seguidores nuevos."
+      },
+      "instagram_carrusel": {
+        "vistas": 8
+      },
+      "facebook_reels": {
+        "a_quien_buscaba": 175,
+        "60_dias": 0,
+        "a_un_metro": 201,
+        "por_que_ellos": 216
+      }
     }
   },
   "bitacora": [

@@ -414,6 +414,49 @@
           "Con 55 impresiones no hay muestra para juzgar el contenido: el problema es de entrega y de empaque."
         ]
       }
+    },
+    "me_gusta": 0,
+    "usuarios_unicos": 6,
+    "retencion_30s_pct": null,
+    "retencion_nota": "YouTube Studio todavía no muestra la curva: muy pocas vistas.",
+    "fuentes_trafico": {
+      "videos_sugeridos_pct": 75.0,
+      "directa_pct": 8.3,
+      "canales_pct": 8.3,
+      "busqueda_youtube_pct": 8.3
+    },
+    "shorts": {
+      "Cartagena": {
+        "vistas": 17,
+        "visto_pct": 6.2
+      },
+      "Palacio de Justicia": {
+        "vistas": 28,
+        "visto_pct": 76.0
+      },
+      "Diputados del Valle": {
+        "vistas": 1
+      }
+    },
+    "otras_redes": {
+      "tiktok": {
+        "cartagena": 176,
+        "palacio_de_justicia": 159,
+        "diputados": 166
+      },
+      "instagram_reels": {
+        "cartagena": 179,
+        "palacio_de_justicia": 166,
+        "diputados": 152
+      },
+      "instagram_carrusel": {
+        "vistas": 2
+      },
+      "facebook_reels": {
+        "cartagena": 224,
+        "palacio_de_justicia": 102,
+        "diputados": 255
+      }
     }
   },
   "bitacora": [
