@@ -26,19 +26,19 @@
    "estado": "en_curso",
    "plan": "2026-12-14",
    "real": null,
-   "nota": "Lista del material real por conseguir en el guion; carpeta creada en el PC (16_Soldado_que_aposto_por_Maduro). Falta descargarlo."
+   "nota": "Material oficial y de licencia libre en el PC (05_Evidencias, con créditos): la acusación completa (US v. Van Dyke), la rueda de prensa de la Casa Blanca del 3 de enero (anuncio y «van en un barco»), fotos oficiales de esa noche, Maduro a bordo del Iwo Jima, el Iwo Jima, Fort Bragg, Caracas y Polymarket. Wikimedia limita la descarga: faltan por bajar algunos videos y fotos de la lista. Faltan también las imágenes de Van Dyke y del tribunal, y las capturas de prensa."
   },
   "4": {
-   "estado": "en_curso",
+   "estado": "hecho",
    "plan": "2026-12-21",
-   "real": null,
-   "nota": "Tabla de verificación en el guion v2 (23 de diciembre): corregida la fecha de aprobación de la operación (22 de diciembre, CNN) y quitado el monto de la última apuesta. Queda un dato con una sola fuente: la salida de Fort Bragg el 15 de diciembre."
+   "real": "2026-12-23",
+   "nota": "Todos los datos de la voz verificados. La acusación completa confirma las 13 apuestas (del 27 de diciembre al 2 de enero, la última hacia las 9:58 p. m. del este), los 33.934 dólares, los montos, la VPN, la ganancia de 409.881, la bóveda, la cuenta de inversiones y los correos. Salieron dos datos: la salida de Fort Bragg el 15 de diciembre (una sola fuente) y el regreso «hacia las dos de la mañana» (no cuadra con la cronología pública, 2:01 a 4:29)."
   },
   "5": {
-   "estado": "espera",
+   "estado": "hecho",
    "plan": "2026-12-22",
-   "real": null,
-   "nota": "Guion v2 enviado al creador el 23 de diciembre de 2026. Espera su aprobación."
+   "real": "2026-12-23",
+   "nota": "Guion aprobado por el creador el 23 de diciembre de 2026 (7:49 a. m.: «aprobado»). En 02_Guion del PC."
   },
   "6": {
    "estado": "espera",
@@ -53,16 +53,16 @@
    "nota": ""
   },
   "8": {
-   "estado": "pendiente",
+   "estado": "hecho",
    "plan": "2026-12-25",
-   "real": null,
-   "nota": ""
+   "real": "2026-12-23",
+   "nota": "Voz grabada el 23 de diciembre de 2026 en ElevenLabs (David, Eleven v4, ajustes del canal): 10 secciones, una toma cada una, 5.372 créditos. Revisada contra el guion con dos transcriptores."
   },
   "9": {
-   "estado": "pendiente",
+   "estado": "hecho",
    "plan": "2026-12-26",
-   "real": null,
-   "nota": ""
+   "real": "2026-12-23",
+   "nota": "Voz limpia el 23 de diciembre de 2026: 48 kHz, −18 LUFS, 11 min 29 s. En la sección 4 se cortó «hacia las dos de la mañana», sin regrabar. Falta insertar el audio real de la Casa Blanca, que entra en el montaje."
   },
   "10": {
    "estado": "pendiente",
@@ -170,6 +170,10 @@
   {
    "fecha": "2026-12-23",
    "texto": "Guion v2: datos pendientes cerrados con segunda fuente y dos frases corregidas."
+  },
+  {
+   "fecha": "2026-12-23",
+   "texto": "Guion aprobado, datos verificados con la acusación completa, voz grabada y limpia (11 min 29 s, 5.372 créditos) y primera entrega de material real oficial. Sigue: completar evidencias, miniaturas y montaje."
   }
  ],
  "contexto": "Decimosexto video del tablero, en el lugar del jueves 31 de diciembre de 2026 (Nochevieja). Veredicto del 18 de diciembre de 2026: Gannon Ken Van Dyke, culpable de fraude electrónico y absuelto de otros cuatro cargos; la sentencia es el 25 de junio de 2027 y puede apelar. Lo que el jurado no dio por probado se dice «según la Fiscalía». La foto del acusado en cubierta, de uniforme y con un fusil, viene de la acusación: sale sin difuminar (persona del caso), con su fuente; los demás militares de las fotos oficiales se difuminan. Material real primero: comunicado y acusación de la Fiscalía, demanda de la CFTC, fotos y videos oficiales de la Operación Absolute Resolve (Casa Blanca, Departamento de Guerra), capturas del mercado de Polymarket y dibujos del tribunal publicados por la prensa como evidencia citada."
