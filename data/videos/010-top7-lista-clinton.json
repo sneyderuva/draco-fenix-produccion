@@ -1,208 +1,212 @@
 {
- "id": "010-top7-lista-clinton",
- "numero": 10,
- "caso": "Top 7: los peores criminales de la Lista Clinton",
- "titulo_trabajo": "Los 7 peores criminales de la Lista Clinton",
- "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
- "angulo": "Siete capos colombianos de la Lista Clinton (lista SDN del Tesoro de EE. UU.) en cuenta regresiva, con un solo criterio que se fija en la verificación (lo probado en sus procesos: toneladas, homicidios y condena), cada uno con su situación de hoy: condenado, extraditado, muerto o prófugo. Gancho posible: la lista nació el 21 de octubre de 1995 (Orden Ejecutiva 12978) contra el cartel de Cali, y Pablo Escobar, muerto en 1993, nunca estuvo en ella.",
- "duracion_objetivo_min": 15,
- "formato": "Top en cuenta regresiva: gancho de 30 segundos con material real, «Abramos el expediente», un bloque por criminal con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
- "demanda": "Pendiente de medir.",
- "fecha_publicacion_plan": "2027-01-03",
- "pasos": {
-  "1": {
-   "estado": "hecho",
-   "plan": "2026-12-21",
-   "real": "2026-12-02",
-   "nota": "Tema aprobado por el creador el 2 de diciembre de 2026 (11:43 p. m.): top 7 de los peores criminales de la Lista Clinton. Orden propuesto, por confirmar en la verificación: 7 «Chiquito Malo», 6 Wilber Varela «Jabón», 5 Diego Montoya «Don Diego», 4 Daniel «El Loco» Barrera, 3 «Otoniel», 2 Salvatore Mancuso y Carlos Castaño, 1 Gilberto y Miguel Rodríguez Orejuela."
+  "id": "010-top7-lista-clinton",
+  "numero": 10,
+  "caso": "Top 7: los peores criminales de la Lista Clinton",
+  "titulo_trabajo": "Los 7 peores criminales de la Lista Clinton",
+  "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+  "angulo": "Siete capos colombianos de la Lista Clinton (lista SDN del Tesoro de EE. UU.) en cuenta regresiva, con un solo criterio que se fija en la verificación (lo probado en sus procesos: toneladas, homicidios y condena), cada uno con su situación de hoy: condenado, extraditado, muerto o prófugo. Gancho posible: la lista nació el 21 de octubre de 1995 (Orden Ejecutiva 12978) contra el cartel de Cali, y Pablo Escobar, muerto en 1993, nunca estuvo en ella.",
+  "duracion_objetivo_min": 15,
+  "formato": "Top en cuenta regresiva: gancho de 30 segundos con material real, «Abramos el expediente», un bloque por criminal con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+  "demanda": "Pendiente de medir.",
+  "fecha_publicacion_plan": "2027-01-03",
+  "pasos": {
+    "1": {
+      "estado": "hecho",
+      "plan": "2026-12-21",
+      "real": "2026-12-02",
+      "nota": "Tema aprobado por el creador el 2 de diciembre de 2026 (11:43 p. m.): top 7 de los peores criminales de la Lista Clinton. Orden propuesto, por confirmar en la verificación: 7 «Chiquito Malo», 6 Wilber Varela «Jabón», 5 Diego Montoya «Don Diego», 4 Daniel «El Loco» Barrera, 3 «Otoniel», 2 Salvatore Mancuso y Carlos Castaño, 1 Gilberto y Miguel Rodríguez Orejuela."
+    },
+    "2": {
+      "estado": "hecho",
+      "plan": "2026-12-22",
+      "real": "2026-12-05",
+      "nota": "Investigación terminada el 5 de diciembre de 2026: qué es la lista (Orden Ejecutiva 12978, primera lista de 80 nombres, Ley Kingpin), los siete expedientes con su fecha de entrada, lo probado en cada proceso y su situación de hoy, y la cronología 1995-2026. Todo en el documento del video, con sus fuentes."
+    },
+    "3": {
+      "estado": "hecho",
+      "plan": "2026-12-23",
+      "real": "2026-12-23",
+      "nota": "Cinco entregas en el PC (10_Top7_Lista_Clinton/05_Evidencias, 347 archivos verificados con md5): 20 videos (11 oficiales de Presidencia, Fiscalía, Fuerzas Militares, MinDefensa y la Fiscalía federal de Brooklyn, y 9 fragmentos de 8 medios), 41 fotos (personas del conteo, cárceles, cortes, lugares y el afiche del FBI de Montoya), 20 documentos oficiales en PDF (con las cuatro páginas del Departamento de Justicia que guardó el creador), los comunicados de las condenas con el párrafo de cada cifra del guion (entre ellos, el del Departamento de Justicia en español sobre la extradición de Montoya), la página de la Casa Blanca de 1995, fichas de la OFAC y de prisiones, y prensa. La voz de Clinton entra con la retransmisión de C-SPAN. Por pedido del creador del 5 de diciembre (2:07 p. m.), todo fragmento de medios lleva el filtro de prensa: ese día se enviaron la hoja «antes y después» de los ocho medios y una prueba con audio. Audio real ya ubicado, con su tiempo en cada archivo: Clinton, Santos («ha caído el último de los grandes capos»), Duque («solamente comparable con la caída de Pablo Escobar»), el fiscal federal y el jefe de HSI en la rueda de prensa de Brooklyn, el embajador McKinley y Gilberto Rodríguez Orejuela en W Radio. Lista de cobertura del guion aprobado, frase por frase (00_lista_de_cobertura_v10.tsv): de 229 frases, 203 van con material real (89 %) y suman 750 de los 823 segundos de voz (91 %); las otras 26 son gráficos del canal, 14 con foto o documento real; sin huecos y sin material de archivo. Los huecos se cerraron con los párrafos exactos de la prensa, el archivo de cambios de la OFAC, el buscador de la OFAC por el programa SDNT (53 resultados) y la lápida de Escobar. Alerta: la lista deja 617 segundos con documentos y páginas (75 %) y solo 133 con fotos y video (16 %), el mismo desequilibrio que el creador señaló en el video 9 el 5 de diciembre («demasiado texto, necesita más fotos reales»). Antes de montar se buscan más fotos y video de cada persona, lugar y captura, sobre todo en los puestos 6, 2 y 1; en el montaje la imagen va primero y la página entra unos segundos como prueba. Siguen abiertos: dos enlaces de medios sin bajar (captura de «Don Diego», AP Archive de 2007, y operativo de la extradición de «Otoniel», Noticias Caracol), la grabación original de la ONU (se pide con formulario), video oficial de la captura de Montoya y del puesto 6, y las fotos oficiales de la llegada de Mancuso (Migración Colombia y Policía, en X). Cerrado el 23 de diciembre de 2026: lista de cobertura v2 (00_lista_de_cobertura_v10_v2.tsv), con la imagen primero: 557 s de fotos y video (68 %), 227 s de páginas (28 %) y 40 s de gráficos (5 %), de 823 s de voz; antes eran 133 s de imagen y 617 s de páginas. Nuevo: video de AP Archive del 11 de septiembre de 2007 con Diego Montoya capturado, bajando del avión (sin audio, 640 × 360: enmarcado y con filtro de prensa), que llena el hueco del puesto 5. Confirmado el origen de la entrevista a Carlos Castaño: «Cara a Cara», Caracol Televisión, 1 de marzo de 2000. El video de la captura de Miguel Rodríguez Orejuela sigue sin origen confirmado y no se usa. Lo que seguía abierto (grabación original de la ONU, fotos oficiales de la llegada de Mancuso) es opcional: esas frases ya tienen imagen."
+    },
+    "4": {
+      "estado": "hecho",
+      "plan": "2026-12-24",
+      "real": "2026-12-05",
+      "nota": "Verificación hecha contra fuentes primarias: lista vigente del Tesoro (descargada el 5 de diciembre), archivo de cambios de la OFAC, comunicados del Tesoro y del Departamento de Justicia y localizador de prisiones. El creador aprobó el orden del conteo (criterio: lo probado ante un juez) y las fichas con el guion, el 5 de diciembre de 2026 a las 2:55 p. m. La frase de Gilberto Rodríguez Orejuela sobre la lista (W Radio, 2004) quedó verificada contra el archivo de cambios de la OFAC: ficha «¿PURA CARRETA?», a medias."
+    },
+    "5": {
+      "estado": "hecho",
+      "plan": "2026-12-25",
+      "real": "2026-12-05",
+      "nota": "Guion aprobado por el creador el 5 de diciembre de 2026, 2:55 p. m. («Guion aprobado, avanza full»): el texto v1 con las dos propuestas de ese día (en el puesto 1, la voz de Gilberto Rodríguez Orejuela en 2004 con su ficha «¿PURA CARRETA?»; en el puesto 3, la advertencia del jefe de HSI en Nueva York como puente con el puesto 7) y seis entradas de audio real (Clinton dos veces, Santos, Duque, el jefe de HSI y Gilberto: 41 segundos). Copia de voz: 2.116 palabras y 12.969 caracteres en diez secciones. La línea de contexto sobre las designaciones de 2025 quedó por fuera: no estaba en el texto aprobado. Entrada corta, por el criterio que el creador aprobó ese día tras el análisis del canal: en el montaje queda por fuera el párrafo del gancho «Quien aparece en ella no va preso…» (grabado y guardado), y «Soy Draco Fénix» llega en el segundo 24 en lugar del 37. Texto grabado: en el documento del video y en 02_Guion del PC."
+    },
+    "6": {
+      "estado": "en_curso",
+      "plan": "2026-12-26",
+      "real": null,
+      "nota": "Calificación de vidIQ del 24 de diciembre de 2026 (mínimo: 88). Miniaturas: A «LOS PEORES · 7», con el edificio del Tesoro en rojo y el 7 dentro de la mira, 95; B «ESCOBAR NO ESTÁ», 71, y C «¿QUIÉN ES EL PEOR?», 46: las dos se rehacen. Títulos aprobados el 4 de diciembre: «Los 7 criminales más peligrosos de la Lista Clinton», 86; «Pablo Escobar nunca estuvo en la Lista Clinton: estos 7 sí», 84; «Lista Clinton: los 7 capos colombianos con más delitos probados», 84: ninguno llega a 88 y se proponen variantes. Quedan 4 créditos de vidIQ; se renuevan el 26 de diciembre y ese día se termina."
+    },
+    "7": {
+      "estado": "pendiente",
+      "plan": "2026-12-27",
+      "real": null,
+      "nota": ""
+    },
+    "8": {
+      "estado": "hecho",
+      "plan": "2026-12-28",
+      "real": "2026-12-05",
+      "nota": "Voz grabada el 5 de diciembre de 2026 en ElevenLabs (David, Eleven v4, ajustes del piloto): 10 secciones, una toma cada una (13 min 55 s; 12.969 créditos). Revisada palabra por palabra con dos transcriptores: solo difieren cifras que el transcriptor escribe en números, nombres propios y siglas (AUC, JEP, AK-47). Dos puntos quedan para confirmar de oído, porque los modelos dudan aunque la frase es la del guion: «El América de Cali» (sección 09; se grabó un parche de dos tomas, 280 créditos, que dio la misma duda, y quedó la toma original) y «Repasa el conteo» (sección 10). En 03_Voz del PC; parche y revisiones en 99_Archivo_de_trabajo/voz_partes."
+    },
+    "9": {
+      "estado": "hecho",
+      "plan": "2026-12-29",
+      "real": "2026-12-05",
+      "nota": "Voz limpia el 5 de diciembre de 2026: 48 kHz, filtro de graves y −18 LUFS por sección (pico máximo −1,5 dBFS). Seis fragmentos de audio real (41,4 s) cortados de los originales del PC, a −20,5 LUFS y sin alterar (solo filtro de graves, nivel y rampa), verificados con dos transcriptores y puestos en su pausa: Clinton en el gancho y en el puesto 1, Santos en el puesto 4, Duque y el jefe de HSI en el puesto 3, y Gilberto Rodríguez Orejuela en el puesto 1. Total con audio real y la entrada corta: 14 min 19 s (14 min 32 s con la entrada completa, que queda en 99_Archivo_de_trabajo/voz_partes/entrada_completa). El subtítulo de Gilberto quedó como se oye: «Pero en la Lista Clinton, en sí, no han salido ni empresas ni personas». Línea de tiempo y subtítulos en 03_Voz/limpia del PC (20 archivos de audio verificados)."
+    },
+    "10": {
+      "estado": "pendiente",
+      "plan": "2026-12-30",
+      "real": null,
+      "nota": ""
+    },
+    "11": {
+      "estado": "pendiente",
+      "plan": "2026-12-30",
+      "real": null,
+      "nota": ""
+    },
+    "12": {
+      "estado": "pendiente",
+      "plan": "2026-12-31",
+      "real": null,
+      "nota": ""
+    },
+    "13": {
+      "estado": "pendiente",
+      "plan": "2027-01-07",
+      "real": null,
+      "nota": ""
+    }
   },
-  "2": {
-   "estado": "hecho",
-   "plan": "2026-12-22",
-   "real": "2026-12-05",
-   "nota": "Investigación terminada el 5 de diciembre de 2026: qué es la lista (Orden Ejecutiva 12978, primera lista de 80 nombres, Ley Kingpin), los siete expedientes con su fecha de entrada, lo probado en cada proceso y su situación de hoy, y la cronología 1995-2026. Todo en el documento del video, con sus fuentes."
+  "fuentes": [
+    {
+      "titulo": "Semana: «La Lista Clinton»",
+      "url": "https://www.semana.com/la-lista-clinton/182502/",
+      "nota": "Punto de partida, sin verificar: Orden Ejecutiva 12978 del 21 de octubre de 1995; primeros nombres: los Rodríguez Orejuela, Santacruz y Herrera."
+    },
+    {
+      "titulo": "Registro Federal de EE. UU., 24 de octubre de 1995: anexo de la Orden Ejecutiva 12978",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1995-10-24/html/95-26569.htm",
+      "nota": "Documento oficial con los cuatro jefes del cartel de Cali."
+    },
+    {
+      "titulo": "Occidente: Gilberto Rodríguez Orejuela sale de la Lista Clinton",
+      "url": "https://occidente.co/colombia/gilberto-rodriguez-orejuela-lista-clinton-ofac/",
+      "nota": "Punto de partida, sin verificar: retirado en julio de 2026, cuatro años después de su muerte; sus bienes siguen restringidos."
+    },
+    {
+      "titulo": "Tesoro de EE. UU.: comunicado sobre la red de los Rodríguez Orejuela (jl2436)",
+      "url": "https://home.treasury.gov/news/press-releases/jl2436",
+      "nota": "Condenas de 30 años de los dos hermanos."
+    },
+    {
+      "titulo": "FBI Miami: condena de Diego Montoya Sánchez («Don Diego»)",
+      "url": "https://www.fbi.gov/miami/press-releases/2009/mm102109.htm",
+      "nota": "45 años de prisión, 21 de octubre de 2009."
+    },
+    {
+      "titulo": "InSight Crime: «El Loco» Barrera, 35 años de prisión",
+      "url": "https://insightcrime.org/es/noticias/noticias-del-dia/capo-colombiano-el-loco-barrera-sentenciado-35-anos-prision-eeuu/",
+      "nota": "Punto de partida, sin verificar: unas 400 toneladas al año según la fiscalía de EE. UU."
+    },
+    {
+      "titulo": "Departamento de Justicia de EE. UU.: condena de Salvatore Mancuso",
+      "url": "https://www.justice.gov/opa/pr/colombian-paramilitary-leader-sentenced-more-15-years-prison-international-drug-trafficking",
+      "nota": "Designado en febrero de 2004 bajo la Ley Kingpin."
+    },
+    {
+      "titulo": "Tesoro de EE. UU.: designación de Wilber Varela «Jabón» (js3012)",
+      "url": "https://home.treasury.gov/news/press-releases/js3012",
+      "nota": "Falta confirmar si sigue en la lista vigente."
+    },
+    {
+      "titulo": "El Tiempo: «Chiquito Malo» entra a la Lista Clinton",
+      "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/ee-uu-incluye-a-alias-chiquito-malo-lider-del-clan-del-golfo-en-la-lista-clinton-809742",
+      "nota": "Sin condena: se nombra «señalado». Sigue prófugo."
+    }
+  ],
+  "enlaces": {
+    "documento": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP",
+    "guion": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.31667",
+    "voz": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.71993",
+    "enlaces_material": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.56891",
+    "audio_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.65471",
+    "filtro_de_prensa": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.62360",
+    "cobertura_material_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.49038"
   },
-  "3": {
-   "estado": "hecho",
-   "plan": "2026-12-23",
-   "real": "2026-12-23",
-   "nota": "Cinco entregas en el PC (10_Top7_Lista_Clinton/05_Evidencias, 347 archivos verificados con md5): 20 videos (11 oficiales de Presidencia, Fiscalía, Fuerzas Militares, MinDefensa y la Fiscalía federal de Brooklyn, y 9 fragmentos de 8 medios), 41 fotos (personas del conteo, cárceles, cortes, lugares y el afiche del FBI de Montoya), 20 documentos oficiales en PDF (con las cuatro páginas del Departamento de Justicia que guardó el creador), los comunicados de las condenas con el párrafo de cada cifra del guion (entre ellos, el del Departamento de Justicia en español sobre la extradición de Montoya), la página de la Casa Blanca de 1995, fichas de la OFAC y de prisiones, y prensa. La voz de Clinton entra con la retransmisión de C-SPAN. Por pedido del creador del 5 de diciembre (2:07 p. m.), todo fragmento de medios lleva el filtro de prensa: ese día se enviaron la hoja «antes y después» de los ocho medios y una prueba con audio. Audio real ya ubicado, con su tiempo en cada archivo: Clinton, Santos («ha caído el último de los grandes capos»), Duque («solamente comparable con la caída de Pablo Escobar»), el fiscal federal y el jefe de HSI en la rueda de prensa de Brooklyn, el embajador McKinley y Gilberto Rodríguez Orejuela en W Radio. Lista de cobertura del guion aprobado, frase por frase (00_lista_de_cobertura_v10.tsv): de 229 frases, 203 van con material real (89 %) y suman 750 de los 823 segundos de voz (91 %); las otras 26 son gráficos del canal, 14 con foto o documento real; sin huecos y sin material de archivo. Los huecos se cerraron con los párrafos exactos de la prensa, el archivo de cambios de la OFAC, el buscador de la OFAC por el programa SDNT (53 resultados) y la lápida de Escobar. Alerta: la lista deja 617 segundos con documentos y páginas (75 %) y solo 133 con fotos y video (16 %), el mismo desequilibrio que el creador señaló en el video 9 el 5 de diciembre («demasiado texto, necesita más fotos reales»). Antes de montar se buscan más fotos y video de cada persona, lugar y captura, sobre todo en los puestos 6, 2 y 1; en el montaje la imagen va primero y la página entra unos segundos como prueba. Siguen abiertos: dos enlaces de medios sin bajar (captura de «Don Diego», AP Archive de 2007, y operativo de la extradición de «Otoniel», Noticias Caracol), la grabación original de la ONU (se pide con formulario), video oficial de la captura de Montoya y del puesto 6, y las fotos oficiales de la llegada de Mancuso (Migración Colombia y Policía, en X). Cerrado el 23 de diciembre de 2026: lista de cobertura v2 (00_lista_de_cobertura_v10_v2.tsv), con la imagen primero: 557 s de fotos y video (68 %), 227 s de páginas (28 %) y 40 s de gráficos (5 %), de 823 s de voz; antes eran 133 s de imagen y 617 s de páginas. Nuevo: video de AP Archive del 11 de septiembre de 2007 con Diego Montoya capturado, bajando del avión (sin audio, 640 × 360: enmarcado y con filtro de prensa), que llena el hueco del puesto 5. Confirmado el origen de la entrevista a Carlos Castaño: «Cara a Cara», Caracol Televisión, 1 de marzo de 2000. El video de la captura de Miguel Rodríguez Orejuela sigue sin origen confirmado y no se usa. Lo que seguía abierto (grabación original de la ONU, fotos oficiales de la llegada de Mancuso) es opcional: esas frases ya tienen imagen."
-  },
-  "4": {
-   "estado": "hecho",
-   "plan": "2026-12-24",
-   "real": "2026-12-05",
-   "nota": "Verificación hecha contra fuentes primarias: lista vigente del Tesoro (descargada el 5 de diciembre), archivo de cambios de la OFAC, comunicados del Tesoro y del Departamento de Justicia y localizador de prisiones. El creador aprobó el orden del conteo (criterio: lo probado ante un juez) y las fichas con el guion, el 5 de diciembre de 2026 a las 2:55 p. m. La frase de Gilberto Rodríguez Orejuela sobre la lista (W Radio, 2004) quedó verificada contra el archivo de cambios de la OFAC: ficha «¿PURA CARRETA?», a medias."
-  },
-  "5": {
-   "estado": "hecho",
-   "plan": "2026-12-25",
-   "real": "2026-12-05",
-   "nota": "Guion aprobado por el creador el 5 de diciembre de 2026, 2:55 p. m. («Guion aprobado, avanza full»): el texto v1 con las dos propuestas de ese día (en el puesto 1, la voz de Gilberto Rodríguez Orejuela en 2004 con su ficha «¿PURA CARRETA?»; en el puesto 3, la advertencia del jefe de HSI en Nueva York como puente con el puesto 7) y seis entradas de audio real (Clinton dos veces, Santos, Duque, el jefe de HSI y Gilberto: 41 segundos). Copia de voz: 2.116 palabras y 12.969 caracteres en diez secciones. La línea de contexto sobre las designaciones de 2025 quedó por fuera: no estaba en el texto aprobado. Entrada corta, por el criterio que el creador aprobó ese día tras el análisis del canal: en el montaje queda por fuera el párrafo del gancho «Quien aparece en ella no va preso…» (grabado y guardado), y «Soy Draco Fénix» llega en el segundo 24 en lugar del 37. Texto grabado: en el documento del video y en 02_Guion del PC."
-  },
-  "6": {
-   "estado": "en_curso",
-   "plan": "2026-12-26",
-   "real": null,
-   "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «Los 7 criminales más peligrosos de la Lista Clinton», «Pablo Escobar nunca estuvo en la Lista Clinton: estos 7 sí» y «Lista Clinton: los 7 capos colombianos con más delitos probados». Título 2: la Lista Clinton nació en 1995 y Escobar murió en 1993, así que nunca estuvo en ella. Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
-  },
-  "7": {
-   "estado": "pendiente",
-   "plan": "2026-12-27",
-   "real": null,
-   "nota": ""
-  },
-  "8": {
-   "estado": "hecho",
-   "plan": "2026-12-28",
-   "real": "2026-12-05",
-   "nota": "Voz grabada el 5 de diciembre de 2026 en ElevenLabs (David, Eleven v4, ajustes del piloto): 10 secciones, una toma cada una (13 min 55 s; 12.969 créditos). Revisada palabra por palabra con dos transcriptores: solo difieren cifras que el transcriptor escribe en números, nombres propios y siglas (AUC, JEP, AK-47). Dos puntos quedan para confirmar de oído, porque los modelos dudan aunque la frase es la del guion: «El América de Cali» (sección 09; se grabó un parche de dos tomas, 280 créditos, que dio la misma duda, y quedó la toma original) y «Repasa el conteo» (sección 10). En 03_Voz del PC; parche y revisiones en 99_Archivo_de_trabajo/voz_partes."
-  },
-  "9": {
-   "estado": "hecho",
-   "plan": "2026-12-29",
-   "real": "2026-12-05",
-   "nota": "Voz limpia el 5 de diciembre de 2026: 48 kHz, filtro de graves y −18 LUFS por sección (pico máximo −1,5 dBFS). Seis fragmentos de audio real (41,4 s) cortados de los originales del PC, a −20,5 LUFS y sin alterar (solo filtro de graves, nivel y rampa), verificados con dos transcriptores y puestos en su pausa: Clinton en el gancho y en el puesto 1, Santos en el puesto 4, Duque y el jefe de HSI en el puesto 3, y Gilberto Rodríguez Orejuela en el puesto 1. Total con audio real y la entrada corta: 14 min 19 s (14 min 32 s con la entrada completa, que queda en 99_Archivo_de_trabajo/voz_partes/entrada_completa). El subtítulo de Gilberto quedó como se oye: «Pero en la Lista Clinton, en sí, no han salido ni empresas ni personas». Línea de tiempo y subtítulos en 03_Voz/limpia del PC (20 archivos de audio verificados)."
-  },
-  "10": {
-   "estado": "pendiente",
-   "plan": "2026-12-30",
-   "real": null,
-   "nota": ""
-  },
-  "11": {
-   "estado": "pendiente",
-   "plan": "2026-12-30",
-   "real": null,
-   "nota": ""
-  },
-  "12": {
-   "estado": "pendiente",
-   "plan": "2026-12-31",
-   "real": null,
-   "nota": ""
-  },
-  "13": {
-   "estado": "pendiente",
-   "plan": "2027-01-07",
-   "real": null,
-   "nota": ""
-  }
- },
- "fuentes": [
-  {
-   "titulo": "Semana: «La Lista Clinton»",
-   "url": "https://www.semana.com/la-lista-clinton/182502/",
-   "nota": "Punto de partida, sin verificar: Orden Ejecutiva 12978 del 21 de octubre de 1995; primeros nombres: los Rodríguez Orejuela, Santacruz y Herrera."
-  },
-  {
-   "titulo": "Registro Federal de EE. UU., 24 de octubre de 1995: anexo de la Orden Ejecutiva 12978",
-   "url": "https://www.govinfo.gov/content/pkg/FR-1995-10-24/html/95-26569.htm",
-   "nota": "Documento oficial con los cuatro jefes del cartel de Cali."
-  },
-  {
-   "titulo": "Occidente: Gilberto Rodríguez Orejuela sale de la Lista Clinton",
-   "url": "https://occidente.co/colombia/gilberto-rodriguez-orejuela-lista-clinton-ofac/",
-   "nota": "Punto de partida, sin verificar: retirado en julio de 2026, cuatro años después de su muerte; sus bienes siguen restringidos."
-  },
-  {
-   "titulo": "Tesoro de EE. UU.: comunicado sobre la red de los Rodríguez Orejuela (jl2436)",
-   "url": "https://home.treasury.gov/news/press-releases/jl2436",
-   "nota": "Condenas de 30 años de los dos hermanos."
-  },
-  {
-   "titulo": "FBI Miami: condena de Diego Montoya Sánchez («Don Diego»)",
-   "url": "https://www.fbi.gov/miami/press-releases/2009/mm102109.htm",
-   "nota": "45 años de prisión, 21 de octubre de 2009."
-  },
-  {
-   "titulo": "InSight Crime: «El Loco» Barrera, 35 años de prisión",
-   "url": "https://insightcrime.org/es/noticias/noticias-del-dia/capo-colombiano-el-loco-barrera-sentenciado-35-anos-prision-eeuu/",
-   "nota": "Punto de partida, sin verificar: unas 400 toneladas al año según la fiscalía de EE. UU."
-  },
-  {
-   "titulo": "Departamento de Justicia de EE. UU.: condena de Salvatore Mancuso",
-   "url": "https://www.justice.gov/opa/pr/colombian-paramilitary-leader-sentenced-more-15-years-prison-international-drug-trafficking",
-   "nota": "Designado en febrero de 2004 bajo la Ley Kingpin."
-  },
-  {
-   "titulo": "Tesoro de EE. UU.: designación de Wilber Varela «Jabón» (js3012)",
-   "url": "https://home.treasury.gov/news/press-releases/js3012",
-   "nota": "Falta confirmar si sigue en la lista vigente."
-  },
-  {
-   "titulo": "El Tiempo: «Chiquito Malo» entra a la Lista Clinton",
-   "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/ee-uu-incluye-a-alias-chiquito-malo-lider-del-clan-del-golfo-en-la-lista-clinton-809742",
-   "nota": "Sin condena: se nombra «señalado». Sigue prófugo."
-  }
- ],
- "enlaces": {
-  "documento": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP",
-  "guion": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.31667",
-  "voz": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.71993",
-  "enlaces_material": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.56891",
-  "audio_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.65471",
-  "filtro_de_prensa": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.62360",
-  "cobertura_material_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.49038"
- },
- "metricas": null,
- "bitacora": [
-  {
-   "fecha": "2026-12-02",
-   "texto": "El creador aprueba para el video 10 el top 7 de los peores criminales de la Lista Clinton."
-  },
-  {
-   "fecha": "2026-12-04",
-   "texto": "El creador aprueba los tres títulos de la prueba A/B del video 10."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Video 10: arranca la investigación de la Lista Clinton y de los siete expedientes; documento del video creado."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Investigación, verificación y guion v1 en un día. Hallazgos propios: Pablo Escobar nunca estuvo en la lista (buscador oficial: 0 resultados); Carlos Castaño, muerto desde 2004, sigue en ella; de la orden original de Clinton quedan 53 nombres; y el localizador de prisiones da la sede y la fecha de salida de los cuatro presos. Primera entrega de material real en el PC."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Segunda entrega de material real: 101 archivos más (9 videos oficiales, 39 fotos, los comunicados oficiales de las condenas y la página de la Casa Blanca de 1995). Los videos y parte de las fotos se bajaron desde el PC, porque YouTube y Wikimedia limitaron la nube; cuando YouTube pidió verificación también en el PC, se paró ahí."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Pedido del creador (1:28 p. m.): usar Claude in Chrome cuando un sitio se bloquee y reunir los enlaces del material para descargarlo él también. Con Chrome se ubicaron 31 enlaces (video oficial de MinDefensa con licencia Creative Commons, AP Archive de 1995 y 2007, llegada de Mancuso, afiche del FBI) y se capturó la página oficial de la condena de Mancuso."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Tercera entrega de material real (34 archivos; el banco queda en 312): las cuatro páginas del Departamento de Justicia que guardó el creador, el comunicado oficial en español de la extradición de Montoya, la voz de Clinton en la ONU (C-SPAN, en Internet Archive), los nueve videos que bajó el creador y el afiche del FBI. Pedido del creador (2:07 p. m.): «distorsiona todo con filtros, para evitar reclamaciones»; todo fragmento de medios entra con el filtro de prensa del canal, y se enviaron la hoja «antes y después» de los ocho medios y una prueba de 20 segundos con la voz de Clinton. Con dos transcriptores se ubicaron nueve frases de audio real (Clinton, Santos, Duque, la rueda de prensa de Brooklyn, el embajador McKinley y Gilberto Rodríguez Orejuela). Hallazgo propio: en 2004 Gilberto dijo que de la Lista Clinton no había salido nadie, y el archivo de cambios de la OFAC, revisado nombre por nombre, muestra que ya habían salido al menos 22 personas (la primera, el 15 de enero de 1997) y ninguna empresa hasta el 19 de julio de 2005. El mismo archivo confirma que el América de Cali salió de la lista el 3 de abril de 2013."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Criterios aprobados por el creador tras el análisis del canal del 5 de diciembre de 2026 (sección «Lecciones del análisis» de CLAUDE.md): entrada del gancho más corta para llegar antes a «Soy Draco Fénix», duración de 12 a 15 minutos, miniatura y título pensados para videos sugeridos (meta: 4 % de CTR) y cada Short con un nombre conocido al inicio del corte y del título; el S01 sale en YouTube a las 7:00 a. m."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Guion aprobado por el creador (2:55 p. m.: «Guion aprobado, avanza full»). Ese mismo día: copia de voz con seis entradas de audio real, voz grabada en ElevenLabs (10 secciones, 13 min 55 s, 12.969 créditos, más un parche de 280), revisión con dos transcriptores, limpieza a −18 LUFS y fragmentos de audio real cortados de los originales (41 s). El video queda en 14 min 32 s de voz y audio real, antes de cortinillas. Por orden del creador (2:51 p. m.) se vació la carpeta _to_delete del video 10 en el PC (41 archivos, 715 MB); las de los videos 3, 6, 8 y 9 siguen sin tocar."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Criterios del análisis del canal aplicados al video 10, con la voz ya grabada: la entrada del gancho se acortó en el montaje, sin regrabar (después de la voz de Clinton sigue «¿Qué hay que hacer…?»; quedan por fuera cinco frases que la sección «La lista» retoma) y «Soy Draco Fénix» llega en el segundo 24 en lugar del 37. La voz con el audio real queda en 14 min 19 s, para un video por debajo de los 15 minutos. El creador recibió la previa completa y el gancho con la entrada corta."
-  },
-  {
-   "fecha": "2026-12-05",
-   "texto": "Lista de cobertura del video 10 terminada con el guion aprobado: 203 de 229 frases (89 %) y 750 de 823 segundos (91 %) con material real, sin huecos; cuarta y quinta entregas de material real en el PC (347 archivos, 347 de 347 verificados). La lista quedó con 617 segundos de páginas de texto y 133 de fotos y video: tras el pedido del creador sobre el video 9 (3:45 p. m., «demasiado texto, necesita más fotos reales»), antes del montaje se refuerzan las fotos y el video."
-  },
-  {
-   "fecha": "2026-12-07",
-   "texto": "Cambio de fecha: pasa del jueves 31 de diciembre al domingo 3 de enero de 2027, porque el creador pidió «lo antes posible» el video del soldado que apostó por la captura de Maduro (video 16), que toma el 31 de diciembre. Las fechas planeadas de los pasos no se movieron."
-  },
-  {
-   "fecha": "2026-12-12",
-   "texto": "Sexta entrega de material real (más imagen, por el criterio del 5 de diciembre): 9 videos y 3 fotos para los puestos 6, 2 y 1 (cabañas de Mérida en 2008, extradición de los 14 exjefes paramilitares con video de la DIJIN, Mancuso en el Congreso en 2004, captura y extradición de Gilberto Rodríguez Orejuela, Cali y Cartago). 359 archivos verificados con md5 en el PC. Dos videos quedan sin usar hasta confirmar el medio original."
-  },
-  {
-   "fecha": "2026-12-23",
-   "texto": "Paso 3 (Evidencias) cerrado: lista de cobertura v2 con 68 % de imagen real y 28 % de páginas, video de AP con la captura de «Don Diego» y origen confirmado de la entrevista a Castaño. Sigue el paso 6 (miniaturas)."
-  }
- ],
- "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
+  "metricas": null,
+  "bitacora": [
+    {
+      "fecha": "2026-12-02",
+      "texto": "El creador aprueba para el video 10 el top 7 de los peores criminales de la Lista Clinton."
+    },
+    {
+      "fecha": "2026-12-04",
+      "texto": "El creador aprueba los tres títulos de la prueba A/B del video 10."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Video 10: arranca la investigación de la Lista Clinton y de los siete expedientes; documento del video creado."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Investigación, verificación y guion v1 en un día. Hallazgos propios: Pablo Escobar nunca estuvo en la lista (buscador oficial: 0 resultados); Carlos Castaño, muerto desde 2004, sigue en ella; de la orden original de Clinton quedan 53 nombres; y el localizador de prisiones da la sede y la fecha de salida de los cuatro presos. Primera entrega de material real en el PC."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Segunda entrega de material real: 101 archivos más (9 videos oficiales, 39 fotos, los comunicados oficiales de las condenas y la página de la Casa Blanca de 1995). Los videos y parte de las fotos se bajaron desde el PC, porque YouTube y Wikimedia limitaron la nube; cuando YouTube pidió verificación también en el PC, se paró ahí."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Pedido del creador (1:28 p. m.): usar Claude in Chrome cuando un sitio se bloquee y reunir los enlaces del material para descargarlo él también. Con Chrome se ubicaron 31 enlaces (video oficial de MinDefensa con licencia Creative Commons, AP Archive de 1995 y 2007, llegada de Mancuso, afiche del FBI) y se capturó la página oficial de la condena de Mancuso."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Tercera entrega de material real (34 archivos; el banco queda en 312): las cuatro páginas del Departamento de Justicia que guardó el creador, el comunicado oficial en español de la extradición de Montoya, la voz de Clinton en la ONU (C-SPAN, en Internet Archive), los nueve videos que bajó el creador y el afiche del FBI. Pedido del creador (2:07 p. m.): «distorsiona todo con filtros, para evitar reclamaciones»; todo fragmento de medios entra con el filtro de prensa del canal, y se enviaron la hoja «antes y después» de los ocho medios y una prueba de 20 segundos con la voz de Clinton. Con dos transcriptores se ubicaron nueve frases de audio real (Clinton, Santos, Duque, la rueda de prensa de Brooklyn, el embajador McKinley y Gilberto Rodríguez Orejuela). Hallazgo propio: en 2004 Gilberto dijo que de la Lista Clinton no había salido nadie, y el archivo de cambios de la OFAC, revisado nombre por nombre, muestra que ya habían salido al menos 22 personas (la primera, el 15 de enero de 1997) y ninguna empresa hasta el 19 de julio de 2005. El mismo archivo confirma que el América de Cali salió de la lista el 3 de abril de 2013."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Criterios aprobados por el creador tras el análisis del canal del 5 de diciembre de 2026 (sección «Lecciones del análisis» de CLAUDE.md): entrada del gancho más corta para llegar antes a «Soy Draco Fénix», duración de 12 a 15 minutos, miniatura y título pensados para videos sugeridos (meta: 4 % de CTR) y cada Short con un nombre conocido al inicio del corte y del título; el S01 sale en YouTube a las 7:00 a. m."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Guion aprobado por el creador (2:55 p. m.: «Guion aprobado, avanza full»). Ese mismo día: copia de voz con seis entradas de audio real, voz grabada en ElevenLabs (10 secciones, 13 min 55 s, 12.969 créditos, más un parche de 280), revisión con dos transcriptores, limpieza a −18 LUFS y fragmentos de audio real cortados de los originales (41 s). El video queda en 14 min 32 s de voz y audio real, antes de cortinillas. Por orden del creador (2:51 p. m.) se vació la carpeta _to_delete del video 10 en el PC (41 archivos, 715 MB); las de los videos 3, 6, 8 y 9 siguen sin tocar."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Criterios del análisis del canal aplicados al video 10, con la voz ya grabada: la entrada del gancho se acortó en el montaje, sin regrabar (después de la voz de Clinton sigue «¿Qué hay que hacer…?»; quedan por fuera cinco frases que la sección «La lista» retoma) y «Soy Draco Fénix» llega en el segundo 24 en lugar del 37. La voz con el audio real queda en 14 min 19 s, para un video por debajo de los 15 minutos. El creador recibió la previa completa y el gancho con la entrada corta."
+    },
+    {
+      "fecha": "2026-12-05",
+      "texto": "Lista de cobertura del video 10 terminada con el guion aprobado: 203 de 229 frases (89 %) y 750 de 823 segundos (91 %) con material real, sin huecos; cuarta y quinta entregas de material real en el PC (347 archivos, 347 de 347 verificados). La lista quedó con 617 segundos de páginas de texto y 133 de fotos y video: tras el pedido del creador sobre el video 9 (3:45 p. m., «demasiado texto, necesita más fotos reales»), antes del montaje se refuerzan las fotos y el video."
+    },
+    {
+      "fecha": "2026-12-07",
+      "texto": "Cambio de fecha: pasa del jueves 31 de diciembre al domingo 3 de enero de 2027, porque el creador pidió «lo antes posible» el video del soldado que apostó por la captura de Maduro (video 16), que toma el 31 de diciembre. Las fechas planeadas de los pasos no se movieron."
+    },
+    {
+      "fecha": "2026-12-12",
+      "texto": "Sexta entrega de material real (más imagen, por el criterio del 5 de diciembre): 9 videos y 3 fotos para los puestos 6, 2 y 1 (cabañas de Mérida en 2008, extradición de los 14 exjefes paramilitares con video de la DIJIN, Mancuso en el Congreso en 2004, captura y extradición de Gilberto Rodríguez Orejuela, Cali y Cartago). 359 archivos verificados con md5 en el PC. Dos videos quedan sin usar hasta confirmar el medio original."
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Paso 3 (Evidencias) cerrado: lista de cobertura v2 con 68 % de imagen real y 28 % de páginas, video de AP con la captura de «Don Diego» y origen confirmado de la entrevista a Castaño. Sigue el paso 6 (miniaturas)."
+    },
+    {
+      "fecha": "2026-12-24",
+      "texto": "Miniatura A del video 10 con 95 en vidIQ; B, C y los tres títulos quedan por debajo de 88 y se terminan el 26 de diciembre, con los créditos renovados."
+    }
+  ],
+  "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
 }
