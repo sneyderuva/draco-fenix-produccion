@@ -65,22 +65,22 @@
       "nota": "Voz limpia el 23 de diciembre de 2026: 48 kHz, −18 LUFS, 11 min 29 s. En la sección 4 se cortó «hacia las dos de la mañana», sin regrabar. Falta insertar el audio real de la Casa Blanca, que entra en el montaje."
     },
     "10": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-28",
-      "real": null,
-      "nota": "Corte v2 aprobado por el creador el 24 de diciembre de 2026 (2:29 a. m.). En proceso el máster en 4K. Corte de 12:35: 311 s de video, 99 s de fotos, 90 s de documentos y 237 s de gráficos animados."
+      "real": "2026-12-24",
+      "nota": "Corte v2 aprobado por el creador el 24 de diciembre de 2026 (2:29 a. m.). Máster renderizado directamente en 4K (3840 × 2160, 30 fps): 12:35, 144 planos, −14,1 LUFS, 2,6 GB (md5 c865543b…), comparado plano por plano con el corte aprobado. En 07_Exportados y en YOUTUBE/TERMINADOS, con md5 comprobado. 311 s de video, 99 s de fotos, 90 s de documentos y 237 s de gráficos animados. Proyecto de Filmora armado en 06_Edicion_Filmora (144 planos en 4K y tres pistas de audio), sin abrir todavía en Filmora."
     },
     "11": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-29",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-24",
+      "nota": "Subido el 24 de diciembre de 2026 y programado en YouTube para el jueves 31 de diciembre, 6:00 p. m. (youtu.be/V1Agw-k8gMk). Prueba A/B de tres títulos y tres miniaturas guardada (arranca al ser público), descripción con capítulos, 16 etiquetas, subtítulos en español, pantalla final y uso de IA declarado. Reclamos de derechos de autor: ninguno, revisado el 24 de diciembre a las 4:29 a. m.; se revisa de nuevo la víspera. El borrador que quedó en vidIQ no se publica: duplicaría el video."
     },
     "12": {
       "estado": "pendiente",
       "plan": "2026-12-30",
       "real": null,
-      "nota": ""
+      "nota": "Sin cortes del video largo (pausados desde el 14 de diciembre). Faltan el carrusel y las dos historias de Instagram para el 31 de diciembre: se diseñan y se publican con la aprobación del creador. El comentario fijado y «publicado_el» quedan para el día del estreno, en tarea programada."
     },
     "13": {
       "estado": "pendiente",
@@ -156,7 +156,9 @@
       "nota": "Leída."
     }
   ],
-  "enlaces": {},
+  "enlaces": {
+    "youtube": "https://youtu.be/V1Agw-k8gMk"
+  },
   "metricas": null,
   "bitacora": [
     {
@@ -178,6 +180,14 @@
     {
       "fecha": "2026-12-23",
       "texto": "Tres miniaturas diseñadas y calificadas en vidIQ (91, 92 y 92) para la prueba A/B."
+    },
+    {
+      "fecha": "2026-12-24",
+      "texto": "Corte v2 aprobado. Máster 4K subido desde el Chrome del PC y programado para el jueves 31 de diciembre a las 6:00 p. m. (youtu.be/V1Agw-k8gMk), con prueba A/B de tres títulos y tres miniaturas, subtítulos en español y pantalla final."
+    },
+    {
+      "fecha": "2026-12-24",
+      "texto": "YouTube terminó de procesar el video: queda «Programado» y sin reclamos de derechos de autor. Proyecto de Filmora y planos en 4K guardados en el PC."
     }
   ],
   "contexto": "Decimosexto video del tablero, en el lugar del jueves 31 de diciembre de 2026 (Nochevieja). Veredicto del 18 de diciembre de 2026: Gannon Ken Van Dyke, culpable de fraude electrónico y absuelto de otros cuatro cargos; la sentencia es el 25 de junio de 2027 y puede apelar. Lo que el jurado no dio por probado se dice «según la Fiscalía». La foto del acusado en cubierta, de uniforme y con un fusil, viene de la acusación: sale sin difuminar (persona del caso), con su fuente; los demás militares de las fotos oficiales se difuminan. Material real primero: comunicado y acusación de la Fiscalía, demanda de la CFTC, fotos y videos oficiales de la Operación Absolute Resolve (Casa Blanca, Departamento de Guerra), capturas del mercado de Polymarket y dibujos del tribunal publicados por la prensa como evidencia citada."
