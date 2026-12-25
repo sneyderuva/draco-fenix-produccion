@@ -47,10 +47,10 @@
       "nota": "Juego de miniaturas definido con el creador el 24 de diciembre de 2026: A «LOS PEORES · 7» (edificio del Tesoro, 95 en vidIQ), B (IA de Canva: hombre de bigote en ficha policial, «LA LISTA CLINTON · LOS 7 MÁS PELIGROSOS», media MAHer3cDp8g) y C (IA de Canva: hombre canoso, «¿QUIÉN ES EL N.º 1?», media MAHer9l--Mg), con personajes inventados y el rótulo «IMAGEN ILUSTRATIVA · IA». B y C se califican el 26 de diciembre, con los créditos de vidIQ renovados (quedan 4), y necesitan 88 o más. Títulos del 4 de diciembre: 86, 84 y 84; se proponen variantes ese día."
     },
     "7": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-27",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-24",
+      "nota": "Insumos del corte v1 (24 de diciembre de 2026): carpeta del expediente 010, placas del conteo 7 a 1, etiqueta de sección, tarjetas del canal, ficha «¿Pura carreta?» sobre la entrevista de W Radio, rótulos de fuente de cada plano, marcas de retrato y subtítulos del audio real. Música: Kevin MacLeod (CC BY 4.0), una pista por bloque; efectos de papel."
     },
     "8": {
       "estado": "hecho",
@@ -65,10 +65,10 @@
       "nota": "Voz limpia el 5 de diciembre de 2026: 48 kHz, filtro de graves y −18 LUFS por sección (pico máximo −1,5 dBFS). Seis fragmentos de audio real (41,4 s) cortados de los originales del PC, a −20,5 LUFS y sin alterar (solo filtro de graves, nivel y rampa), verificados con dos transcriptores y puestos en su pausa: Clinton en el gancho y en el puesto 1, Santos en el puesto 4, Duque y el jefe de HSI en el puesto 3, y Gilberto Rodríguez Orejuela en el puesto 1. Total con audio real y la entrada corta: 14 min 19 s (14 min 32 s con la entrada completa, que queda en 99_Archivo_de_trabajo/voz_partes/entrada_completa). El subtítulo de Gilberto quedó como se oye: «Pero en la Lista Clinton, en sí, no han salido ni empresas ni personas». Línea de tiempo y subtítulos en 03_Voz/limpia del PC (20 archivos de audio verificados)."
     },
     "10": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2026-12-30",
       "real": null,
-      "nota": ""
+      "nota": "Corte v1 en 4K montado en la nube (14:42, 300 planos, −14,0 LUFS, pico −1,3 dB) y copiado a 07_Exportados con md5 igual. Material: 412 s de video real, 185 s de fotos, 227 s de páginas y 58 s de gráficos. Retratos fijos con la cara distorsionada y su marca; filtro de prensa en todos los fragmentos de medios. Espera la revisión del creador. Falta: proyecto de Filmora y copia a TERMINADOS, cuando lo apruebe."
     },
     "11": {
       "estado": "pendiente",
@@ -206,6 +206,10 @@
     {
       "fecha": "2026-12-24",
       "texto": "Miniatura A del video 10 con 95 en vidIQ; B, C y los tres títulos quedan por debajo de 88 y se terminan el 26 de diciembre, con los créditos renovados."
+    },
+    {
+      "fecha": "2026-12-24",
+      "texto": "Video 10: corte v1 en 4K enviado al creador para revisión (copia de 720p en el chat; máster en 07_Exportados)."
     }
   ],
   "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
