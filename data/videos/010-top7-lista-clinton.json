@@ -65,10 +65,10 @@
       "nota": "Voz limpia el 5 de diciembre de 2026: 48 kHz, filtro de graves y −18 LUFS por sección (pico máximo −1,5 dBFS). Seis fragmentos de audio real (41,4 s) cortados de los originales del PC, a −20,5 LUFS y sin alterar (solo filtro de graves, nivel y rampa), verificados con dos transcriptores y puestos en su pausa: Clinton en el gancho y en el puesto 1, Santos en el puesto 4, Duque y el jefe de HSI en el puesto 3, y Gilberto Rodríguez Orejuela en el puesto 1. Total con audio real y la entrada corta: 14 min 19 s (14 min 32 s con la entrada completa, que queda en 99_Archivo_de_trabajo/voz_partes/entrada_completa). El subtítulo de Gilberto quedó como se oye: «Pero en la Lista Clinton, en sí, no han salido ni empresas ni personas». Línea de tiempo y subtítulos en 03_Voz/limpia del PC (20 archivos de audio verificados)."
     },
     "10": {
-      "estado": "espera",
+      "estado": "hecho",
       "plan": "2026-12-30",
-      "real": null,
-      "nota": "Corte v1 en 4K montado en la nube (14:42, 300 planos, −14,0 LUFS, pico −1,3 dB) y copiado a 07_Exportados con md5 igual. Material: 412 s de video real, 185 s de fotos, 227 s de páginas y 58 s de gráficos. Retratos fijos con la cara distorsionada y su marca; filtro de prensa en todos los fragmentos de medios. Espera la revisión del creador. Falta: proyecto de Filmora y copia a TERMINADOS, cuando lo apruebe."
+      "real": "2026-12-24",
+      "nota": "Corte v1 aprobado por el creador el 24 de diciembre de 2026, 11:27 p. m. Máster en 4K (14:42, 26.460 cuadros, −14,0 LUFS), con cuatro cuadros de desfase corregidos después de la cortinilla, en 07_Exportados y en TERMINADOS (md5 igual al de la nube). Proyecto de Filmora en 06_Edicion_Filmora: 300 planos en planos_v1 (los retratos, con el nombre de la foto original), tres pistas de sonido y subtítulos; falta abrirlo en Filmora para comprobarlo. Material: 412 s de video real, 185 s de fotos, 227 s de páginas y 58 s de gráficos. Reglas que este corte no cumplió y pasan al video siguiente: en CLAUDE.md."
     },
     "11": {
       "estado": "pendiente",
@@ -210,6 +210,10 @@
     {
       "fecha": "2026-12-24",
       "texto": "Video 10: corte v1 en 4K enviado al creador para revisión (copia de 720p en el chat; máster en 07_Exportados)."
+    },
+    {
+      "fecha": "2026-12-24",
+      "texto": "Video 10: corte v1 aprobado; máster en TERMINADOS y proyecto de Filmora generado."
     }
   ],
   "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
