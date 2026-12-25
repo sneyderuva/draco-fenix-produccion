@@ -29,6 +29,21 @@
       "titulo": "Noticias Caracol (El Rastro): las pruebas que dejaron al descubierto al señalado",
       "url": "https://www.noticiascaracol.com/el-rastro/las-pruebas-que-dejaron-al-descubierto-al-senalado-del-crimen-del-fundador-de-arepas-el-carriel-pr30",
       "nota": "Huellas, llamadas e interceptaciones. El Rastro ya contó el caso como «Enemigo en casa»: el título del canal debe ser otro."
+    },
+    {
+      "titulo": "Gobernación de Cundinamarca: capturados los responsables (10 de febrero de 2025)",
+      "url": "https://www.cundinamarca.gov.co/noticias/capturados-los-responsables-del-asesinato-del-empresario-luis-alfonso-valencia-en-guaduas",
+      "nota": "Comunicado oficial; falta leerlo completo desde el PC."
+    },
+    {
+      "titulo": "El Espectador: imputación ante juez de garantías (10 de febrero de 2025)",
+      "url": "https://www.elespectador.com/bogota/capturados-responsables-del-homicidio-del-fundador-de-alimentos-el-carriel/",
+      "nota": "Cita a la Fiscalía Seccional Cundinamarca; sin verificar."
+    },
+    {
+      "titulo": "Publimetro: condena por preacuerdo (22 de septiembre de 2025)",
+      "url": "https://www.publimetro.co/noticias/2025/09/22/condenan-a-dos-hombres-por-el-doble-homicidio-de-empresario-de-arepas-en-guaduas-cundinamarca-estaran-36-anos-en-prision/",
+      "nota": "Cita a la Fiscalía: 36 años y 36 años y 8 meses; falta el boletín oficial."
     }
   ],
   "enlaces": {},
@@ -45,7 +60,7 @@
       "estado": "en_curso",
       "plan": "2026-12-29",
       "real": null,
-      "nota": "Investigación iniciada el 25 de diciembre de 2026. Con fuente oficial: el comunicado de la Policía del 10 de febrero de 2025 (hechos, capturas, pruebas y delitos imputados). Por confirmar con la Fiscalía o la sentencia: la condena por preacuerdo de septiembre de 2025 (la prensa da 35 años, 36 años y 36 años y 8 meses), el nombre del trabajador asesinado (dos versiones), el segundo nombre del autor material, el tiempo del empleado en la finca y quién es la sobreviviente. Falta el boletín de la Fiscalía, la declaración del gobernador y el material real."
+      "nota": "Investigación en curso (25 de diciembre de 2026). Dos fuentes oficiales: Policía y Gobernación de Cundinamarca, ambas del 10 de febrero de 2025. Las notas que citan a la Fiscalía coinciden en la condena por preacuerdo de septiembre de 2025 (36 años y 36 años y 8 meses) y en el nombre del trabajador asesinado; la televisión da otro nombre y 35 años. Falta ver el boletín de la Fiscalía y la página completa de la Gobernación, que no cargan desde la nube: se abren en el Chrome del PC. Sin eso no se cierran los pasos 2 a 4 ni se escribe el guion."
     },
     "3": {
       "estado": "pendiente",
