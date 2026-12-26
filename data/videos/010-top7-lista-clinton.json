@@ -41,10 +41,10 @@
       "nota": "Guion aprobado por el creador el 5 de diciembre de 2026, 2:55 p. m. («Guion aprobado, avanza full»): el texto v1 con las dos propuestas de ese día (en el puesto 1, la voz de Gilberto Rodríguez Orejuela en 2004 con su ficha «¿PURA CARRETA?»; en el puesto 3, la advertencia del jefe de HSI en Nueva York como puente con el puesto 7) y seis entradas de audio real (Clinton dos veces, Santos, Duque, el jefe de HSI y Gilberto: 41 segundos). Copia de voz: 2.116 palabras y 12.969 caracteres en diez secciones. La línea de contexto sobre las designaciones de 2025 quedó por fuera: no estaba en el texto aprobado. Entrada corta, por el criterio que el creador aprobó ese día tras el análisis del canal: en el montaje queda por fuera el párrafo del gancho «Quien aparece en ella no va preso…» (grabado y guardado), y «Soy Draco Fénix» llega en el segundo 24 en lugar del 37. Texto grabado: en el documento del video y en 02_Guion del PC."
     },
     "6": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-26",
-      "real": null,
-      "nota": "Prueba A/B calificada en vidIQ el 26 de diciembre. Miniaturas: A Tesoro 95, C IA «¿Quién es el N.º 1?» 90, B IA ficha policial 85 (cinco versiones probadas; no llega a 88). Títulos: «Lista Clinton: los 7 peores criminales (y por qué Escobar no está)» 91, «¿Quién es el Nº 1 de la Lista Clinton? Los 7 más peligrosos» 91 y «Pablo Escobar NO está en la Lista Clinton: estos 7 sí» 88. Falta la decisión del creador sobre la miniatura B."
+      "real": "2026-12-26",
+      "nota": "Prueba A/B aprobada por el creador el 26 de diciembre de 2026, 1:00 p. m. Miniaturas: A Tesoro (95), B IA ficha policial v2 (85, se deja así) y C IA «¿Quién es el N.º 1?» (90). Títulos: «Lista Clinton: los 7 peores criminales (y por qué Escobar no está)» (91), «¿Quién es el Nº 1 de la Lista Clinton? Los 7 más peligrosos» (91) y «Pablo Escobar NO está en la Lista Clinton: estos 7 sí» (88). Archivos en v10_clinton/mini; falta copiarlos al PC (08_Miniatura)."
     },
     "7": {
       "estado": "hecho",
@@ -222,6 +222,10 @@
     {
       "fecha": "2026-12-25",
       "texto": "Video 10: borradores de los tres reels en vidIQ, a la espera de la confirmación de fechas."
+    },
+    {
+      "fecha": "2026-12-26",
+      "texto": "Títulos y miniaturas de la prueba A/B aprobados por el creador."
     }
   ],
   "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
