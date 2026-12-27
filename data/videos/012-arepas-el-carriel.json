@@ -100,10 +100,10 @@
       "nota": "Verificación escrita el 27 de diciembre de 2026 (video12_verificacion_de_hechos.md, en 01_Investigacion): 21 datos confirmados con fuente oficial, 11 en debate o solo con prensa (van atribuidos al medio o no se dicen) y cinco versiones que circulan y no son ciertas (nombre del mayordomo, 35 años, «300 cámaras», trabajador «de años» y una fecha errada). Se sigue sin esperar aprobación, por instrucción del creador del 27 de diciembre («después yo solicito cambios»)."
     },
     "5": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2027-01-01",
-      "real": null,
-      "nota": "Guion v1 enviado al creador el 27 de diciembre de 2026 (02_Guion/video12_guion_v1.md): ocho bloques, unas 1.430 palabras de voz y cinco audios reales, cerca de 12 minutos. La voz dice el título «Arepas El Carriel: la traición detrás del crimen de su fundador»; la ficha del reloj va EN DEBATE (el reloj no los encontró: los encontraron las cámaras). La voz no se graba hasta confirmar de oído los audios reales."
+      "real": "2026-12-27",
+      "nota": "Guion v1 aprobado por el creador el 27 de diciembre de 2026 (9:50 a. m.): ocho bloques, unas 1.430 palabras de voz y cinco audios reales (gobernador Jorge Emilio Rey y coronel Andrés Serna, confirmados con dos transcriptores). La voz dice el título «Arepas El Carriel: la traición detrás del crimen de su fundador»; la ficha del reloj va EN DEBATE. Guion en 02_Guion (el texto completo no va al repositorio)."
     },
     "6": {
       "estado": "en_curso",
@@ -174,6 +174,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Investigación cerrada, verificación de hechos escrita y guion v1 enviado. Primer material real en 05_Evidencias: tres videos, ocho fotos y cuatro capturas oficiales."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Guion v1 aprobado por el creador. Voz en grabación con ElevenLabs (nueve secciones, una toma cada una)."
     }
   ]
 }
