@@ -54,6 +54,26 @@
       "titulo": "Fiscalía General de la Nación: boletín 57223 (22 de septiembre de 2025)",
       "url": "https://www.fiscalia.gov.co/noticias/responsables-del-crimen-del-dueno-de-una-empresa-dedicada-a-la-fabricacion-de-arepas-y-su-mayordomo-fueron-condenados-a-mas-de-36-anos-de-prision/",
       "nota": "Oficial: condena por preacuerdo. Pinzón Díaz, 36 años; Gómez Quintero, 36 años y 8 meses. Delitos y papel de cada uno. Dice «uno de los hombres armados»: hubo más atacantes que los dos condenados."
+    },
+    {
+      "titulo": "Gobernación y Policía de Cundinamarca: video del anuncio de las capturas (10 de febrero de 2025)",
+      "url": "https://www.youtube.com/watch?v=adK7L1j013A",
+      "nota": "Declaración del gobernador Jorge Emilio Rey y del coronel Andrés Serna, retransmitida por medios regionales. De ahí salen los audios reales del guion."
+    },
+    {
+      "titulo": "Las2orillas: historia de la empresa y primera versión de la Policía (28 de noviembre de 2024)",
+      "url": "https://www.las2orillas.co/?p=913882",
+      "nota": "Prensa: origen y cifras de la empresa; «informaciones preliminares de la Policía» hablan de entre 5 y 7 personas."
+    },
+    {
+      "titulo": "El Tiempo: el reloj hallado en poder del capturado (11 de febrero de 2025)",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/reloj-que-le-encontraron-al-asesino-de-fundador-de-arepas-el-carriel-3425775",
+      "nota": "Prensa: marca del reloj y captura en Honda."
+    },
+    {
+      "titulo": "Portafolio: los comienzos de El Carriel (30 de noviembre de 2017)",
+      "url": "https://www.portafolio.co/negocios/emprendimiento/chevrolet-el-aliado-ideal-de-los-emprendedores-512154",
+      "nota": "Prensa: una parrilla, un molino pequeño y cuatro bicicletas."
     }
   ],
   "enlaces": {},
@@ -67,28 +87,28 @@
       "nota": "Tema aprobado por el creador el 3 de diciembre de 2026 (10:04 p. m.), en lugar de la propuesta de Mauricio Leal: el crimen del fundador de Arepas El Carriel y el reloj que delató a los capturados."
     },
     "2": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-29",
-      "real": null,
-      "nota": "27 de diciembre, 9:05 a. m.: encontrado el boletín oficial de la condena (Fiscalía, 57223, 22 de septiembre de 2025): preacuerdo, 36 años para Pinzón Díaz y 36 años y 8 meses para Gómez Quintero, delitos y papel de cada uno. Con el boletín 55123 y la Gobernación ya hay tres fuentes oficiales y las contradicciones de nombres, pena y tiempo en la finca quedan resueltas. Sigue abierta una: la Fiscalía habla de «un grupo delincuencial» y solo hay dos condenados. Material real en 05_Evidencias: cuatro capturas de páginas oficiales y tres fotos oficiales (Fiscalía y Gobernación), con su archivo de créditos. Faltan el video de la Policía, la declaración del gobernador y las fotos libres de Guaduas."
+      "real": "2026-12-27",
+      "nota": "Investigación cerrada el 27 de diciembre de 2026 con tres fuentes oficiales: Policía (comunicado del 10 de febrero de 2025), Fiscalía (boletines 55123 y 57223) y Gobernación de Cundinamarca (noticia y video del anuncio). Resueltas las contradicciones de nombres, pena y tiempo del trabajador en la finca. Queda una pregunta abierta, que va al cierre del video: la Fiscalía habla de «un grupo delincuencial» y hay dos condenados."
     },
     "3": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-30",
       "real": null,
-      "nota": ""
+      "nota": "En 05_Evidencias, con su archivo de créditos: tres videos (el anuncio oficial de las capturas, Citytv y un noticiero regional), ocho fotos (Fiscalía, Gobernación, Policía y cuatro con licencia libre de Guaduas y la ruta) y cuatro capturas de páginas oficiales. Cinco frases de audio real ubicadas (gobernador y coronel Serna), por confirmar de oído. Faltan: la copia limpia del video oficial y las primeras noticias de 2024 (YouTube pidió verificación: enlaces para el creador en el documento del video), material de la empresa y de la víctima con fuente clara, la foto oficial del reloj y fotos libres de Honda, Mariquita e Ibagué."
     },
     "4": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-31",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-27",
+      "nota": "Verificación escrita el 27 de diciembre de 2026 (video12_verificacion_de_hechos.md, en 01_Investigacion): 21 datos confirmados con fuente oficial, 11 en debate o solo con prensa (van atribuidos al medio o no se dicen) y cinco versiones que circulan y no son ciertas (nombre del mayordomo, 35 años, «300 cámaras», trabajador «de años» y una fecha errada). Se sigue sin esperar aprobación, por instrucción del creador del 27 de diciembre («después yo solicito cambios»)."
     },
     "5": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2027-01-01",
       "real": null,
-      "nota": ""
+      "nota": "Guion v1 enviado al creador el 27 de diciembre de 2026 (02_Guion/video12_guion_v1.md): ocho bloques, unas 1.430 palabras de voz y cinco audios reales, cerca de 12 minutos. La voz dice el título «Arepas El Carriel: la traición detrás del crimen de su fundador»; la ficha del reloj va EN DEBATE (el reloj no los encontró: los encontraron las cámaras). La voz no se graba hasta confirmar de oído los audios reales."
     },
     "6": {
       "estado": "en_curso",
@@ -155,6 +175,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Boletín oficial de la condena encontrado (Fiscalía 57223) y primer material real descargado a 05_Evidencias: cuatro capturas y tres fotos oficiales."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Investigación cerrada, verificación de hechos escrita y guion v1 enviado. Primer material real en 05_Evidencias: tres videos, ocho fotos y cuatro capturas oficiales."
     }
   ]
 }
