@@ -80,7 +80,7 @@
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Reels propios programados el 27 de diciembre de 2026 con la aprobación del creador (fechas y aviso de IA): R01 el 3 de enero, R02 el 4 y R03 el 5, a las 7:00 p. m. Instagram y TikTok por vidIQ; YouTube directo en Studio (IPbuFeZpluo, b8Yfb-76faU y nza3P8bz0BM), porque vidIQ pidió una verificación de YouTube que solo hace el creador. Los destinos de YouTube de esos tres borradores de vidIQ NO se publican: duplicarían los Shorts. Faltan: Facebook por Business Suite, las portadas en cada red, el carrusel y las dos historias."
+      "nota": "Reels propios programados el 27 de diciembre de 2026 en las cuatro redes, con la aprobación del creador (fechas y aviso de IA): R01 el 3 de enero, R02 el 4 y R03 el 5, a las 7:00 p. m. Instagram y TikTok por vidIQ; YouTube directo en Studio (IPbuFeZpluo, b8Yfb-76faU y nza3P8bz0BM); Facebook por Business Suite, con su portada y su texto (comprobado en Scheduled). Los destinos de YouTube de los tres borradores de vidIQ NO se publican: duplicarían los Shorts. En Facebook se subió una versión más liviana (1,8 Mb/s) porque la página no deja leer el almacenamiento de vidIQ y los archivos viajan en partes de 3,6 MB. Faltan: portadas en YouTube, Instagram y TikTok, el carrusel y las dos historias."
     },
     "13": {
       "estado": "pendiente",
@@ -238,6 +238,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Tres reels propios programados en YouTube, Instagram y TikTok (3, 4 y 5 de enero, 7:00 p. m.)."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Reels propios programados también en Facebook (Business Suite), con portada."
     }
   ],
   "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
