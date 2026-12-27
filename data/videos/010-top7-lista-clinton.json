@@ -44,7 +44,7 @@
       "estado": "hecho",
       "plan": "2026-12-26",
       "real": "2026-12-27",
-      "nota": "Mínimo de 90 pedido por el creador el 27 de diciembre de 2026. Títulos: «Lista Clinton: los 7 peores criminales (y por qué Escobar no está)» (91), «¿Quién es el Nº 1 de la Lista Clinton? Los 7 más peligrosos» (91) y «Pablo Escobar NO está en la Lista Clinton: los 7 peores que sí» (90, reemplaza al de 88). Miniaturas: A Tesoro (95) y C IA «¿Quién es el N.º 1?» (90). La B (IA, ficha policial) quedó en 86 después de nueve versiones: fuera de la prueba A/B mientras no llegue a 90. Quedan 34 créditos de vidIQ hasta el 26 de enero."
+      "nota": "Mínimo de 90 pedido por el creador el 27 de diciembre de 2026. Títulos: «Lista Clinton: los 7 peores criminales (y por qué Escobar no está)» (91), «¿Quién es el Nº 1 de la Lista Clinton? Los 7 más peligrosos» (91) y «Pablo Escobar NO está en la Lista Clinton: los 7 peores que sí» (90, reemplaza al de 88). Miniaturas: A Tesoro (95) y C IA «¿Quién es el N.º 1?» (90). La B (IA, ficha policial) quedó en 86 después de nueve versiones y queda fuera: el creador aprobó el 27 de diciembre (8:44 a. m.) que la prueba A/B vaya solo con A y C. Quedan 34 créditos de vidIQ hasta el 26 de enero."
     },
     "7": {
       "estado": "hecho",
@@ -77,10 +77,10 @@
       "nota": "Subido a YouTube Studio el 26 de diciembre de 2026 (rE2P4zc7uQ0) y programado para el domingo 3 de enero de 2027, 6:00 p. m. (Bogotá). Revisados 346 cuadros de los 112 planos de video: sin cuerpos, heridas ni menores. Título de 91, miniatura A, descripción con capítulos y fuentes, 19 etiquetas, español (Latinoamérica), contenido alterado «Sí». Subtítulos en español publicados el 27 de diciembre (.srt del montaje). Verificaciones de YouTube completas, sin problemas. Tareas programadas: derechos de autor el 2 de enero, 10:00 a. m.; y el día del estreno, 6:10 p. m., prueba A/B, «Video relacionado», comentario fijado y publicado_el."
     },
     "12": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-31",
-      "real": null,
-      "nota": "Reels propios programados en las cuatro redes: R01 el 3 de enero, R02 el 4 y R03 el 5, a las 7:00 p. m. Instagram y TikTok por vidIQ; YouTube directo en Studio (IPbuFeZpluo, b8Yfb-76faU y nza3P8bz0BM), con su portada desde el 27 de diciembre; Facebook por Business Suite, con portada y texto. Los destinos de YouTube de los tres borradores de vidIQ NO se publican: duplicarían los Shorts. Las portadas de Instagram y TikTok no se pueden poner desde vidIQ: van desde la app del celular después de publicar. Faltan el carrusel y las dos historias."
+      "real": "2026-12-27",
+      "nota": "Reels propios programados en las cuatro redes: R01 el 3 de enero, R02 el 4 y R03 el 5, a las 7:00 p. m. Instagram y TikTok por vidIQ; YouTube directo en Studio (IPbuFeZpluo, b8Yfb-76faU y nza3P8bz0BM), con su portada desde el 27 de diciembre; Facebook por Business Suite, con portada y texto. Los destinos de YouTube de los tres borradores de vidIQ NO se publican: duplicarían los Shorts. Las portadas de Instagram y TikTok no se pueden poner desde vidIQ: van desde la app del celular después de publicar. Carrusel de siete láminas programado en Business Suite (solo Instagram) para el domingo 3 de enero, 6:30 p. m., y las dos historias, para las 12:00 p. m. («hoy, 6:00 p. m.») y las 8:00 p. m. («ya en YouTube»). Archivos en 10_Shorts_y_Reels/carrusel_instagram e historias_instagram. Lo que depende de fechas queda en tareas programadas: derechos de autor el 2 de enero (10:00 a. m.) y, el 3 de enero (6:10 p. m.), prueba A/B, «Video relacionado», comentario fijado y fecha de publicación."
     },
     "13": {
       "estado": "pendiente",
@@ -242,6 +242,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Reels propios programados también en Facebook (Business Suite), con portada."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Carrusel (7 láminas) y dos historias del video 10 programados en Business Suite, solo Instagram, para el 3 de enero de 2027 (6:30 p. m., 12:00 p. m. y 8:00 p. m.). Prueba A/B aprobada con las miniaturas A y C. Solo queda abierto el paso 13."
     }
   ],
   "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
