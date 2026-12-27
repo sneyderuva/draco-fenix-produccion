@@ -72,7 +72,10 @@
     }
   ],
   "enlaces": {
-    "youtube": "https://youtu.be/SfyRXb0NjNQ"
+    "youtube": "https://youtu.be/SfyRXb0NjNQ",
+    "short_r01": "https://youtube.com/shorts/-MUGXvKtGLs",
+    "short_r02": "https://youtube.com/shorts/C_c6lZkTP1g",
+    "short_r03": "https://youtube.com/shorts/ngVugxKZL0Q"
   },
   "metricas": null,
   "contexto": "Duodécimo video, jueves 7 de enero de 2027. La investigación empieza a más tardar el 28 de diciembre de 2026. Nombres de los capturados solo con su condena verificada; el mayordomo, con el nombre que dé la fuente oficial.",
@@ -108,10 +111,10 @@
       "nota": "Guion v1 aprobado por el creador el 27 de diciembre de 2026 (9:50 a. m.): ocho bloques, unas 1.430 palabras de voz y cinco audios reales (gobernador Jorge Emilio Rey y coronel Andrés Serna, confirmados con dos transcriptores). La voz dice el título «Arepas El Carriel: la traición detrás del crimen de su fundador»; la ficha del reloj va EN DEBATE. Guion en 02_Guion (el texto completo no va al repositorio)."
     },
     "6": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2027-01-02",
-      "real": null,
-      "nota": "Mínimo de 90 en vidIQ. Título principal: «Arepas El Carriel: la traición detrás del crimen (y las 300 horas de cámaras)» (92), que conserva el título que dice la voz (86 solo). Miniatura A «TRABAJABA AHÍ» (92), con la foto oficial de la Fiscalía y los agentes difuminados: es la que quedó puesta en YouTube. Por debajo de 90 y fuera de la prueba hasta mejorarlas: miniaturas B «36 AÑOS» (81) y C «300 HORAS» (84), y los títulos «¿Lo delató el reloj?…» (77), «Caso Arepas El Carriel: lo que reveló la investigación en Guaduas» (81) y «¿Quién traicionó al fundador…?» (81). El título «El reloj que delató…» se descartó: la ficha del reloj va EN DEBATE. Quedan 4 créditos de vidIQ; cada día se pueden reclamar 20 más."
+      "real": "2026-12-27",
+      "nota": "Título publicado: «Arepas El Carriel: la traición detrás del crimen (y las 300 horas de cámaras)» (92 en vidIQ). Miniatura A «TRABAJABA AHÍ» (92), puesta en el video programado. Las variantes B «36 AÑOS» (81) y C «300 HORAS» (84) no llegan al mínimo de 90 y quedan fuera de la prueba A/B hasta mejorarlas: se califican de nuevo cuando vidIQ entregue los créditos diarios (desde las 7:00 p. m.), junto con dos títulos con paréntesis, y la prueba A/B se configura el día del estreno (tarea programada del 7 de enero, 6:10 p. m.)."
     },
     "7": {
       "estado": "hecho",
@@ -144,10 +147,10 @@
       "nota": "Subido a YouTube Studio el 27 de diciembre de 2026 desde la nube (huellas SHA-256 iguales en los 16 tramos) y programado como público para el jueves 7 de enero de 2027, 6:00 p. m.: https://youtu.be/SfyRXb0NjNQ. Título de 92, descripción con capítulos, fuentes y créditos, miniatura A, no es para niños y aviso de contenido alterado (voz de IA). Pendiente por fecha, en tareas programadas: derechos de autor la víspera (6 de enero) y «Video relacionado», prueba A/B, comentario fijado y publicado_el el día del estreno. El creador puede ver el corte en YouTube Studio y pedir cambios."
     },
     "12": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2027-01-07",
-      "real": null,
-      "nota": "Tres reels propios en curso: guiones con hechos del guion aprobado y voz grabada el 27 de diciembre (una toma cada uno, 56 s, 1.369 créditos): R01 «Trabajaba ahí», R02 «300 horas de cámaras» y R03 «¿Lo delató el reloj?». Revisados con dos transcriptores; en el R03 queda por confirmar de oído «los delató un reloj» (primera frase). Faltan el montaje 9:16, las portadas, el carrusel y las dos historias."
+      "real": "2026-12-27",
+      "nota": "Tres reels propios (guion, voz y montaje propios; 58,8, 58,6 y 59,0 s; portada diseñada) programados el 27 de diciembre de 2026 a las 7:00 p. m. en las cuatro redes: R01 «Trabajaba ahí», jueves 7 de enero; R02 «300 horas de cámaras», viernes 8; R03 «¿Lo delató el reloj?», sábado 9. YouTube Shorts desde YouTube Studio (huellas SHA-256 iguales, portada, no es para niños, contenido alterado: sí); TikTok e Instagram por vidIQ; Facebook en Business Suite (solo Facebook, copia de 1,7 Mb/s). Carrusel de siete láminas en Instagram el 7 de enero a las 6:30 p. m. y dos historias ese día (12:00 p. m. «hoy, 6:00 p. m.» y 8:00 p. m. «ya en YouTube»). Todo en 10_Shorts_y_Reels (reels_propios, carrusel_instagram, historias_instagram) y los tres reels en YOUTUBE/VERTICALES, con md5 igual. Por confirmar de oído: «los delató un reloj», primera frase del R03. Pendiente del creador: fijar comentarios desde el celular."
     },
     "13": {
       "estado": "pendiente",
@@ -192,6 +195,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Corte v1 en 4K terminado, revisado y programado en YouTube para el 7 de enero de 2027 (https://youtu.be/SfyRXb0NjNQ); voz de tres reels propios grabada."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Video 12 cerrado en el tablero: video largo, tres reels propios, carrusel y dos historias programados en todas las redes (7, 8 y 9 de enero de 2027). Solo sigue abierto el paso 13."
     }
   ]
 }
