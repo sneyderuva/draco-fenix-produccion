@@ -43,12 +43,17 @@
     {
       "titulo": "Publimetro: condena por preacuerdo (22 de septiembre de 2025)",
       "url": "https://www.publimetro.co/noticias/2025/09/22/condenan-a-dos-hombres-por-el-doble-homicidio-de-empresario-de-arepas-en-guaduas-cundinamarca-estaran-36-anos-en-prision/",
-      "nota": "Cita a la Fiscalía: 36 años y 36 años y 8 meses; falta el boletín oficial."
+      "nota": "Cita a la Fiscalía: 36 años y 36 años y 8 meses (confirmado con el boletín 57223)."
     },
     {
       "titulo": "Fiscalía General de la Nación: boletín 55123 (10 de febrero de 2025)",
       "url": "https://www.fiscalia.gov.co/noticias/asegurados-en-centro-carcelario-dos-hombres-que-estarian-implicados-en-el-homicidio-de-un-empresario-y-su-mayordomo-en-guaduas-cundinamarca/",
       "nota": "Oficial: nombres de las víctimas y de los procesados, delitos imputados y papel de cada uno. No aceptaron cargos en la imputación."
+    },
+    {
+      "titulo": "Fiscalía General de la Nación: boletín 57223 (22 de septiembre de 2025)",
+      "url": "https://www.fiscalia.gov.co/noticias/responsables-del-crimen-del-dueno-de-una-empresa-dedicada-a-la-fabricacion-de-arepas-y-su-mayordomo-fueron-condenados-a-mas-de-36-anos-de-prision/",
+      "nota": "Oficial: condena por preacuerdo. Pinzón Díaz, 36 años; Gómez Quintero, 36 años y 8 meses. Delitos y papel de cada uno. Dice «uno de los hombres armados»: hubo más atacantes que los dos condenados."
     }
   ],
   "enlaces": {},
@@ -65,7 +70,7 @@
       "estado": "en_curso",
       "plan": "2026-12-29",
       "real": null,
-      "nota": "26 de diciembre, 8:45 p. m.: tercera fuente oficial, boletín 55123 de la Fiscalía (10 de febrero de 2025), y página completa de la Gobernación. Confirmados: mayordomo Darío López Herrera, procesados Yohan Daniel Pinzón Díaz y Sergio Alejandro Gómez Quintero, delitos imputados y «más de dos meses» en la finca. Falta el boletín oficial de la condena (la pena va con prensa que cita a la Fiscalía) y descargar el material real."
+      "nota": "27 de diciembre, 9:05 a. m.: encontrado el boletín oficial de la condena (Fiscalía, 57223, 22 de septiembre de 2025): preacuerdo, 36 años para Pinzón Díaz y 36 años y 8 meses para Gómez Quintero, delitos y papel de cada uno. Con el boletín 55123 y la Gobernación ya hay tres fuentes oficiales y las contradicciones de nombres, pena y tiempo en la finca quedan resueltas. Sigue abierta una: la Fiscalía habla de «un grupo delincuencial» y solo hay dos condenados. Material real en 05_Evidencias: cuatro capturas de páginas oficiales y tres fotos oficiales (Fiscalía y Gobernación), con su archivo de créditos. Faltan el video de la Policía, la declaración del gobernador y las fotos libres de Guaduas."
     },
     "3": {
       "estado": "pendiente",
@@ -146,6 +151,10 @@
     {
       "fecha": "2026-12-25",
       "texto": "Video 12: empieza la investigación; ocho contradicciones de la prensa por resolver con fuente oficial."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Boletín oficial de la condena encontrado (Fiscalía 57223) y primer material real descargado a 05_Evidencias: cuatro capturas y tres fotos oficiales."
     }
   ]
 }
