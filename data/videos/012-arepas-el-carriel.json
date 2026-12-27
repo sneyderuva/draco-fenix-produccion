@@ -91,7 +91,7 @@
       "estado": "en_curso",
       "plan": "2026-12-30",
       "real": null,
-      "nota": "En 05_Evidencias, con su archivo de créditos: tres videos (el anuncio oficial de las capturas, Citytv y un noticiero regional), ocho fotos (Fiscalía, Gobernación, Policía y cuatro con licencia libre de Guaduas y la ruta) y cuatro capturas de páginas oficiales. Cinco frases de audio real ubicadas (gobernador y coronel Serna), por confirmar de oído. Faltan: la copia limpia del video oficial y las primeras noticias de 2024 (YouTube pidió verificación: enlaces para el creador en el documento del video), material de la empresa y de la víctima con fuente clara, la foto oficial del reloj y fotos libres de Honda, Mariquita e Ibagué."
+      "nota": "En 05_Evidencias, con su archivo de créditos: siete videos (el anuncio oficial de las capturas en copia limpia de 1080p, que es la que va al montaje, y su otra copia; Citytv y Noticias Caracol de noviembre de 2024 y de febrero de 2025; un noticiero regional), ocho fotos (Fiscalía, Gobernación, Policía y cuatro con licencia libre de Guaduas y la ruta) y cuatro capturas de páginas oficiales. Cinco audios reales cortados y puestos en la voz. Faltan: material de la empresa y de la víctima con fuente clara (por revisar en los videos de Caracol), la foto oficial del reloj (sale en el video oficial y en Citytv) y fotos libres de Honda, Mariquita e Ibagué."
     },
     "4": {
       "estado": "hecho",
@@ -182,6 +182,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Voz grabada y limpia, con cinco audios reales: 10:41. Sigue la lista de cobertura y el montaje."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Descargados a 05_Evidencias la copia limpia del video oficial y tres noticias de noviembre de 2024 (pedido del creador)."
     }
   ]
 }
