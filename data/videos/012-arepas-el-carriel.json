@@ -118,16 +118,16 @@
       "nota": ""
     },
     "8": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2027-01-04",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-27",
+      "nota": "Voz grabada el 27 de diciembre de 2026 con ElevenLabs (Eleven v4, David, mismos ajustes): nueve secciones, una toma cada una, 9:55 y 4.519 créditos (flujo FrGb2YHXEs8gUMgZfy8B). Revisada palabra por palabra con dos transcriptores: solo salen como diferencias cifras, nombres propios y uniones de vocales; ningún parche. Tomas en 03_Voz/tomas."
     },
     "9": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2027-01-05",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-27",
+      "nota": "Voz limpia en 03_Voz/limpia (48 kHz, −16 LUFS, filtro de graves) con los cinco audios reales en su pausa (−20,5 LUFS, sin reducción de ruido ni efectos): gobernador Jorge Emilio Rey (tres frases) y coronel Andrés Serna (dos), cortados del video del anuncio de las capturas y confirmados con dos transcriptores. Dura 10:41; «Soy Draco Fénix» llega antes del segundo 25. Línea de tiempo con el tiempo de cada palabra en linea_de_tiempo_voz_v12.json."
     },
     "10": {
       "estado": "pendiente",
@@ -178,6 +178,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Guion v1 aprobado por el creador. Voz en grabación con ElevenLabs (nueve secciones, una toma cada una)."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Voz grabada y limpia, con cinco audios reales: 10:41. Sigue la lista de cobertura y el montaje."
     }
   ]
 }
