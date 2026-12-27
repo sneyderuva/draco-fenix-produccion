@@ -180,6 +180,8 @@ Video 10 (decisión del creador del 24 de diciembre de 2026): la prueba A/B llev
 
 ### Puntaje mínimo en vidIQ (pedido del creador del 23 de diciembre de 2026)
 
+Desde el 27 de diciembre de 2026 el mínimo es 90 (pedido del creador: «sube a mínimo 90 los títulos y las miniaturas»). El puntaje de la miniatura no cambia con el título, y versiones casi iguales de una imagen dan el mismo resultado; el calificador castiga tanto lo recargado como lo vacío y cambia mucho con ajustes pequeños (la B del video 10 pasó por nueve versiones, de 48 a 86, sin llegar a 90). Una miniatura que no llega al mínimo queda fuera de la prueba A/B. Cada calificación cuesta 5 créditos: se piensa la variante antes de gastar.
+
 Cada título y cada miniatura de la prueba A/B se califican en vidIQ antes de proponerlos, y necesitan 88 o más; la miniatura se califica con su título. Lo que funcionó en el video 16: un solo elemento grande, una flecha o una mira que guíe el ojo, texto de dos o tres palabras y una sola foto teñida de fondo (91 y 92). Lo que falló: capturas de páginas, párrafos y varios elementos juntos (43 a 54).
 
 ## Shorts y Reels en 9:16 verdadero (dirección del creador del 30 de noviembre de 2026, desde el video 6)

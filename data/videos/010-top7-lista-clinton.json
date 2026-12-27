@@ -43,8 +43,8 @@
     "6": {
       "estado": "hecho",
       "plan": "2026-12-26",
-      "real": "2026-12-26",
-      "nota": "Prueba A/B aprobada por el creador el 26 de diciembre de 2026, 1:00 p. m. Miniaturas: A Tesoro (95), B IA ficha policial v2 (85, se deja así) y C IA «¿Quién es el N.º 1?» (90). Títulos: «Lista Clinton: los 7 peores criminales (y por qué Escobar no está)» (91), «¿Quién es el Nº 1 de la Lista Clinton? Los 7 más peligrosos» (91) y «Pablo Escobar NO está en la Lista Clinton: estos 7 sí» (88). Archivos en v10_clinton/mini; falta copiarlos al PC (08_Miniatura)."
+      "real": "2026-12-27",
+      "nota": "Mínimo de 90 pedido por el creador el 27 de diciembre de 2026. Títulos: «Lista Clinton: los 7 peores criminales (y por qué Escobar no está)» (91), «¿Quién es el Nº 1 de la Lista Clinton? Los 7 más peligrosos» (91) y «Pablo Escobar NO está en la Lista Clinton: los 7 peores que sí» (90, reemplaza al de 88). Miniaturas: A Tesoro (95) y C IA «¿Quién es el N.º 1?» (90). La B (IA, ficha policial) quedó en 86 después de nueve versiones: fuera de la prueba A/B mientras no llegue a 90. Quedan 34 créditos de vidIQ hasta el 26 de enero."
     },
     "7": {
       "estado": "hecho",
@@ -74,13 +74,13 @@
       "estado": "hecho",
       "plan": "2026-12-30",
       "real": "2026-12-27",
-      "nota": "Subido a YouTube Studio el 26 de diciembre de 2026 (rE2P4zc7uQ0) y programado para el domingo 3 de enero de 2027, 6:00 p. m. (Bogotá). Antes de subir se revisaron 346 cuadros de los 112 planos de video: sin cuerpos, heridas ni menores. Título «Lista Clinton: los 7 peores criminales (y por qué Escobar no está)», miniatura A, descripción con capítulos y fuentes, 19 etiquetas, español (Latinoamérica), contenido alterado «Sí» (voz de ElevenLabs), como el video 16. Verificaciones de YouTube completas, sin problemas. Faltan: subtítulos (.srt en 09_Publicacion), prueba A/B con los otros dos títulos y miniaturas, «Video relacionado» y comentario fijado el día del estreno."
+      "nota": "Subido a YouTube Studio el 26 de diciembre de 2026 (rE2P4zc7uQ0) y programado para el domingo 3 de enero de 2027, 6:00 p. m. (Bogotá). Revisados 346 cuadros de los 112 planos de video: sin cuerpos, heridas ni menores. Título de 91, miniatura A, descripción con capítulos y fuentes, 19 etiquetas, español (Latinoamérica), contenido alterado «Sí». Subtítulos en español publicados el 27 de diciembre (.srt del montaje). Verificaciones de YouTube completas, sin problemas. Tareas programadas: derechos de autor el 2 de enero, 10:00 a. m.; y el día del estreno, 6:10 p. m., prueba A/B, «Video relacionado», comentario fijado y publicado_el."
     },
     "12": {
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Reels propios programados el 27 de diciembre de 2026 en las cuatro redes, con la aprobación del creador (fechas y aviso de IA): R01 el 3 de enero, R02 el 4 y R03 el 5, a las 7:00 p. m. Instagram y TikTok por vidIQ; YouTube directo en Studio (IPbuFeZpluo, b8Yfb-76faU y nza3P8bz0BM); Facebook por Business Suite, con su portada y su texto (comprobado en Scheduled). Los destinos de YouTube de los tres borradores de vidIQ NO se publican: duplicarían los Shorts. En Facebook se subió una versión más liviana (1,8 Mb/s) porque la página no deja leer el almacenamiento de vidIQ y los archivos viajan en partes de 3,6 MB. Faltan: portadas en YouTube, Instagram y TikTok, el carrusel y las dos historias."
+      "nota": "Reels propios programados en las cuatro redes: R01 el 3 de enero, R02 el 4 y R03 el 5, a las 7:00 p. m. Instagram y TikTok por vidIQ; YouTube directo en Studio (IPbuFeZpluo, b8Yfb-76faU y nza3P8bz0BM), con su portada desde el 27 de diciembre; Facebook por Business Suite, con portada y texto. Los destinos de YouTube de los tres borradores de vidIQ NO se publican: duplicarían los Shorts. Las portadas de Instagram y TikTok no se pueden poner desde vidIQ: van desde la app del celular después de publicar. Faltan el carrusel y las dos historias."
     },
     "13": {
       "estado": "pendiente",
