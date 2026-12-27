@@ -30,7 +30,7 @@
       "estado": "en_curso",
       "plan": "2026-12-27",
       "real": null,
-      "nota": "Lista de 25 candidatos y 10 reservas armada el 26 de diciembre (v14_sin_resolver/video14_lista_candidatos.md). Estado revisado con prensa en 4: Nisman (sin autores; exfiscal Fein procesada en mayo de 2026), Colmenares (la Corte Suprema cerró el caso en abril de 2026, sin condenados: entra como caso cerrado sin responsables), Debanhi Escobar y Kremers y Froon (abiertos). Faltan 21 por revisar y la fuente oficial de cada uno."
+      "nota": "Estado revisado en 20 de los 25 casos (26 y 27 de diciembre de 2026; video14_estado_casos.md en 01_Investigacion). Siguen sin resolver: Nisman, Debanhi Escobar, Kremers y Froon, Ayotzinapa (informe del 28 de septiembre de 2026 y detención del exgobernador Aguirre), Romero, Jorge Julio López (20 años, sin procesados), María Cash (la Cámara Federal de Salta revocó el sobreseimiento del camionero), Digna Ochoa, Matute Johns, Narcisazo y Posadas Ocampo. Cambiaron: Colmenares (absolución en firme), Colosio (un tribunal liberó en julio de 2026 al señalado como segundo tirador), Gómez Hurtado (la JEP imputó a 27 exintegrantes de las Farc el 2 de noviembre de 2026) y Nora Dalmasso (prescripción). Con condenas pero sin cuerpo o sin paradero: Marita Verón, Amarildo y hermanos Restrepo. Frei Montalva: la Corte Suprema de Chile descartó el homicidio en 2023; se propone sacarlo. Faltan: Neruda (confirmar si hay sentencia), el estado de 2026 de Posadas y Narcisazo, cinco casos históricos (Gaitán, manos de Perón, PC Farias, Celso Daniel, Camilo Cienfuegos) y la fuente oficial abierta de cada caso. Decisiones del creador pendientes: Frei, los casos con condenas y la duración (12 a 15 minutos o 28)."
     },
     "3": {
       "estado": "pendiente",
@@ -103,6 +103,10 @@
     {
       "fecha": "2026-12-04",
       "texto": "El creador aprueba los tres títulos de la prueba A/B del video 14."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Investigación del video 14: estado de 20 de los 25 casos revisado; cuatro decisiones pendientes del creador."
     }
   ]
 }
