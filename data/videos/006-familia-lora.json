@@ -83,10 +83,10 @@
       "nota": "Cuatro cortes verticales con el rediseño aprobado el 2 de diciembre (5:44 a. m.), programados a la misma hora en YouTube Shorts, reels de Facebook e Instagram y TikTok: S01 viernes 18 y S02 sábado 19 de diciembre a las 7:00 p. m.; S03 lunes 21 y S04 martes 22 a las 12:00 p. m. TikTok va por TikTok Studio (público, con comentarios y etiqueta de IA): lo programado por vidIQ no quedó en la lista de la cuenta conectada. El S01 anterior (Yq7s1o4u8b0) quedó en privado. Prueba de hora aprobada por el creador el 5 de diciembre de 2026: en YouTube, el Short S01 pasó de las 7:00 p. m. a las 7:00 a. m. del viernes 18 de diciembre (verificado en YouTube Studio); el reel de Instagram y Facebook y el TikTok de ese corte siguen a su hora. Estreno verificado el 17 de diciembre (6:10 p. m.): el video está público, la prueba A/B de títulos corre con los tres títulos aprobados y la miniatura «¿POR QUÉ ELLOS?»; los cuatro Shorts (5TnWK2YkfOE, NuIFDQ3QTWA, -ThRfeBrDc0 y sd5lsX4cI5c) enlazan al video 6 como «Video relacionado»."
     },
     "13": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-24",
-      "real": null,
-      "nota": "Lo hace la tarea única «Draco Fénix · Análisis del canal» (martes y sábados, 2:33 p. m.): registra las primeras 48 horas, cierra este paso en la primera corrida con 7 días cumplidos desde el estreno (cifras de la primera semana, comparación con los dos videos anteriores y tres lecciones) y vuelve al día 28."
+      "real": "2026-12-26",
+      "nota": "Primera semana (17 al 23 de diciembre): 40 vistas, 149 impresiones, CTR 10,7 %, duración media cercana a 7:50 (54,5 %) y 3,5 horas. 40 vistas y 149 impresiones en la semana, frente a 12 y 36 del video 5 y 4 y 55 del video 4. De las 40 vistas, 26 llegaron el 23 de diciembre, el día en que se publicó el comentario con el título del video en los cortes de TikTok e Instagram; hasta el 22 sumaba 14. Lecciones: 1) El comentario del canal con el título del video en un corte que se dispara sí lleva público a YouTube: el video pasó de 14 a 56 vistas en tres días y el 58,9 % llegó por búsqueda. Ese comentario se publica el mismo día en que el corte pasa de 5.000 vistas. 2) Un caso que la gente recuerda, con una entrada que muestra lo que pasó, retiene: 80 % a los 30 segundos y 60,6 % del video visto, la mejor cifra del canal (el video 7 conserva el 42 % a los 27 segundos). 3) El título con el nombre del pastor gana en búsqueda (14,1 % de CTR), pero YouTube casi no sugiere el video (130 impresiones en sugeridos, con 2,3 %): la miniatura debe competir junto a los canales de casos colombianos. Falta el punto del día 28, que se registra sin reabrir este paso."
     }
   },
   "fuentes": [
@@ -144,18 +144,18 @@
     "short_s01_anterior_privado": "https://youtube.com/shorts/Yq7s1o4u8b0"
   },
   "metricas": {
-    "vistas": 14,
-    "ctr_pct": 1.2,
-    "retencion_pct": 55,
-    "actualizado": "2026-12-23",
-    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 22 de diciembre)",
-    "impresiones": 83,
-    "duracion_media": "7:53",
-    "horas_reproduccion": 0.7,
+    "vistas": 56,
+    "ctr_pct": 9.2,
+    "retencion_pct": 61,
+    "actualizado": "2026-12-26",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
+    "impresiones": 261,
+    "duracion_media": "8:42",
+    "horas_reproduccion": 5.5,
     "suscriptores_ganados": 0,
-    "comentarios": 0,
-    "prueba_ab": "En curso, sin ganador todavía.",
-    "restricciones": "Ninguna visible en la lista de contenido.",
+    "comentarios": 1,
+    "prueba_ab": "En ejecución, sin ganadora todavía.",
+    "restricciones": "Ninguna en la lista de contenido.",
     "puntos_de_control": {
       "48h": {
         "fecha": "2026-12-23",
@@ -168,51 +168,71 @@
         "visto_pct": 55,
         "horas_reproduccion": 0.7,
         "suscriptores_ganados": 0
+      },
+      "semana_1": {
+        "fecha": "2026-12-26",
+        "lectura": "26 de diciembre de 2026, 8:30 p. m. (Bogotá)",
+        "nota": "Primeros 7 días (17 al 23 de diciembre), sumados de la tabla diaria del modo avanzado. La duración media es el promedio ponderado de los días con dato (aproximada).",
+        "vistas": 40,
+        "impresiones": 149,
+        "ctr_pct": 10.7,
+        "duracion_media": "7:50",
+        "visto_pct": 54.5,
+        "horas_reproduccion": 3.5,
+        "suscriptores_ganados": 0,
+        "comparacion": "40 vistas y 149 impresiones en la semana, frente a 12 y 36 del video 5 y 4 y 55 del video 4. De las 40 vistas, 26 llegaron el 23 de diciembre, el día en que se publicó el comentario con el título del video en los cortes de TikTok e Instagram; hasta el 22 sumaba 14.",
+        "lecciones": [
+          "El comentario del canal con el título del video en un corte que se dispara sí lleva público a YouTube: el video pasó de 14 a 56 vistas en tres días y el 58,9 % llegó por búsqueda. Ese comentario se publica el mismo día en que el corte pasa de 5.000 vistas.",
+          "Un caso que la gente recuerda, con una entrada que muestra lo que pasó, retiene: 80 % a los 30 segundos y 60,6 % del video visto, la mejor cifra del canal (el video 7 conserva el 42 % a los 27 segundos).",
+          "El título con el nombre del pastor gana en búsqueda (14,1 % de CTR), pero YouTube casi no sugiere el video (130 impresiones en sugeridos, con 2,3 %): la miniatura debe competir junto a los canales de casos colombianos."
+        ]
       }
     },
-    "me_gusta": 0,
-    "usuarios_unicos": 5,
-    "retencion_30s_pct": null,
-    "retencion_nota": "YouTube Studio todavía no muestra la curva: muy pocas vistas.",
+    "me_gusta": 1,
+    "usuarios_unicos": 30,
+    "retencion_30s_pct": 80,
+    "retencion_nota": "Curva leída en YouTube Studio el 26 de diciembre: 80 % a los 0:34, 68 % al minuto, 65 % en la mitad y 45 % a los 13:28. Es la curva más plana del canal.",
     "fuentes_trafico": {
-      "busqueda_youtube_pct": 71.4,
-      "videos_sugeridos_pct": 14.3,
-      "directa_pct": 7.1,
-      "canales_pct": 7.1
+      "busqueda_youtube_pct": 58.9,
+      "canales_pct": 17.9,
+      "videos_sugeridos_pct": 17.9,
+      "directa_pct": 1.8,
+      "exploracion_pct": 1.8,
+      "externas_pct": 1.8,
+      "nota": "En búsqueda, 99 impresiones con 14,1 % de CTR; en videos sugeridos, 130 impresiones con 2,3 %."
     },
     "shorts": {
       "¿A quién buscaba el sicario?": {
-        "vistas": 18,
-        "visto_pct": 56.0
+        "vistas": 25,
+        "visto_pct": 58.2
       },
       "60 días": {
-        "vistas": 2,
-        "visto_pct": 73.8
+        "vistas": 13,
+        "visto_pct": 77.8
       },
       "A un metro": {
-        "vistas": 12,
-        "visto_pct": 65.8
+        "vistas": 23,
+        "visto_pct": 58.9
       },
       "¿Por qué ellos?": {
-        "vistas": 19,
-        "visto_pct": 68.8
+        "vistas": 48,
+        "visto_pct": 72.2
       }
     },
     "otras_redes": {
       "tiktok": {
-        "a_quien_buscaba": 463,
-        "60_dias": 532,
-        "a_un_metro": 24000,
-        "por_que_ellos": 15000,
-        "por_que_ellos_copia_publica": 581,
-        "nota": "Cifras de 24.000 y 15.000 redondeadas por TikTok. «A un metro»: 23,3 s de media, 29,2 % lo vio completo y 109 seguidores nuevos; «¿Por qué ellos?»: 14,6 s, 14,9 % y 51 seguidores."
+        "a_quien_buscaba": 591,
+        "60_dias": 651,
+        "a_un_metro": 52000,
+        "por_que_ellos": 32000,
+        "nota": "Cifras de 52.000 y 32.000 redondeadas por TikTok (eran 24.000 y 15.000 el 23 de diciembre). Las copias repetidas de los cuatro cortes están en «Solo yo»."
       },
       "instagram_reels": {
-        "a_quien_buscaba": 211,
-        "60_dias": 2295,
-        "a_un_metro": 12470,
-        "por_que_ellos": 1659,
-        "nota": "«A un metro»: 37 s de media en un corte de 46 s y 85 seguidores nuevos."
+        "a_quien_buscaba": 229,
+        "60_dias": 2307,
+        "a_un_metro": 14860,
+        "por_que_ellos": 1678,
+        "nota": "«A un metro»: 8.404 cuentas alcanzadas y 224 interacciones."
       },
       "instagram_carrusel": {
         "vistas": 8
@@ -220,8 +240,8 @@
       "facebook_reels": {
         "a_quien_buscaba": 175,
         "60_dias": 0,
-        "a_un_metro": 201,
-        "por_que_ellos": 216
+        "a_un_metro": 208,
+        "por_que_ellos": 224
       }
     }
   },
@@ -357,6 +377,10 @@
     {
       "fecha": "2026-12-23",
       "texto": "Comentarios para llevar público al video largo, aprobados por el creador: publicada en TikTok la respuesta a «Y qué pasó con el caso de ellos» y en Instagram el comentario del reel «¿Por qué ellos?». En los dos cortes de TikTok el canal ya tenía un comentario con el título del video, así que no se repitió. El reel «A un metro» de Instagram ya tenía el suyo. Falta fijarlos desde la app del celular."
+    },
+    {
+      "fecha": "2026-12-26",
+      "texto": "Análisis del canal: semana 1 registrada y paso 13 cerrado. El video suma 56 vistas (14 el 23 de diciembre): el comentario con el título en los cortes de TikTok e Instagram llevó público por búsqueda. «A un metro» va en 52.000 vistas en TikTok y 14.860 en Instagram."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas.",

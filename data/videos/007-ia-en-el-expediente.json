@@ -118,18 +118,18 @@
     "short_s04": "https://youtube.com/shorts/Ddj7QURBocA"
   },
   "metricas": {
-    "vistas": 48,
-    "ctr_pct": 2.2,
-    "retencion_pct": 33,
-    "actualizado": "2026-12-23",
-    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 22 de diciembre)",
-    "impresiones": 557,
-    "duracion_media": "4:53",
-    "horas_reproduccion": 1.2,
+    "vistas": 63,
+    "ctr_pct": 2,
+    "retencion_pct": 35,
+    "actualizado": "2026-12-26",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
+    "impresiones": 653,
+    "duracion_media": "5:12",
+    "horas_reproduccion": 1.8,
     "suscriptores_ganados": 1,
     "comentarios": 0,
-    "prueba_ab": "En curso, sin ganador todavía.",
-    "restricciones": "Ninguna visible en la lista de contenido.",
+    "prueba_ab": "En ejecución, sin ganadora todavía.",
+    "restricciones": "Ninguna en la lista de contenido.",
     "puntos_de_control": {
       "48h": {
         "fecha": "2026-12-23",
@@ -145,38 +145,56 @@
       }
     },
     "me_gusta": 2,
-    "retencion_30s_pct": null,
-    "retencion_nota": "La curva de retención aún no está lista.",
+    "retencion_30s_pct": 42,
+    "retencion_nota": "Curva leída en YouTube Studio el 26 de diciembre: 42 % a los 0:27 y al minuto, 36 % en la mitad y 31 % a los 14:06. Más de la mitad del público se va antes del segundo 27; quien pasa de ahí se queda.",
     "fuentes_trafico": {
-      "exploracion_pct": 87,
-      "videos_sugeridos_pct": 7,
-      "otras_pct": 5,
-      "nota": "Últimas 48 horas."
+      "exploracion_pct": 69.8,
+      "videos_sugeridos_pct": 15.9,
+      "busqueda_youtube_pct": 6.4,
+      "pantallas_finales_pct": 3.2,
+      "directa_pct": 1.6,
+      "canales_pct": 1.6,
+      "otras_pct": 1.6,
+      "nota": "En videos sugeridos, 443 impresiones con 1,4 % de CTR; en exploración, 180 con 3,9 %."
     },
     "shorts": {
       "«Mamá, estos hombres malos me tienen»": {
-        "vistas": 7,
+        "vistas": 8,
         "visto_pct": 106.7
       },
       "Castillo de Windsor": {
-        "vistas": 0
+        "vistas": 3
+      },
+      "Florida investiga a ChatGPT": {
+        "vistas": 4,
+        "visto_pct": 106.3
+      },
+      "La nueva arma de los extorsionistas": {
+        "vistas": 1,
+        "visto_pct": 26.6
       }
     },
     "otras_redes": {
       "tiktok": {
-        "voz_clonada": 649,
-        "windsor": 399
+        "voz_clonada": 922,
+        "windsor": 1070,
+        "florida": 1214,
+        "extorsion": 246
       },
       "instagram_reels": {
-        "voz_clonada": 990,
-        "windsor": 157
+        "voz_clonada": 1000,
+        "windsor": 159,
+        "florida": 809,
+        "extorsion": 60
       },
       "instagram_carrusel": {
         "vistas": 7
       },
       "facebook_reels": {
-        "voz_clonada": 220,
-        "windsor": 236
+        "voz_clonada": 222,
+        "windsor": 238,
+        "florida": 261,
+        "extorsion": 207
       }
     }
   },
@@ -280,6 +298,10 @@
     {
       "fecha": "2026-12-23",
       "texto": "Análisis del canal: primera lectura registrada (48 vistas, 557 impresiones, CTR 2,2 %)."
+    },
+    {
+      "fecha": "2026-12-26",
+      "texto": "Análisis del canal: 63 vistas, 653 impresiones y 2,0 % de CTR. La curva muestra 42 % de retención a los 27 segundos. La semana 1 se registra en la próxima corrida (cumple 7 días el 27 de diciembre, 6:00 p. m.)."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."

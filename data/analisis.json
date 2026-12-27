@@ -451,7 +451,7 @@
           {
             "corte": "Escobar (video 2)",
             "vistas": 875,
-            "ctr_pct": 1.0,
+            "ctr_pct": 1,
             "suscriptores": 3
           },
           {
@@ -592,7 +592,7 @@
           "id": "002",
           "vistas": 621,
           "impresiones": 4271,
-          "ctr_pct": 3.0,
+          "ctr_pct": 3,
           "duracion_media": "10:56",
           "horas": 104.7
         },
@@ -616,7 +616,7 @@
           "id": "005",
           "vistas": 19,
           "impresiones": 53,
-          "ctr_pct": 17.0,
+          "ctr_pct": 17,
           "duracion_media": "4:53",
           "horas": 1.1
         },
@@ -715,6 +715,169 @@
         "Retención a los 30 segundos de los videos 4, 6 y 7: YouTube Studio todavía no muestra la curva.",
         "Resultado de las historias de Instagram: no aparecen en la lista de contenido de Business Suite.",
         "vidIQ: no se gastaron créditos."
+      ]
+    },
+    {
+      "fecha": "2026-12-26",
+      "lectura": "26 de diciembre de 2026, 8:30 p. m. (Bogotá)",
+      "tipo": "Corrida programada de la tarea «Draco Fénix · Análisis del canal» (sábado). Empezó a las 8:27 p. m., no a las 2:33 p. m.",
+      "totales": {
+        "youtube": 2564,
+        "tiktok": 103500,
+        "instagram": 30991,
+        "facebook": 3400,
+        "total": 140455
+      },
+      "variacion": {
+        "desde": "2026-12-23",
+        "youtube": "+200 vistas (de 2.364 a 2.564)",
+        "tiktok": "+48.100 (de 55.400 a unas 103.500, suma de publicaciones públicas)",
+        "instagram": "+3.118 (de 27.873 a 30.991, 30 días)",
+        "facebook": "+531 (de 2.869 a unas 3.400, 30 días)",
+        "total": "de 88.506 a 140.455",
+        "suscriptores_youtube": "+2 (de 11 a 13)",
+        "horas_28_dias": "+10,3 (de 175,9 a 186,2)",
+        "horas_calificadas_socios": "+7 (de 145 a 152; datos del 18 al 21 de diciembre)",
+        "seguidores_tiktok": "+142 (de 155 a 297)",
+        "seguidores_instagram": "+13 (de 160 a 173)",
+        "seguidores_facebook": "+2 (de 1 a 3)"
+      },
+      "seguidores": {
+        "youtube": 13,
+        "tiktok": 297,
+        "instagram": 173,
+        "facebook": 3
+      },
+      "monetizacion_youtube": "13 de 500 suscriptores y 152 de 3.000 horas calificadas (datos al 21 de diciembre); 553 vistas de Shorts calificadas en 90 días.",
+      "redes": {
+        "tiktok": {
+          "vistas_7_dias": 118400,
+          "rango_7_dias": "19 al 25 de diciembre",
+          "me_gusta_7_dias": 1900,
+          "comentarios_7_dias": 27,
+          "compartidos_7_dias": 145,
+          "vistas_perfil_7_dias": 536
+        },
+        "instagram": {
+          "vistas_30_dias": 30991,
+          "alcance_30_dias": 19400,
+          "interacciones_30_dias": 1000,
+          "seguidores_nuevos_30_dias": 171,
+          "no_seguidores_pct": 98.7,
+          "publico": "68,5 % hombres; grupos principales: 35 a 44 y 45 a 54 años; Bogotá, Barranquilla y Valledupar"
+        },
+        "facebook": {
+          "vistas_30_dias": 3400,
+          "espectadores_30_dias": 2934,
+          "reproducciones_3s": 1100
+        }
+      },
+      "puntos_de_control": [
+        "Video 8 (Bretón): «48h».",
+        "Video 6 (familia Lora): «semana_1»; paso 13 cerrado."
+      ],
+      "videos": [
+        {
+          "id": "001",
+          "vistas": 317,
+          "impresiones": 8516,
+          "ctr_pct": 1.5,
+          "duracion_media": "11:27",
+          "horas": 58.1
+        },
+        {
+          "id": "002",
+          "vistas": 624,
+          "impresiones": 4323,
+          "ctr_pct": 3,
+          "duracion_media": "10:54",
+          "horas": 105.1
+        },
+        {
+          "id": "003",
+          "vistas": 50,
+          "impresiones": 752,
+          "ctr_pct": 3.9,
+          "duracion_media": "5:42",
+          "horas": 4
+        },
+        {
+          "id": "004",
+          "vistas": 15,
+          "impresiones": 164,
+          "ctr_pct": 0.6,
+          "duracion_media": "5:41",
+          "horas": 1.1
+        },
+        {
+          "id": "005",
+          "vistas": 19,
+          "impresiones": 65,
+          "ctr_pct": 13.8,
+          "duracion_media": "4:53",
+          "horas": 1.1
+        },
+        {
+          "id": "006",
+          "vistas": 56,
+          "impresiones": 261,
+          "ctr_pct": 9.2,
+          "duracion_media": "8:42",
+          "horas": 5.5,
+          "retencion_30s_pct": 80
+        },
+        {
+          "id": "007",
+          "vistas": 63,
+          "impresiones": 653,
+          "ctr_pct": 2,
+          "duracion_media": "5:12",
+          "horas": 1.8,
+          "retencion_30s_pct": 42
+        },
+        {
+          "id": "008",
+          "vistas": 47,
+          "impresiones": 1301,
+          "ctr_pct": 2.7,
+          "duracion_media": "6:01",
+          "horas": 3.8,
+          "retencion_30s_pct": 69
+        }
+      ],
+      "hallazgos": [
+        "El comentario con el título del video funciona: el video de la familia Lora pasó de 14 a 56 vistas en tres días. El 23 de diciembre, día en que se publicó el comentario en los cortes de TikTok e Instagram, sumó 26 vistas, y el 58,9 % del total llega por búsqueda de YouTube (14,1 % de CTR en búsqueda).",
+        "TikTok duplicó su tamaño en tres días: de 155 a 297 seguidores y 118.400 vistas en 7 días. «A un metro» va en 52.000 y «¿Por qué ellos?» en 32.000; en Instagram, «A un metro» llegó a 14.860.",
+        "Bretón tuvo el arranque con más impresiones desde Pozzetto: 1.301 en dos días (el video 7 llevaba 557 a los 2,6 días), el 80 % en videos sugeridos, con 2,7 % de CTR y 6:01 de duración media. Las vistas se frenaron después del 25 de diciembre.",
+        "Retención a los 30 segundos, leída por primera vez en los videos 6, 7 y 8: 80 % en la familia Lora, 69 % en Bretón y 42 % en el video de la IA (tres casos). El caso único y conocido, con una entrada que muestra lo que pasó, retiene casi el doble que el formato de tres casos.",
+        "Después del primer minuto y medio el público se queda: Bretón baja a 41 % a 1:27 y termina en 38 %; el video de la IA va de 42 % a 31 %. La pérdida está en el arranque, no en el cuerpo del video.",
+        "Los cortes de casos internacionales (IA, Bretón) rinden entre 40 y 1.200 vistas por red; los de casos colombianos con impunidad o corrupción, entre 2.400 y 52.000.",
+        "Ritmo hacia la monetización: 152 de 3.000 horas calificadas (nivel 1) y de 4.000 (anuncios), y 13 suscriptores. Las horas calificadas crecen unas 2,3 al día: a ese paso habría cerca de 250 el 31 de enero. Para llegar a 4.000 antes del cambio de reglas harían falta unas 107 horas diarias."
+      ],
+      "acciones": [
+        "Videos 9 y 16: publicar el comentario con el título del video el mismo día en que un corte pase de 5.000 vistas, y cerrar cada corte con las palabras exactas para buscar el video en YouTube.",
+        "Videos 10 y 12: en los primeros 10 segundos, el nombre o el lugar que la gente reconoce y la imagen real del caso, como en la familia Lora (80 % a los 30 segundos); evitar el arranque de contexto general que dejó al video 7 en 42 %.",
+        "Videos 16 y 10: miniatura y título pensados para videos sugeridos (el 80 % del tráfico de Bretón), con una sola imagen del caso y dos o tres palabras; meta de 4 % de CTR frente al 2,7 % actual."
+      ],
+      "comentarios_por_aprobar": [
+        {
+          "red": "TikTok",
+          "corte": "«Esa voz es real» (video 5), publicado el 14 de diciembre a las 7:00 p. m.: 6.536 vistas",
+          "texto": "Caso completo en YouTube: «Los que vendían la justicia: 3 casos de corrupción judicial en Colombia» · Draco Fénix",
+          "estado": "Propuesto; no se publica sin la aprobación del creador."
+        }
+      ],
+      "alertas": [
+        "La meta de anuncios antes del 1 de febrero no se alcanza al ritmo actual (152 de 4.000 horas).",
+        "TikTok: «Esa voz es real» sigue con dos copias públicas (6.536 y 828 vistas). Las copias repetidas de los cortes del 15, 16, 18, 19, 21 y 22 de diciembre están en «Solo yo»; los cortes publicados desde el 22 de diciembre a las 7:00 p. m. aparecen una sola vez.",
+        "La prueba A/B del video 4 terminó el 24 de diciembre sin porcentajes ni ganadora a la vista.",
+        "El video 9 (Viuda Negra) y el video 16 siguen programados para el 27 y el 31 de diciembre, sin restricciones en la lista de contenido."
+      ],
+      "sin_leer": [
+        "Historias de Instagram de los videos 5 a 8: no aparecen en la lista de contenido de Business Suite.",
+        "Retención de cada reel y de cada TikTok, y porcentaje por variante de las pruebas A/B.",
+        "Rango exacto de la primera semana del video 6: se sumó de la tabla diaria (la duración media es aproximada).",
+        "vidIQ: no se consultó."
       ]
     }
   ]

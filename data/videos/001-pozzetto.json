@@ -133,13 +133,13 @@
   "short_s02": "https://youtube.com/shorts/yvRGbUCO75o"
  },
  "metricas": {
-  "vistas": 316,
+  "vistas": 317,
   "ctr_pct": 1.5,
   "retencion_pct": 47,
-  "actualizado": "2026-12-23",
-  "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 22 de diciembre)",
-  "impresiones": 8510,
-  "duracion_media": "11:30",
+  "actualizado": "2026-12-26",
+  "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
+  "impresiones": 8516,
+  "duracion_media": "11:27",
   "duracion_video": "24:20 (aprox., según el eje de YouTube Studio)",
   "horas_reproduccion": 58.1,
   "suscriptores_ganados": 2,
@@ -159,7 +159,7 @@
    "short_s01": {
     "vistas": 23,
     "publicado": "2026-12-05 12:00 p. m.",
-    "visto_pct": 77.0
+    "visto_pct": 77
    },
    "short_s02": {
     "vistas": 2

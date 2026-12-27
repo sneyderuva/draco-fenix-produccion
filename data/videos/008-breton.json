@@ -98,7 +98,75 @@
   "short_s02": "https://youtube.com/shorts/eNAMhfFAJM4",
   "short_s03": "https://youtube.com/shorts/G4uEwKgqnd8"
  },
- "metricas": null,
+ "metricas": {
+  "vistas": 47,
+  "ctr_pct": 2.7,
+  "retencion_pct": 46,
+  "impresiones": 1301,
+  "duracion_media": "6:01",
+  "horas_reproduccion": 3.8,
+  "actualizado": "2026-12-26",
+  "fuente": "YouTube Studio, desde que se publicó (lectura del 26 de diciembre, 8:30 p. m.)",
+  "suscriptores_ganados": 0,
+  "me_gusta": 1,
+  "comentarios": 1,
+  "usuarios_unicos": 35,
+  "retencion_30s_pct": 69,
+  "retencion_nota": "Curva leída en YouTube Studio el 26 de diciembre: 69 % a los 0:31, 52 % a 1:03 y 41 % a 1:27; de ahí al final se mantiene entre 38 % y 47 %. La caída está en el primer minuto y medio.",
+  "prueba_ab": "En ejecución (porcentaje de tiempo de reproducción), sin ganadora todavía.",
+  "restricciones": "Ninguna en la lista de contenido.",
+  "fuentes_trafico": {
+   "videos_sugeridos_pct": 80,
+   "exploracion_pct": 11.1,
+   "busqueda_youtube_pct": 6.7,
+   "directa_pct": 2.2,
+   "nota": "En videos sugeridos, 1.267 impresiones con 2,7 % de CTR. Se sugiere junto a videos de crimen real en español de otros canales, entre ellos uno del mismo caso."
+  },
+  "shorts": {
+   "¿Se le perdieron en el parque?": {
+    "vistas": 3,
+    "visto_pct": 26.6
+   },
+   "«Son de animales», dijo la Policía": {
+    "vistas": 0,
+    "nota": "Salió el 26 de diciembre a las 7:00 p. m."
+   },
+   "Confesó doce años después": {
+    "nota": "Programado para el 28 de diciembre."
+   }
+  },
+  "otras_redes": {
+   "tiktok": {
+    "parque": 450,
+    "animales": 42
+   },
+   "instagram_reels": {
+    "parque": 349,
+    "animales": 166
+   },
+   "instagram_carrusel": {
+    "vistas": 10
+   },
+   "facebook_reels": {
+    "parque": 220,
+    "animales": 78
+   }
+  },
+  "puntos_de_control": {
+   "48h": {
+    "fecha": "2026-12-26",
+    "lectura": "26 de diciembre de 2026, 8:30 p. m. (Bogotá)",
+    "nota": "Primera lectura después del estreno: 2 días y 2 horas.",
+    "vistas": 47,
+    "impresiones": 1301,
+    "ctr_pct": 2.7,
+    "duracion_media": "6:01",
+    "visto_pct": 45.7,
+    "horas_reproduccion": 3.8,
+    "suscriptores_ganados": 0
+   }
+  }
+ },
  "bitacora": [
   {
    "fecha": "2026-12-02",
@@ -155,6 +223,10 @@
   {
    "fecha": "2026-12-24",
    "texto": "Estreno: video público a las 6:00 p. m., prueba A/B en ejecución, «Video relacionado» en los tres Shorts y comentario fijado."
+  },
+  {
+   "fecha": "2026-12-26",
+   "texto": "Análisis del canal: primera lectura registrada (47 vistas, 1.301 impresiones, CTR 2,7 %, duración media 6:01). El 80 % llega por videos sugeridos; es el arranque con más impresiones desde Pozzetto."
   }
  ],
  "contexto": "Octavo video, jueves 24 de diciembre de 2026 (Nochebuena). La investigación empieza a más tardar el 14 de diciembre. Víctimas menores de edad: el hecho, la cifra y la investigación, nunca cómo ocurrió; sus caras van difuminadas (artículo 47 de la Ley 1098 de 2006) y los anuncios pueden quedar limitados. Sin datos personales de las víctimas en este repositorio.",

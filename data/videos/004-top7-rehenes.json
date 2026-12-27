@@ -383,17 +383,17 @@
     "short_s03": "https://youtube.com/shorts/GSfKp0p31GI"
   },
   "metricas": {
-    "vistas": 13,
-    "ctr_pct": 0.8,
-    "retencion_pct": 44,
-    "actualizado": "2026-12-23",
-    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 22 de diciembre)",
-    "impresiones": 129,
-    "duracion_media": "5:05",
-    "horas_reproduccion": 0.9,
+    "vistas": 15,
+    "ctr_pct": 0.6,
+    "retencion_pct": 49,
+    "actualizado": "2026-12-26",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
+    "impresiones": 164,
+    "duracion_media": "5:41",
+    "horas_reproduccion": 1.1,
     "suscriptores_ganados": 0,
     "comentarios": 0,
-    "prueba_ab": "En curso, sin ganador todavía.",
+    "prueba_ab": "Finalizada (10 al 24 de diciembre). YouTube Studio no muestra porcentajes ni ganadora: las tres variantes llevan el mismo título.",
     "restricciones": "Ninguna visible en la lista de contenido.",
     "puntos_de_control": {
       "semana_1": {
@@ -405,7 +405,7 @@
         "ctr_pct": 0,
         "duracion_media": "0:40",
         "visto_pct": 5.7,
-        "horas_reproduccion": 0.0,
+        "horas_reproduccion": 0,
         "suscriptores_ganados": 0,
         "comparacion": "La semana más floja: 4 vistas y 55 impresiones, frente a 11 y 95 del video 3 y 193 y 7.630 de Pozzetto.",
         "lecciones": [
@@ -420,7 +420,7 @@
     "retencion_30s_pct": null,
     "retencion_nota": "YouTube Studio todavía no muestra la curva: muy pocas vistas.",
     "fuentes_trafico": {
-      "videos_sugeridos_pct": 75.0,
+      "videos_sugeridos_pct": 75,
       "directa_pct": 8.3,
       "canales_pct": 8.3,
       "busqueda_youtube_pct": 8.3
@@ -432,7 +432,7 @@
       },
       "Palacio de Justicia": {
         "vistas": 28,
-        "visto_pct": 76.0
+        "visto_pct": 76
       },
       "Diputados del Valle": {
         "vistas": 1
