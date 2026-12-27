@@ -71,16 +71,16 @@
       "nota": "Corte v1 aprobado por el creador el 24 de diciembre de 2026, 11:27 p. m. Máster en 4K (14:42, 26.460 cuadros, −14,0 LUFS), con cuatro cuadros de desfase corregidos después de la cortinilla, en 07_Exportados y en TERMINADOS (md5 igual al de la nube). Proyecto de Filmora en 06_Edicion_Filmora: 300 planos en planos_v1 (los retratos, con el nombre de la foto original), tres pistas de sonido y subtítulos; falta abrirlo en Filmora para comprobarlo. Material: 412 s de video real, 185 s de fotos, 227 s de páginas y 58 s de gráficos. Reglas que este corte no cumplió y pasan al video siguiente: en CLAUDE.md."
     },
     "11": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-30",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-27",
+      "nota": "Subido a YouTube Studio el 26 de diciembre de 2026 (rE2P4zc7uQ0) y programado para el domingo 3 de enero de 2027, 6:00 p. m. (Bogotá). Antes de subir se revisaron 346 cuadros de los 112 planos de video: sin cuerpos, heridas ni menores. Título «Lista Clinton: los 7 peores criminales (y por qué Escobar no está)», miniatura A, descripción con capítulos y fuentes, 19 etiquetas, español (Latinoamérica), contenido alterado «Sí» (voz de ElevenLabs), como el video 16. Verificaciones de YouTube completas, sin problemas. Faltan: subtítulos (.srt en 09_Publicacion), prueba A/B con los otros dos títulos y miniaturas, «Video relacionado» y comentario fijado el día del estreno."
     },
     "12": {
-      "estado": "espera",
+      "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Reels propios aprobados por el creador el 25 de diciembre de 2026 (2:59 p. m.), con sus textos. El Chrome del PC no estaba conectado, así que quedaron tres borradores en vidIQ, sin programar, para YouTube, Instagram y TikTok: R01 el domingo 3 de enero, R02 el lunes 4 y R03 el martes 5, a las 7:00 p. m. (postId 9da22f38…, 79a07487… y 86660121…). Falta la confirmación de las fechas por el creador y, con el Chrome del PC, Facebook (Business Suite, con Instagram desmarcado), las portadas y el «Video relacionado». Faltan también el carrusel y las dos historias."
+      "nota": "Reels propios programados el 27 de diciembre de 2026 con la aprobación del creador (fechas y aviso de IA): R01 el 3 de enero, R02 el 4 y R03 el 5, a las 7:00 p. m. Instagram y TikTok por vidIQ; YouTube directo en Studio (IPbuFeZpluo, b8Yfb-76faU y nza3P8bz0BM), porque vidIQ pidió una verificación de YouTube que solo hace el creador. Los destinos de YouTube de esos tres borradores de vidIQ NO se publican: duplicarían los Shorts. Faltan: Facebook por Business Suite, las portadas en cada red, el carrusel y las dos historias."
     },
     "13": {
       "estado": "pendiente",
@@ -143,7 +143,11 @@
     "enlaces_material": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.56891",
     "audio_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.65471",
     "filtro_de_prensa": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.62360",
-    "cobertura_material_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.49038"
+    "cobertura_material_real": "https://claude.ai/artifact/KFtbHMum1cuaMqQyan5vCP#mrjx5czbd7j.49038",
+    "youtube": "https://youtu.be/rE2P4zc7uQ0",
+    "short_r01": "https://youtube.com/shorts/IPbuFeZpluo",
+    "short_r02": "https://youtube.com/shorts/b8Yfb-76faU",
+    "short_r03": "https://youtube.com/shorts/nza3P8bz0BM"
   },
   "metricas": null,
   "bitacora": [
@@ -226,6 +230,14 @@
     {
       "fecha": "2026-12-26",
       "texto": "Títulos y miniaturas de la prueba A/B aprobados por el creador."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Video largo subido y programado para el 3 de enero, 6:00 p. m. (https://youtu.be/rE2P4zc7uQ0)."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Tres reels propios programados en YouTube, Instagram y TikTok (3, 4 y 5 de enero, 7:00 p. m.)."
     }
   ],
   "contexto": "Décimo video, jueves 31 de diciembre de 2026 (Nochevieja). La investigación empieza a más tardar el 21 de diciembre. La lista es una sanción del Tesoro de EE. UU., no una condena: quien no tenga condena se nombra «señalado». Gustavo Petro (incluido en octubre de 2025) no entra en el ranking; si se menciona, solo como contexto y con su posición. Confirmar en la lista SDN vigente quién sigue y quién salió (Varela, Castaño y las salidas de 2026). Al ser un top, el gancho adapta la frase «esto no es un top»; la propuesta va en el guion."
