@@ -2,8 +2,8 @@
   "id": "012-arepas-el-carriel",
   "numero": 12,
   "caso": "Crimen del fundador de Arepas El Carriel (Guaduas, Cundinamarca, 2024)",
-  "titulo_trabajo": "Arepas El Carriel: el reloj que delató a los asesinos",
-  "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+  "titulo_trabajo": "Arepas El Carriel: la traición detrás del crimen (y las 300 horas de cámaras)",
+  "titulo_nota": "Título principal, 92 en vidIQ; conserva el título que dice la voz.",
   "angulo": "El asesinato de Luis Alfonso Valencia, fundador de Arepas El Carriel, y de su mayordomo en la finca de Guaduas (11 de noviembre de 2024), contado desde la investigación: la hipótesis del robo, la traición en el círculo de confianza, las huellas, las llamadas y el reloj de la víctima que llevaba uno de los capturados; capturas de la Sijín en febrero de 2025 y condenas por preacuerdo. Caso cerrado.",
   "duracion_objetivo_min": 15,
   "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
@@ -71,7 +71,9 @@
       "nota": "Prensa: una parrilla, un molino pequeño y cuatro bicicletas."
     }
   ],
-  "enlaces": {},
+  "enlaces": {
+    "youtube": "https://youtu.be/SfyRXb0NjNQ"
+  },
   "metricas": null,
   "contexto": "Duodécimo video, jueves 7 de enero de 2027. La investigación empieza a más tardar el 28 de diciembre de 2026. Nombres de los capturados solo con su condena verificada; el mayordomo, con el nombre que dé la fuente oficial.",
   "pasos": {
@@ -88,10 +90,10 @@
       "nota": "Investigación cerrada el 27 de diciembre de 2026 con tres fuentes oficiales: Policía (comunicado del 10 de febrero de 2025), Fiscalía (boletines 55123 y 57223) y Gobernación de Cundinamarca (noticia y video del anuncio). Resueltas las contradicciones de nombres, pena y tiempo del trabajador en la finca. Queda una pregunta abierta, que va al cierre del video: la Fiscalía habla de «un grupo delincuencial» y hay dos condenados."
     },
     "3": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2026-12-30",
-      "real": null,
-      "nota": "En 05_Evidencias, con su archivo de créditos: siete videos (el anuncio oficial de las capturas en copia limpia de 1080p, que es la que va al montaje, y su otra copia; Citytv y Noticias Caracol de noviembre de 2024 y de febrero de 2025; un noticiero regional), ocho fotos (Fiscalía, Gobernación, Policía y cuatro con licencia libre de Guaduas y la ruta) y cuatro capturas de páginas oficiales. Cinco audios reales cortados y puestos en la voz. Faltan: material de la empresa y de la víctima con fuente clara (por revisar en los videos de Caracol), la foto oficial del reloj (sale en el video oficial y en Citytv) y fotos libres de Honda, Mariquita e Ibagué."
+      "real": "2026-12-27",
+      "nota": "En 05_Evidencias, con su archivo de créditos al día (37 renglones): siete videos (el anuncio oficial de las capturas en copia limpia de 1080p; Citytv y Noticias Caracol de noviembre de 2024 y de febrero de 2025), 18 fotos (Fiscalía, Gobernación, Policía y catorce con licencia libre de Guaduas, la ruta de escape, Ibagué, Sonsón y cuatro de archivo de arepas) y 51 capturas de páginas oficiales y de prensa en 4K con la frase que dice la voz resaltada. Cinco audios reales del gobernador y del coronel."
     },
     "4": {
       "estado": "hecho",
@@ -109,13 +111,13 @@
       "estado": "en_curso",
       "plan": "2027-01-02",
       "real": null,
-      "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «El reloj que delató el crimen del fundador de Arepas El Carriel», «Arepas El Carriel: la traición detrás del crimen de su fundador» y «Caso Arepas El Carriel: lo que reveló la investigación en Guaduas». Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
+      "nota": "Mínimo de 90 en vidIQ. Título principal: «Arepas El Carriel: la traición detrás del crimen (y las 300 horas de cámaras)» (92), que conserva el título que dice la voz (86 solo). Miniatura A «TRABAJABA AHÍ» (92), con la foto oficial de la Fiscalía y los agentes difuminados: es la que quedó puesta en YouTube. Por debajo de 90 y fuera de la prueba hasta mejorarlas: miniaturas B «36 AÑOS» (81) y C «300 HORAS» (84), y los títulos «¿Lo delató el reloj?…» (77), «Caso Arepas El Carriel: lo que reveló la investigación en Guaduas» (81) y «¿Quién traicionó al fundador…?» (81). El título «El reloj que delató…» se descartó: la ficha del reloj va EN DEBATE. Quedan 4 créditos de vidIQ; cada día se pueden reclamar 20 más."
     },
     "7": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2027-01-03",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-27",
+      "nota": "Insumos del montaje: carpeta del expediente 012, 222 capas (rótulos, placas, mapa de la ruta, siluetas, fichas), música y efectos de papel de la plantilla del canal y la voz limpia con los cinco audios reales."
     },
     "8": {
       "estado": "hecho",
@@ -130,22 +132,22 @@
       "nota": "Voz limpia en 03_Voz/limpia (48 kHz, −16 LUFS, filtro de graves) con los cinco audios reales en su pausa (−20,5 LUFS, sin reducción de ruido ni efectos): gobernador Jorge Emilio Rey (tres frases) y coronel Andrés Serna (dos), cortados del video del anuncio de las capturas y confirmados con dos transcriptores. Dura 10:41; «Soy Draco Fénix» llega antes del segundo 25. Línea de tiempo con el tiempo de cada palabra en linea_de_tiempo_voz_v12.json."
     },
     "10": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2027-01-06",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-27",
+      "nota": "Corte v1 en 4K (3840 × 2160, 30 fps, 11:05, 1,04 GB, −14,0 LUFS), 152 planos. Material por tipo: video 115 s, fotos 114 s, video de prensa con filtro 43 s (todos de menos de 6 s), archivo 13 s, páginas oficiales 135 s, páginas de prensa 109 s, gráficos 118 s y cortinilla 18 s. «Soy Draco Fénix» llega en el segundo 24. revisar_planos.mjs sin errores. Revisados los cuadros de todos los planos (uno cada 1,25 s en los de video): sin cuerpos, sangre ni menores; agentes y transeúntes difuminados; la sobreviviente no aparece. Corregido antes de subir: el rótulo de las fotos de archivo tapaba la imagen, tres fragmentos de Caracol mostraban fotos sin confirmar, un fragmento de Citytv se pasaba a otra toma y la cara del capturado salía difuminada. Reglas que no se cumplen del todo: las páginas de Las2orillas muestran la publicidad del sitio; el gobernador, el coronel y el funcionario que los acompaña van sin difuminar, como voceros; páginas (244 s) siguen por encima de fotos y video (229 s). Subtítulos en español (208) y máster en 07_Exportados y en TERMINADOS (md5 igual). Falta el proyecto de Filmora."
     },
     "11": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2027-01-06",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-27",
+      "nota": "Subido a YouTube Studio el 27 de diciembre de 2026 desde la nube (huellas SHA-256 iguales en los 16 tramos) y programado como público para el jueves 7 de enero de 2027, 6:00 p. m.: https://youtu.be/SfyRXb0NjNQ. Título de 92, descripción con capítulos, fuentes y créditos, miniatura A, no es para niños y aviso de contenido alterado (voz de IA). Pendiente por fecha, en tareas programadas: derechos de autor la víspera (6 de enero) y «Video relacionado», prueba A/B, comentario fijado y publicado_el el día del estreno. El creador puede ver el corte en YouTube Studio y pedir cambios."
     },
     "12": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2027-01-07",
       "real": null,
-      "nota": ""
+      "nota": "Tres reels propios en curso: guiones con hechos del guion aprobado y voz grabada el 27 de diciembre (una toma cada uno, 56 s, 1.369 créditos): R01 «Trabajaba ahí», R02 «300 horas de cámaras» y R03 «¿Lo delató el reloj?». Revisados con dos transcriptores; en el R03 queda por confirmar de oído «los delató un reloj» (primera frase). Faltan el montaje 9:16, las portadas, el carrusel y las dos historias."
     },
     "13": {
       "estado": "pendiente",
@@ -186,6 +188,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Descargados a 05_Evidencias la copia limpia del video oficial y tres noticias de noviembre de 2024 (pedido del creador)."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Corte v1 en 4K terminado, revisado y programado en YouTube para el 7 de enero de 2027 (https://youtu.be/SfyRXb0NjNQ); voz de tres reels propios grabada."
     }
   ]
 }
