@@ -207,6 +207,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Revisión de carpetas del 27 de diciembre: 00_LEEME.txt, archivo de títulos y prueba A/B y borrador del comentario fijado en 09_Publicacion (el comentario se publica y se fija el día del estreno, con aprobación del creador). Falta el proyecto de Filmora en 06_Edicion_Filmora."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "Proyecto de Filmora hecho (06_Edicion_Filmora/arepas_el_carriel_v1.wfp): los 152 planos del máster en orden en la pista de video (19.940 cuadros, 11:04,667) y voz, música y efectos en tres pistas a 0 dB. El máster se partió en el PC por cuadros acumulados y cada plano coincide con planos.json; quedaron también los subtítulos. Revisado contra el proyecto del video 16 (misma estructura); falta que el creador lo abra en Filmora. El generador quedó en scripts/filmora y en 00_Plantilla_canal/proyecto_filmora."
     }
   ]
 }
