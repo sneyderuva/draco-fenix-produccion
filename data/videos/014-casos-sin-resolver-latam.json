@@ -36,7 +36,7 @@
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Material real en 05_Evidencias del PC, con 45 renglones de créditos o más (28 de diciembre de 2026): 18 capturas de páginas oficiales con la frase resaltada, de 15 casos (ya entraron los informes de la CIDH de Romero y de los hermanos Restrepo, guardados desde el PC porque el sitio pide verificación desde la nube); 8 videos de canales oficiales, de 5 casos (Corte Suprema en Colmenares, Poder Judicial de Chile en Matute Johns, STJ en Amarildo, Fiscalía de Ecuador en los hermanos Restrepo y Señal Memoria en Gaitán, con audio real); y 26 fotos con licencia libre o en dominio público de Wikimedia Commons, de 10 casos (faltan 10 por bajar de Dalmasso, Matute, Amarildo, Restrepo y Gaitán: Wikimedia pide esperar entre tandas). Los enlaces de los videos oficiales largos o que no bajaron y los de medios están en 00_enlaces_para_descargar.md. Sin imagen propia todavía: María Cash, Nora Dalmasso (solo la ciudad) y Colmenares (lugar); sin video oficial: nueve casos. Sin fuente oficial: Kremers y Froon, y la revocatoria del sobreseimiento en María Cash. Lo que falta está en 00_pendientes_paginas_oficiales.txt."
+      "nota": "Material real en 05_Evidencias del PC, con 45 renglones de créditos o más (28 de diciembre de 2026): 18 capturas de páginas oficiales con la frase resaltada, de 14 casos (ya entraron los informes de la CIDH de Romero y de los hermanos Restrepo, guardados desde el PC porque el sitio pide verificación desde la nube); 8 videos de canales oficiales, de 5 casos (Corte Suprema en Colmenares, Poder Judicial de Chile en Matute Johns, STJ en Amarildo, Fiscalía de Ecuador en los hermanos Restrepo y Señal Memoria en Gaitán, con audio real); y 26 fotos con licencia libre o en dominio público de Wikimedia Commons, de 10 casos (faltan 10 por bajar de Dalmasso, Matute, Amarildo, Restrepo y Gaitán: Wikimedia pide esperar entre tandas). Los enlaces de los videos oficiales largos o que no bajaron y los de medios están en 00_enlaces_para_descargar.md. Sin imagen propia todavía: María Cash, Nora Dalmasso (solo la ciudad) y Colmenares (lugar); sin video oficial: nueve casos. Sin fuente oficial: Kremers y Froon, y la revocatoria del sobreseimiento en María Cash. Lo que falta está en 00_pendientes_paginas_oficiales.txt."
     },
     "4": {
       "estado": "pendiente",
@@ -146,7 +146,7 @@
     },
     {
       "fecha": "2026-12-28",
-      "texto": "Video 14: primera ronda de capturas de páginas oficiales (15 páginas de 13 casos, con la frase resaltada y sus créditos) copiada a 05_Evidencias del PC con md5 igual. Pendientes: los dos informes de la CIDH (verificación contra robots) y las fuentes oficiales que faltan."
+      "texto": "Video 14: primera ronda de capturas de páginas oficiales (15 páginas de 12 casos, con la frase resaltada y sus créditos) copiada a 05_Evidencias del PC con md5 igual. Pendientes: los dos informes de la CIDH (verificación contra robots) y las fuentes oficiales que faltan."
     },
     {
       "fecha": "2026-12-28",
