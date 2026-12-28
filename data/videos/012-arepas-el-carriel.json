@@ -211,6 +211,10 @@
     {
       "fecha": "2026-12-28",
       "texto": "Proyecto de Filmora hecho (06_Edicion_Filmora/arepas_el_carriel_v1.wfp): los 152 planos del máster en orden en la pista de video (19.940 cuadros, 11:04,667) y voz, música y efectos en tres pistas a 0 dB. El máster se partió en el PC por cuadros acumulados y cada plano coincide con planos.json; quedaron también los subtítulos. Revisado contra el proyecto del video 16 (misma estructura); falta que el creador lo abra en Filmora. El generador quedó en scripts/filmora y en 00_Plantilla_canal/proyecto_filmora."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "Corrección del proyecto de Filmora (pedido del creador: «maneja el computador y abre Filmora»): la primera versión respondía «Unable to open project». La causa: las fechas del proyecto no se pueden cambiar respecto a la base (y la biblioteca de medios iba incompleta). El generador se corrigió y arepas_el_carriel_v1.wfp ya abre en Filmora 16.2: 3840 × 2160, 30 fps, 11:04, los 152 planos en Video 1 y voz, música y efectos en Audio 1 a 3. Comprobado abriéndolo en el PC, sin guardar nada; la versión que no abría quedó en 99_Archivo_de_trabajo/filmora_pruebas."
     }
   ]
 }

@@ -61,10 +61,26 @@ def nuevos_uid(o):
             nuevos_uid(v)
 
 
-def datos_usuario(clip, media_id, nombre):
+def param_velocidad(seg):
+    """speedParam con el formato exacto de Filmora (espacio después de los dos puntos, ninguno después de la coma, 8 decimales)."""
+    return ('{"Version": 3,"ParameterType": 0,"keyframeSets": [{"_time": 0.0,"Interpolation": 6,"_value": 1.0},'
+            '{"_time": %.8f,"Interpolation": 6,"_value": 1.0}],"_totalTime": %.8f}' % (seg, seg))
+
+
+def datos_usuario(clip, media_id, nombre, ruta_win=None):
     for u in clip.get('userData', []):
         if u['key'] == 10:      # id del medio en medias_info.json
             d = media_id.encode()
+        elif u['key'] in (73, 74) and ruta_win:   # estilizador de IA (apagado): lleva la ruta del archivo del clip
+            try:
+                j = json.loads(base64.b64decode(u['data']).decode())
+                for e in j.get('effectList', []):
+                    for p_ in e.get('paramList', []):
+                        if p_.get('name') == 'OriginPath' and isinstance(p_.get('fxParam'), dict):
+                            p_['fxParam']['unValue'] = ruta_win
+                d = json.dumps(j, ensure_ascii=False, separators=(',', ':')).encode()
+            except Exception:
+                continue
         elif u['key'] == 50:    # nombre visible del clip
             d = nombre.encode()
         elif u['key'] == 3:     # identificador propio del clip (64 bytes)
@@ -89,6 +105,23 @@ def leer_base(base, tmp):
     return pf, info, medias, tl, tl_path
 
 
+def clip_guid(c):
+    for u in c.get('userData', []):
+        if u['key'] == 3:
+            return base64.b64decode(u['data']).rstrip(b'\0').decode()
+
+
+def escribir_extra(tl_path, tl, mapa):
+    """extra.json: Filmora busca aquí el medio de cada clip (mediaClipsMapInfo) y sus marcadores."""
+    p = os.path.join(os.path.dirname(tl_path), 'extra.json')
+    ex = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    ex.setdefault('fontNameInfo', []); ex.setdefault('usedBizFont', []); ex.setdefault('usedTemplateResInfo', {})
+    ex['mediaClipsMapInfo'] = {g: {"mediaId": m, "subClips": {}} for g, m in mapa.items()}
+    ex.setdefault('allMarkersInfo', {})['beatDetectInfo'] = {g: {"algorithmType": 0, "level": 0} for g in mapa}
+    ex.setdefault('pendingMarkersInfo', {}); ex.setdefault('highlightInfo', {}); ex.setdefault('TextSentence', {"TextSentence": []})
+    json.dump(ex, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+
 def plantillas(medias, tl):
     ti = tl['timelineInfos'][0]
     pista_v = [t for t in ti['trackInfos'] if t['trackType'] == 1 and t['clipList']][0]
@@ -102,17 +135,51 @@ def plantillas(medias, tl):
     return ti, pista_v, pistas_a, res_v, res_a, med_v, med_a, med_t
 
 
-def escribir(pf, info, medias, tl, tl_path, salida):
+def texto_medios(medias, carpeta):
+    """medias_info.json como lo guarda Filmora: en media_structure cada medio es una clave "media_item"
+    REPETIDA dentro de su carpeta (145 veces en un proyecto de 145 planos). json.load deja solo la última y
+    json.dump escribe una sola: con esa biblioteca incompleta Filmora 16.2 responde «Unable to open project».
+    Por eso la estructura se escribe a mano: planos en su carpeta, audios en «Folder» y la línea de tiempo en la raíz."""
+    it = medias['media_items']
+    v = [k for k, x in it.items() if x.get('media_type') == 2]
+    au = [k for k, x in it.items() if x.get('media_type') == 4]
+    lt = [k for k, x in it.items() if x.get('media_type') == 1048576]
+    otros = [k for k in it if k not in set(v + au + lt)]
+    ms = medias.get('media_structure', {})
+    t0 = ms.get('create_time') or int(time.time())
+    t1 = max([it[k].get('import_time') or t0 for k in v] or [t0])
+    cab = lambda s: '"visible":"true","SerializeDataOnlyProjectUsered":"false","folder_type":9,"create_time":%d' % s
+    mi = lambda ids: ''.join(',"media_item":' + json.dumps(i) for i in ids)
+    est = ('{' + cab(t0) + ',"Folder":{' + cab(t0) + ',' + json.dumps(carpeta, ensure_ascii=False) + ':{' + cab(t1) + mi(v) + '}'
+           + mi(au + otros) + '}' + mi(lt) + '}')
+    return '{"media_structure":' + est + ',"media_items":' + json.dumps(it, ensure_ascii=False, separators=(',', ':')) + '}'
+
+
+def carpeta_de(medias, defecto='planos_v1'):
+    carp = medias.get('media_structure', {}).get('Folder', {})
+    return next((k for k, v in carp.items() if isinstance(v, dict)), defecto)
+
+
+def escribir(pf, info, medias, tl, tl_path, salida, carpeta=None):
     json.dump(info, open(os.path.join(pf, 'project_info.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=4)
-    json.dump(medias, open(os.path.join(pf, 'Medias', 'medias_info.json'), 'w', encoding='utf-8'), ensure_ascii=False)
-    json.dump(tl, open(tl_path, 'w', encoding='utf-8'), ensure_ascii=False)
+    # JSON compacto, como lo escribe Filmora (los proyectos con espacios no abrieron en Filmora 16.2)
+    open(os.path.join(pf, 'Medias', 'medias_info.json'), 'w', encoding='utf-8').write(texto_medios(medias, carpeta or carpeta_de(medias)))
+    json.dump(tl, open(tl_path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     raiz = os.path.dirname(pf)
     tmpzip = salida + '.parcial'
+    todos = []
+    for d, _, fs in sorted(os.walk(pf)):
+        for f in sorted(fs):
+            todos.append(os.path.relpath(os.path.join(d, f), raiz).replace(os.sep, '/'))
+    tid = info['timeline_mediaId']
+    primero = ['ProjectFolder/Medias/mediainfo.db', 'ProjectFolder/Anon/AppData/Windows/functionExtraData.json',
+               'ProjectFolder/Medias/medias_info.json', 'ProjectFolder/Medias/smart_medias_info.json',
+               f'ProjectFolder/Medias/{tid}/extra.json', f'ProjectFolder/Medias/{tid}/timeline.wesproj',
+               'ProjectFolder/project_info.json', 'ProjectFolder/Anon/Cover/thumb.fsthumb']
+    orden = [n for n in primero if n in todos] + [n for n in todos if n not in primero]
     with zipfile.ZipFile(tmpzip, 'w', zipfile.ZIP_DEFLATED) as z:
-        for d, _, fs in sorted(os.walk(pf)):
-            for f in sorted(fs):
-                p = os.path.join(d, f)
-                z.write(p, os.path.relpath(p, raiz).replace(os.sep, '/'))
+        for n in orden:
+            z.write(os.path.join(raiz, n), n)
     os.replace(tmpzip, salida)
 
 
@@ -130,15 +197,24 @@ def hacer_base(a):
     pista_v['clipList'] = pista_v['clipList'][:1]
     usados = {pista_v['clipList'][0]['sourceUuid']} | {t['clipList'][0]['sourceUuid'] for t in pistas_a}
     tl['resources'] = [r for r in tl['resources'] if r['sourceUuid'] in usados]
-    ids = set()
+    viejo = {}
+    pex = os.path.join(os.path.dirname(tl_path), 'extra.json')
+    if os.path.exists(pex):
+        viejo = json.load(open(pex, encoding='utf-8')).get('mediaClipsMapInfo', {})
+    mapa, ids = {}, set()
     for t in [pista_v] + pistas_a:
-        for u in t['clipList'][0]['userData']:
-            if u['key'] == 10:
-                ids.add(base64.b64decode(u['data']).decode())
+        c = t['clipList'][0]
+        g = clip_guid(c)
+        mid = viejo.get(g, {}).get('mediaId')
+        if not mid:  # proyectos sin extra.json: el id del medio está en la clave 10 del clip
+            mid = next((base64.b64decode(u['data']).decode() for u in c['userData'] if u['key'] == 10), '')
+        mapa[g] = mid
+        ids.add(mid)
     medias['media_items'] = {k: v for k, v in medias['media_items'].items() if k in ids or v.get('media_type') == 1048576}
     quitar_miniaturas(pf, {info['timeline_mediaId']})
+    escribir_extra(tl_path, tl, mapa)
     escribir(pf, info, medias, tl, tl_path, a.hacer_base)
-    print('base liviana:', a.hacer_base, os.path.getsize(a.hacer_base), 'bytes')
+    print('base liviana:', a.hacer_base, os.path.getsize(a.hacer_base), 'bytes', 'medios', len(medias['media_items']))
 
 
 def generar(a):
@@ -155,11 +231,15 @@ def generar(a):
     archivos = sorted(f for f in os.listdir(os.path.join(a.dir, a.planos)) if f.lower().endswith('.mp4'))
     if not archivos:
         sys.exit('no hay planos en ' + a.planos)
-    recursos, clips, items = [], [], {}
+    recursos, clips, items, mapa = [], [], {}, {}
     acum = 0
+    ancho = alto = None
     for f in archivos:
         ruta = os.path.join(a.dir, a.planos, f)
-        n = int(sh('ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=nb_frames', '-of', 'csv=p=0', ruta).split('\n')[0])
+        pr = sh('ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,nb_frames', '-of', 'csv=p=0', ruta).split('\n')[0].split(',')
+        w_, h_, n = int(pr[0]), int(pr[1]), int(pr[2])
+        if ancho is None:
+            ancho, alto = w_, h_
         largo = round(n / fps * U)
         ini, fin = round(acum / fps * U), round((acum + n) / fps * U)
         acum += n
@@ -170,17 +250,16 @@ def generar(a):
         su, mid = str(uuid.uuid4()), guid()
         r = copy.deepcopy(res_v)
         r.update(filename='file:/' + win, mediaLength=largo, sourceUuid=su, bitRate=bps, createDate=ahora, modifyDate=ahora)
-        r['vidStreamInfo'][0].update(bitRate=bps, streamLength=largo, totalFrames=n)
+        r['vidStreamInfo'][0].update(bitRate=bps, streamLength=largo, totalFrames=n, width=w_, height=h_, xRatio=w_, yRatio=h_)
         recursos.append(r)
         c = copy.deepcopy(clip_v)
         nuevos_uid(c)
         seg = largo / U
         c.update(filename='file:/' + win, sourceUuid=su, inPoint=0, outPoint=largo, tlBegin=ini, tlEnd=fin)
         c['speed'].update(offset=0.0, offsetEnd=round(seg, 3), reverse=False,
-                          speedParam=json.dumps({"Version": 3, "ParameterType": 0, "keyframeSets": [
-                              {"_time": 0.0, "Interpolation": 6, "_value": 1.0},
-                              {"_time": round(seg, 7), "Interpolation": 6, "_value": 1.0}], "_totalTime": round(seg, 7)}))
-        datos_usuario(c, mid, nombre)
+                          speedParam=param_velocidad(seg))
+        datos_usuario(c, mid, nombre, win)
+        mapa[clip_guid(c)] = mid
         clips.append(c)
         m = copy.deepcopy(med_v)
         m.update(download_url=win, id=mid, media_length=largo, create_time=ahora, import_time=ahora, name=nombre, src_md5=md5(ruta))
@@ -212,10 +291,9 @@ def generar(a):
             seg = largo / U
             c['speed'].update(offset=0.0, offsetEnd=round(seg, 3))
             if 'speedParam' in c['speed']:
-                c['speed']['speedParam'] = json.dumps({"Version": 3, "ParameterType": 0, "keyframeSets": [
-                    {"_time": 0.0, "Interpolation": 6, "_value": 1.0},
-                    {"_time": round(seg, 7), "Interpolation": 6, "_value": 1.0}], "_totalTime": round(seg, 7)})
-        datos_usuario(c, mid, nombre)
+                c['speed']['speedParam'] = param_velocidad(seg)
+        datos_usuario(c, nombre, nombre)
+        mapa[clip_guid(c)] = mid
         pista['clipList'] = [c]
         m = copy.deepcopy(med_a)
         m.update(download_url=win, id=mid, media_length=largo, create_time=ahora, import_time=ahora, name=nombre, src_md5=md5(ruta))
@@ -223,35 +301,46 @@ def generar(a):
 
     tl['resources'] = recursos
     tl['projectName'] = a.nombre
+    if a.res:
+        ancho, alto = [int(x) for x in a.res.lower().split('x')]
+    ti['resolutionWidth'], ti['resolutionHeight'] = ancho, alto
+    info['project_timeline_resolution'] = [ancho, alto]
+    escribir_extra(tl_path, tl, mapa)
     med_t = copy.deepcopy(med_t)
     med_t.update(duration=total, media_length=total)
     items[med_t['id']] = med_t
     medias['media_items'] = items
+    # project_date_create y project_date_modify NO se tocan: con la fecha de hoy Filmora 16.2 responde
+    # «Unable to open project» (prueba E1B2 del 28 de diciembre de 2026); van ligadas a project_source, que
+    # tampoco se cambia. El proyecto conserva las fechas de la base hasta que el creador lo guarde en Filmora.
+    info.update(project_file_name=a.nombre, project_timeline_duration=total, project_current_position=0,
+                project_guid=guid(), proj_zip_save_path=f'{a.win}/{a.nombre}.wfp')
+    salida = a.salida or os.path.join(a.dir, a.nombre + '.wfp')
     # la carpeta de planos de la biblioteca toma el nombre de la carpeta real
-    carp = medias['media_structure'].get('Folder', {})
-    for k in [k for k, v in carp.items() if isinstance(v, dict)]:
-        carp[os.path.basename(a.planos)] = carp.pop(k)
-    info.update(project_file_name=a.nombre, project_date_create=ahora, project_date_modify=ahora,
-                project_timeline_duration=total, project_current_position=0, project_guid=guid(),
-                proj_zip_save_path=f'{a.win}/{a.nombre}.wfp')
-    salida = os.path.join(a.dir, a.nombre + '.wfp')
-    escribir(pf, info, medias, tl, tl_path, salida)
+    escribir(pf, info, medias, tl, tl_path, salida, carpeta=os.path.basename(a.planos))
     print(json.dumps({"proyecto": salida, "bytes": os.path.getsize(salida), "planos": len(clips), "cuadros": acum,
-                      "duracion_s": round(total / U, 3), "pistas_audio": len(a.audio)}, ensure_ascii=False))
+                      "duracion_s": round(total / U, 3), "pistas_audio": len(a.audio), "linea_de_tiempo": f"{ancho}x{alto}"}, ensure_ascii=False))
 
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
     p.add_argument('--base', required=True)
     p.add_argument('--hacer-base')
+    p.add_argument('--reescribir', help='prueba: vuelve a escribir el proyecto de --base sin cambiarlo')
     p.add_argument('--dir')
     p.add_argument('--win')
     p.add_argument('--planos', default='planos_v1')
     p.add_argument('--audio', nargs='*', default=[])
     p.add_argument('--nombre')
+    p.add_argument('--salida', help='ruta del .wfp (por defecto, <dir>/<nombre>.wfp)')
+    p.add_argument('--res', help='resolución de la línea de tiempo, p. ej. 3840x2160 (por defecto, la del primer plano)')
     p.add_argument('--tmp', default=os.path.expanduser('~/wfp_tmp'))
     a = p.parse_args()
-    if a.hacer_base:
+    if a.reescribir:
+        pf, info, medias, tl, tl_path = leer_base(a.base, a.tmp)
+        escribir(pf, info, medias, tl, tl_path, a.reescribir)
+        print('reescrito sin cambios:', a.reescribir, os.path.getsize(a.reescribir), 'bytes')
+    elif a.hacer_base:
         hacer_base(a)
     else:
         if not (a.dir and a.win and a.nombre):
