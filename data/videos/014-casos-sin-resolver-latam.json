@@ -36,7 +36,7 @@
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Material real en 05_Evidencias del PC, con 73 renglones de créditos (28 de diciembre de 2026, tercera ronda): 18 capturas de páginas oficiales con la frase resaltada, de 14 casos; 21 videos reales de 13 casos (16 de canales oficiales o de archivos públicos: Corte Suprema, Poder Judicial de Chile, STJ, CNDH, Casa Rosada, Vatican News, Señal Memoria, Archivo Prisma y Biblioteca Cervantes; 5 con filtro de prensa: Todo Noticias, DiFilm, Canal Encuentro, TV Brasil y una emisión de Ecuavisa); y 34 fotos con licencia libre o en dominio público, de 15 casos (faltan 2 de Gaitán). Sin video todavía: Colosio, Debanhi Escobar, Kremers y Froon y María Cash (YouTube pidió verificación en el PC después de 23 videos; sus enlaces están en 00_enlaces_para_descargar.md para que el creador los baje a _por_clasificar). María Cash no tiene foto ni video. Sin fuente oficial: Kremers y Froon, y la revocatoria del sobreseimiento en María Cash. Lo que falta está en 00_pendientes_paginas_oficiales.txt."
+      "nota": "Material real en 05_Evidencias del PC, con 75 renglones de créditos (28 de diciembre de 2026, tercera ronda): 18 capturas de páginas oficiales con la frase resaltada, de 14 casos; 21 videos reales de 13 casos (16 de canales oficiales o de archivos públicos: Corte Suprema, Poder Judicial de Chile, STJ, CNDH, Casa Rosada, Vatican News, Señal Memoria, Archivo Prisma y Biblioteca Cervantes; 5 con filtro de prensa: Todo Noticias, DiFilm, Canal Encuentro, TV Brasil y una emisión de Ecuavisa); y 36 fotos con licencia libre o en dominio público, de 15 casos. Sin video todavía: Colosio, Debanhi Escobar, Kremers y Froon y María Cash (YouTube pidió verificación en el PC después de 23 videos; sus enlaces están en 00_enlaces_para_descargar.md para que el creador los baje a _por_clasificar). María Cash no tiene foto ni video. Sin fuente oficial: Kremers y Froon, y la revocatoria del sobreseimiento en María Cash. Lo que falta está en 00_pendientes_paginas_oficiales.txt."
     },
     "4": {
       "estado": "pendiente",
@@ -155,6 +155,10 @@
     {
       "fecha": "2026-12-28",
       "texto": "Video 14, tercera ronda (pedido del creador: «necesitamos más videos reales»): 13 videos más en 05_Evidencias (21 en total, de 13 casos) y 8 fotos más (34). El creador pide además mejorar música, videos, efectos y edición para competir con los canales grandes del segmento: queda como dirección desde el video 14, con propuesta por aprobar."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "Video 14: bajaron las dos fotos de Gaitán que faltaban (las placas del lugar donde cayó, en Bogotá). Quedan 36 fotos con licencia libre, todas con crédito y md5 comprobado en el PC."
     }
   ]
 }
