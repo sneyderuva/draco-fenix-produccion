@@ -36,7 +36,7 @@
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Plan de material real (05_Evidencias/00_plan_de_material_real.md) y fuentes oficiales ubicadas el 28 de diciembre de 2026 (00_fuentes_oficiales_ubicadas.md): enlaces oficiales con titular y fecha en 11 de los 17 casos (Corte Suprema de Colombia, JEP, Ministerio Público Fiscal y Ministerio de Seguridad de Argentina, Provincia de Buenos Aires, CNDH, FGR y SSPC de México, STJ de Brasil, CIDH y ONU). Faltan Kremers y Froon, Neruda, Dalmasso, Matute Johns, hermanos Restrepo y la fuente judicial de Gaitán. Ninguna página se ha abierto completa, capturado ni acreditado todavía."
+      "nota": "Plan de material real (05_Evidencias/00_plan_de_material_real.md) y fuentes oficiales ubicadas (00_fuentes_oficiales_ubicadas.md, 28 de diciembre de 2026): enlaces oficiales con titular y fecha en 15 de los 17 casos (Corte Suprema de Colombia, JEP, Ministerio Público Fiscal, Ministerio de Seguridad y Poder Judicial de Córdoba en Argentina, Provincia de Buenos Aires, CNDH, FGR y SSPC de México, Poder Judicial y Congreso de Chile, STJ de Brasil, Fiscalía de Ecuador, CIDH y ONU). Gaitán tiene Radio Nacional y el libro del proceso; Kremers y Froon siguen sin fuente oficial. Ninguna página se ha abierto completa, capturado ni acreditado todavía: es la tarea que sigue."
     },
     "4": {
       "estado": "pendiente",
@@ -139,6 +139,10 @@
     {
       "fecha": "2026-12-28",
       "texto": "Paso 3: 38 enlaces oficiales ubicados para 11 casos. Dos datos por revisar al abrir los documentos: la recomendación de la CNDH habla de desaparición forzada de 40 estudiantes y de 92 víctimas, y la revocación del sobreseimiento en el caso María Cash todavía no aparece en fuente oficial."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "Paso 3: fuentes oficiales ubicadas en 15 de los 17 casos (56 enlaces). Hallazgos para el guion: en el caso Dalmasso el Ministerio Público de Córdoba informa la destitución de tres fiscales por mal desempeño; el acuerdo de la CIDH en el caso Restrepo obliga al Estado a buscar los cuerpos; Matute Johns entra por quién fue, porque sus restos aparecieron en 2004."
     }
   ]
 }
