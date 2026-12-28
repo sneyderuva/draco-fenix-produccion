@@ -33,10 +33,10 @@
       "nota": "Lista aprobada por el creador el 27 de diciembre de 2026 (10:50 p. m.): 17 casos en un solo video de 15 minutos, cerca de 50 segundos por caso. Entran Nisman, Colmenares, Debanhi Escobar, Kremers y Froon, Ayotzinapa, Neruda, Colosio, Gómez Hurtado, monseñor Romero, Marita Verón, Jorge Julio López, María Cash, Nora Dalmasso, Matute Johns, Amarildo, los hermanos Restrepo y Gaitán. Marita Verón, Amarildo y los hermanos Restrepo se cuentan solo por la pregunta que sigue abierta. Salen Frei Montalva (caso cerrado en Chile) y, a la reserva, Digna Ochoa, Narcisazo, Posadas Ocampo, las manos de Perón, PC Farias, Celso Daniel y Camilo Cienfuegos. Estado revisado en los 17 (video14_estado_casos.md, en 01_Investigacion): Gaitán entra por la pregunta de quién lo ordenó (el señalado como autor material fue linchado ese día y nunca se estableció un autor intelectual) y Neruda, como causa reabierta en febrero de 2024 y sin fallo conocido. Falta abrir la fuente oficial de cada caso; después, evidencias (paso 3) y verificación (paso 4) antes del guion."
     },
     "3": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": ""
+      "nota": "Plan de material real hecho el 27 de diciembre de 2026 (05_Evidencias/00_plan_de_material_real.md): los 17 casos con el documento oficial que prueba su estado y la imagen real que se busca (video antes que foto). Falta abrir, capturar y acreditar cada fuente; ninguna se ha descargado todavía."
     },
     "4": {
       "estado": "pendiente",
@@ -131,6 +131,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Revisados Neruda (causa reabierta por la Corte de Apelaciones de Santiago en febrero de 2024; no se encontró sentencia posterior) y Gaitán (sin autor intelectual establecido; la familia pide que se declare de lesa humanidad). Los 17 casos de la lista ya tienen su estado revisado con prensa; falta la fuente oficial de cada uno."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Paso 3 iniciado: plan de material real de los 17 casos en 05_Evidencias. Documento oficial identificado en 13 casos (por abrir) y por buscar en 4 (Debanhi Escobar, Kremers y Froon, Marita Verón y Dalmasso)."
     }
   ]
 }
