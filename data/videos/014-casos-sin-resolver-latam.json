@@ -5,7 +5,7 @@
   "titulo_trabajo": "Los 25 casos sin resolver más famosos de Latinoamérica",
   "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
   "angulo": "Veinticinco casos de Latinoamérica que siguen sin resolver, contados desde la investigación: qué se sabe, qué se probó y qué sigue abierto en cada uno. La lista se arma en la investigación, con casos que el público ya reconoce al comienzo y los menos conocidos al final.",
-  "duracion_objetivo_min": 28,
+  "duracion_objetivo_min": 20,
   "formato": "Lista larga: 25 casos en 25 a 30 minutos, alrededor de un minuto por caso, con capítulos con el nombre de cada caso y miniatura tipo catálogo con 8 a 10 casos reconocibles, en el mismo orden del video (fórmula del video de los 30 misterios de El Testigo, que tuvo 91 veces sus vistas habituales). El gancho mantiene la estructura obligatoria del canal: cualquier cambio, como arrancar sin introducción, lo decide el creador. Material real primero; archivo solo donde no exista.",
   "demanda": "Pendiente de medir (los créditos de vidIQ se renuevan el 26 de diciembre de 2026).",
   "fecha_publicacion_plan": "2027-01-14",
@@ -111,6 +111,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Decisión del creador (27 de diciembre de 2026, 10:43 p. m.): Frei Montalva sale de la lista, porque la Corte Suprema de Chile cerró el caso en 2023 y descartó el homicidio; entra una reserva, por revisar (Tatiana Hernández, Ana María Castro o Fernando Villavicencio). Siguen abiertas dos decisiones: si Marita Verón, Amarildo y los hermanos Restrepo se cuentan por la pregunta que sigue abierta, y la duración (12 a 15 minutos o los 28 de la ficha)."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Decisiones del creador (27 de diciembre de 2026, 10:45 p. m.): el video dura 20 minutos (la ficha decía 28), y Marita Verón, Amarildo y los hermanos Restrepo se quedan, contados solo por la pregunta que sigue abierta (hay condenas, pero no se sabe dónde están). Con Frei Montalva por fuera, queda por escoger la reserva que entra y terminar el paso 2."
     }
   ]
 }
