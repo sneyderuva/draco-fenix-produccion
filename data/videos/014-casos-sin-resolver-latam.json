@@ -36,7 +36,7 @@
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Plan de material real (05_Evidencias/00_plan_de_material_real.md) y fuentes oficiales ubicadas (00_fuentes_oficiales_ubicadas.md): enlaces oficiales con titular y fecha en 15 de los 17 casos; Gaitán tiene Radio Nacional y el libro del proceso, y Kremers y Froon siguen sin fuente oficial. Primera ronda de capturas (28 de diciembre de 2026): 15 páginas oficiales de 13 casos abiertas completas y capturadas a 3840 × 2160 con la frase resaltada (05_Evidencias/paginas), cada una con su renglón en 00_creditos_material_real.tsv: Nisman, Colmenares, Debanhi, Neruda, Colosio, Gómez Hurtado, Marita Verón (2), López, María Cash, Dalmasso (2), Matute Johns y Amarildo (2). Los informes de la CIDH de Romero y de los hermanos Restrepo no cargaron (verificación contra robots, que no se evade): se intentan en el Chrome del PC o con otra fuente oficial. Lo que falta está en 00_pendientes_paginas_oficiales.txt; después siguen las fotos y los videos reales de cada caso (el video antes que la foto)."
+      "nota": "Material real en 05_Evidencias del PC, con 45 renglones de créditos o más (28 de diciembre de 2026): 18 capturas de páginas oficiales con la frase resaltada, de 15 casos (ya entraron los informes de la CIDH de Romero y de los hermanos Restrepo, guardados desde el PC porque el sitio pide verificación desde la nube); 8 videos de canales oficiales, de 5 casos (Corte Suprema en Colmenares, Poder Judicial de Chile en Matute Johns, STJ en Amarildo, Fiscalía de Ecuador en los hermanos Restrepo y Señal Memoria en Gaitán, con audio real); y 26 fotos con licencia libre o en dominio público de Wikimedia Commons, de 10 casos (faltan 10 por bajar de Dalmasso, Matute, Amarildo, Restrepo y Gaitán: Wikimedia pide esperar entre tandas). Los enlaces de los videos oficiales largos o que no bajaron y los de medios están en 00_enlaces_para_descargar.md. Sin imagen propia todavía: María Cash, Nora Dalmasso (solo la ciudad) y Colmenares (lugar); sin video oficial: nueve casos. Sin fuente oficial: Kremers y Froon, y la revocatoria del sobreseimiento en María Cash. Lo que falta está en 00_pendientes_paginas_oficiales.txt."
     },
     "4": {
       "estado": "pendiente",
@@ -147,6 +147,10 @@
     {
       "fecha": "2026-12-28",
       "texto": "Video 14: primera ronda de capturas de páginas oficiales (15 páginas de 13 casos, con la frase resaltada y sus créditos) copiada a 05_Evidencias del PC con md5 igual. Pendientes: los dos informes de la CIDH (verificación contra robots) y las fuentes oficiales que faltan."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "Video 14, segunda ronda de material real: informes de la CIDH capturados, 8 videos oficiales y 26 fotos con licencia libre en 05_Evidencias, con créditos. Dato verificado: Matute Johns tenía 23 años (certificado de defunción que muestra el Poder Judicial de Chile)."
     }
   ]
 }
