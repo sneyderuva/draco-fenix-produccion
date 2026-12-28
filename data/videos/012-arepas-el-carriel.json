@@ -114,7 +114,7 @@
       "estado": "hecho",
       "plan": "2027-01-02",
       "real": "2026-12-27",
-      "nota": "Título publicado: «Arepas El Carriel: la traición detrás del crimen (y las 300 horas de cámaras)» (92 en vidIQ). Miniatura A «TRABAJABA AHÍ» (92), puesta en el video programado. Las variantes B «36 AÑOS» (81) y C «300 HORAS» (84) no llegan al mínimo de 90 y quedan fuera de la prueba A/B hasta mejorarlas: se califican de nuevo cuando vidIQ entregue los créditos diarios (desde las 7:00 p. m.), junto con dos títulos con paréntesis, y la prueba A/B se configura el día del estreno (tarea programada del 7 de enero, 6:10 p. m.)."
+      "nota": "Título publicado: «Arepas El Carriel: la traición detrás del crimen (y las 300 horas de cámaras)» (92 en vidIQ). Prueba A/B de miniaturas configurada en YouTube Studio el 27 de diciembre de 2026 (7:20 p. m.), con el video programado: A «TRABAJABA AHÍ» (92) y C2 «300 HORAS» con flecha (90); empieza cuando el video se publique, el 7 de enero. La B «36 AÑOS» mejorada sacó 81 y quedó fuera, igual que dos títulos más con paréntesis (81 y 87): la prueba es solo de miniaturas. Archivos en 08_Miniatura."
     },
     "7": {
       "estado": "hecho",
@@ -199,6 +199,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Video 12 cerrado en el tablero: video largo, tres reels propios, carrusel y dos historias programados en todas las redes (7, 8 y 9 de enero de 2027). Solo sigue abierto el paso 13."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Video 12: prueba A/B de miniaturas (A 92 y C2 90) configurada en YouTube Studio; pistas de audio (voz, música y efectos, 11:04,9 cada una) copiadas a 06_Edicion_Filmora/sonido con md5 igual. Falta el proyecto de Filmora."
     }
   ]
 }
