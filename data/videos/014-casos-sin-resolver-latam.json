@@ -36,7 +36,7 @@
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Plan de material real hecho el 27 de diciembre de 2026 (05_Evidencias/00_plan_de_material_real.md): los 17 casos con el documento oficial que prueba su estado y la imagen real que se busca (video antes que foto). Falta abrir, capturar y acreditar cada fuente; ninguna se ha descargado todavía."
+      "nota": "Plan de material real (05_Evidencias/00_plan_de_material_real.md) y fuentes oficiales ubicadas el 28 de diciembre de 2026 (00_fuentes_oficiales_ubicadas.md): enlaces oficiales con titular y fecha en 11 de los 17 casos (Corte Suprema de Colombia, JEP, Ministerio Público Fiscal y Ministerio de Seguridad de Argentina, Provincia de Buenos Aires, CNDH, FGR y SSPC de México, STJ de Brasil, CIDH y ONU). Faltan Kremers y Froon, Neruda, Dalmasso, Matute Johns, hermanos Restrepo y la fuente judicial de Gaitán. Ninguna página se ha abierto completa, capturado ni acreditado todavía."
     },
     "4": {
       "estado": "pendiente",
@@ -135,6 +135,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Paso 3 iniciado: plan de material real de los 17 casos en 05_Evidencias. Documento oficial identificado en 13 casos (por abrir) y por buscar en 4 (Debanhi Escobar, Kremers y Froon, Marita Verón y Dalmasso)."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "Paso 3: 34 enlaces oficiales ubicados para 11 casos. Dos datos por revisar al abrir los documentos: la recomendación de la CNDH habla de desaparición forzada de 40 estudiantes y de 92 víctimas, y la revocación del sobreseimiento en el caso María Cash todavía no aparece en fuente oficial."
     }
   ]
 }
