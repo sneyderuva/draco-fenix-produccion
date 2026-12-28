@@ -2,7 +2,7 @@
   "id": "014-casos-sin-resolver-latam",
   "numero": 14,
   "caso": "Los 25 casos sin resolver más famosos de Latinoamérica (lista larga)",
-  "titulo_trabajo": "Los 25 casos sin resolver más famosos de Latinoamérica",
+  "titulo_trabajo": "Los 17 casos sin resolver más famosos de Latinoamérica",
   "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
   "angulo": "Veinticinco casos de Latinoamérica que siguen sin resolver, contados desde la investigación: qué se sabe, qué se probó y qué sigue abierto en cada uno. La lista se arma en la investigación, con casos que el público ya reconoce al comienzo y los menos conocidos al final.",
   "duracion_objetivo_min": 15,
@@ -30,7 +30,7 @@
       "estado": "en_curso",
       "plan": "2026-12-27",
       "real": null,
-      "nota": "Estado revisado en 20 de los 25 casos (26 y 27 de diciembre de 2026; video14_estado_casos.md en 01_Investigacion). Siguen sin resolver: Nisman, Debanhi Escobar, Kremers y Froon, Ayotzinapa (informe del 28 de septiembre de 2026 y detención del exgobernador Aguirre), Romero, Jorge Julio López (20 años, sin procesados), María Cash (la Cámara Federal de Salta revocó el sobreseimiento del camionero), Digna Ochoa, Matute Johns, Narcisazo y Posadas Ocampo. Cambiaron: Colmenares (absolución en firme), Colosio (un tribunal liberó en julio de 2026 al señalado como segundo tirador), Gómez Hurtado (la JEP imputó a 27 exintegrantes de las Farc el 2 de noviembre de 2026) y Nora Dalmasso (prescripción). Con condenas pero sin cuerpo o sin paradero: Marita Verón, Amarildo y hermanos Restrepo. Frei Montalva: la Corte Suprema de Chile descartó el homicidio en 2023; se propone sacarlo. Faltan: Neruda (confirmar si hay sentencia), el estado de 2026 de Posadas y Narcisazo, cinco casos históricos (Gaitán, manos de Perón, PC Farias, Celso Daniel, Camilo Cienfuegos) y la fuente oficial abierta de cada caso. Decisiones del creador pendientes: Frei, los casos con condenas y la duración (12 a 15 minutos o 28)."
+      "nota": "Lista aprobada por el creador el 27 de diciembre de 2026 (10:50 p. m.): 17 casos en un solo video de 15 minutos, cerca de 50 segundos por caso. Entran Nisman, Colmenares, Debanhi Escobar, Kremers y Froon, Ayotzinapa, Neruda, Colosio, Gómez Hurtado, monseñor Romero, Marita Verón, Jorge Julio López, María Cash, Nora Dalmasso, Matute Johns, Amarildo, los hermanos Restrepo y Gaitán. Marita Verón, Amarildo y los hermanos Restrepo se cuentan solo por la pregunta que sigue abierta. Salen Frei Montalva (caso cerrado en Chile) y, a la reserva, Digna Ochoa, Narcisazo, Posadas Ocampo, las manos de Perón, PC Farias, Celso Daniel y Camilo Cienfuegos. Estado revisado en 16 de los 17 (video14_estado_casos.md, en 01_Investigacion). Falta: Gaitán, confirmar el estado de la causa de Neruda y abrir la fuente oficial de cada caso; después, evidencias (paso 3) y verificación (paso 4) antes del guion."
     },
     "3": {
       "estado": "pendiente",
@@ -123,6 +123,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Pedido del creador (27 de diciembre de 2026, 10:48 p. m.): reducir la lista a «un número más memorable, como 17 o 18». Propuesta de 17 casos, por aprobar, en video14_estado_casos.md: Nisman, Colmenares, Debanhi Escobar, Kremers y Froon, Ayotzinapa, Neruda, Colosio, Gómez Hurtado, Romero, Marita Verón, Jorge Julio López, María Cash, Dalmasso, Matute Johns, Amarildo, hermanos Restrepo y Gaitán. Salen Digna Ochoa, Narcisazo, Posadas Ocampo, las manos de Perón, PC Farias, Celso Daniel y Camilo Cienfuegos (reserva)."
+    },
+    {
+      "fecha": "2026-12-27",
+      "texto": "Lista de 17 casos aprobada por el creador (27 de diciembre de 2026, 10:50 p. m.). Título de trabajo: «Los 17 casos sin resolver más famosos de Latinoamérica». Carpeta del video en el PC completada con la plantilla."
     }
   ]
 }
