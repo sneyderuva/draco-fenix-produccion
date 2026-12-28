@@ -36,7 +36,7 @@
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Plan de material real (05_Evidencias/00_plan_de_material_real.md) y fuentes oficiales ubicadas (00_fuentes_oficiales_ubicadas.md, 28 de diciembre de 2026): enlaces oficiales con titular y fecha en 15 de los 17 casos (Corte Suprema de Colombia, JEP, Ministerio Público Fiscal, Ministerio de Seguridad y Poder Judicial de Córdoba en Argentina, Provincia de Buenos Aires, CNDH, FGR y SSPC de México, Poder Judicial y Congreso de Chile, STJ de Brasil, Fiscalía de Ecuador, CIDH y ONU). Gaitán tiene Radio Nacional y el libro del proceso; Kremers y Froon siguen sin fuente oficial. Ninguna página se ha abierto completa, capturado ni acreditado todavía: es la tarea que sigue."
+      "nota": "Plan de material real (05_Evidencias/00_plan_de_material_real.md) y fuentes oficiales ubicadas (00_fuentes_oficiales_ubicadas.md): enlaces oficiales con titular y fecha en 15 de los 17 casos; Gaitán tiene Radio Nacional y el libro del proceso, y Kremers y Froon siguen sin fuente oficial. Primera ronda de capturas (28 de diciembre de 2026): 15 páginas oficiales de 13 casos abiertas completas y capturadas a 3840 × 2160 con la frase resaltada (05_Evidencias/paginas), cada una con su renglón en 00_creditos_material_real.tsv: Nisman, Colmenares, Debanhi, Neruda, Colosio, Gómez Hurtado, Marita Verón (2), López, María Cash, Dalmasso (2), Matute Johns y Amarildo (2). Los informes de la CIDH de Romero y de los hermanos Restrepo no cargaron (verificación contra robots, que no se evade): se intentan en el Chrome del PC o con otra fuente oficial. Lo que falta está en 00_pendientes_paginas_oficiales.txt; después siguen las fotos y los videos reales de cada caso (el video antes que la foto)."
     },
     "4": {
       "estado": "pendiente",
@@ -143,6 +143,10 @@
     {
       "fecha": "2026-12-28",
       "texto": "Paso 3: fuentes oficiales ubicadas en 15 de los 17 casos (56 enlaces). Hallazgos para el guion: en el caso Dalmasso el Ministerio Público de Córdoba informa la destitución de tres fiscales por mal desempeño; el acuerdo de la CIDH en el caso Restrepo obliga al Estado a buscar los cuerpos; Matute Johns entra por quién fue, porque sus restos aparecieron en 2004."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "Video 14: primera ronda de capturas de páginas oficiales (15 páginas de 13 casos, con la frase resaltada y sus créditos) copiada a 05_Evidencias del PC con md5 igual. Pendientes: los dos informes de la CIDH (verificación contra robots) y las fuentes oficiales que faltan."
     }
   ]
 }
