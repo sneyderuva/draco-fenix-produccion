@@ -39,16 +39,16 @@
       "nota": "Material real en 05_Evidencias del PC, con 75 renglones de créditos (28 de diciembre de 2026, tercera ronda): 18 capturas de páginas oficiales con la frase resaltada, de 14 casos; 21 videos reales de 13 casos (16 de canales oficiales o de archivos públicos: Corte Suprema, Poder Judicial de Chile, STJ, CNDH, Casa Rosada, Vatican News, Señal Memoria, Archivo Prisma y Biblioteca Cervantes; 5 con filtro de prensa: Todo Noticias, DiFilm, Canal Encuentro, TV Brasil y una emisión de Ecuavisa); y 36 fotos con licencia libre o en dominio público, de 15 casos. Sin video todavía: Colosio, Debanhi Escobar, Kremers y Froon y María Cash (YouTube pidió verificación en el PC después de 23 videos; sus enlaces están en 00_enlaces_para_descargar.md para que el creador los baje a _por_clasificar). María Cash no tiene foto ni video. Sin fuente oficial: Kremers y Froon, y la revocatoria del sobreseimiento en María Cash. Lo que falta está en 00_pendientes_paginas_oficiales.txt."
     },
     "4": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2027-01-03",
       "real": null,
-      "nota": ""
+      "nota": "Tabla de verificación hecha el 28 de diciembre de 2026 en la noche (video14_verificacion_de_hechos.md): los 17 casos, cada dato con su fuente abierta ese día o ya capturada en 05_Evidencias. Correcciones que salieron: la imputación de la JEP en el caso Gómez Hurtado es del 4 de agosto de 2026 (no del 2 de noviembre), Jorge Julio López tenía 76 años, los fiscales del caso Dalmasso fueron destituidos el 6 de mayo de 2026 y Matute Johns tenía 23 años. Quedó por fuera del guion lo que no tuvo fuente abierta. Falta copiar la tabla a 01_Investigacion del PC (esa noche el PC no estaba conectado) y, antes del estreno, revisar la sentencia del caso Neruda y la decisión del Tribunal Superior de Córdoba en el caso Dalmasso."
     },
     "5": {
-      "estado": "pendiente",
+      "estado": "espera",
       "plan": "2027-01-06",
       "real": null,
-      "nota": ""
+      "nota": "Guion v1 enviado al creador el 28 de diciembre de 2026 en la noche, para aprobación: 17 casos en el orden de la lista aprobada, cierra Gaitán; 11.355 caracteres de voz (unas 1.970 palabras, cerca de 14 minutos). Quien no tiene condena va por su papel en el expediente, sin nombre. Tres espacios de audio real por ubicar en videos ya descargados. La voz se graba apenas lo apruebe: los créditos del plan Creator vencen el 30 de diciembre hacia las 7:35 a. m. Falta copiarlo a 02_Guion del PC."
     },
     "6": {
       "estado": "en_curso",
@@ -159,6 +159,10 @@
     {
       "fecha": "2026-12-28",
       "texto": "Video 14: bajaron las dos fotos de Gaitán que faltaban (las placas del lugar donde cayó, en Bogotá). Quedan 36 fotos con licencia libre, todas con crédito y md5 comprobado en el PC."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "Video 14: verificación de los 17 casos y guion v1 enviado al creador para aprobación (pedido del creador: «avanza más rápido para alcanzar a usar los créditos»)."
     }
   ]
 }
