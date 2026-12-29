@@ -54,13 +54,13 @@
       "estado": "en_curso",
       "plan": "2027-01-07",
       "real": null,
-      "nota": "Títulos de la prueba A/B aprobados por el creador el 4 de diciembre de 2026: «Los 25 casos sin resolver más famosos de Latinoamérica», «25 casos sin resolver que nadie ha podido explicar en Latinoamérica» y «25 casos sin resolver de Latinoamérica: qué se sabe de cada uno». Quedan sujetos a lo que confirme la investigación y a la calificación de vidIQ (créditos renovados el 26 de diciembre). Faltan las miniaturas."
+      "nota": "Títulos calificados en vidIQ el 29 de diciembre de 2026 (mínimo 90): «Los 17 casos sin resolver más famosos de Latinoamérica» sacó 92 y queda en la prueba A/B; «17 casos sin resolver de Latinoamérica: qué se sabe de cada uno», 87; «17 casos sin resolver que nadie ha podido explicar en Latinoamérica», 85; y «Nisman, Colmenares, Ayotzinapa: 17 casos sin resolver de Latinoamérica», 84. Faltan dos títulos con 90 o más y las miniaturas. En 09_Publicacion del PC."
     },
     "7": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2027-01-09",
       "real": null,
-      "nota": ""
+      "nota": "Lista de cobertura v1 con el guion aprobado (29 de diciembre de 2026): 223 frases, 864 s. Con material real, el 59 % de los segundos y el 62 % de las frases: video 197 s, fotos 202 s, páginas 111 s, gráficos 124 s (14 %) y 50 huecos (231 s). Bloques más flojos: María Cash (15 %), Kremers y Froon (19 %), Colmenares (40 %) y Colosio (42 %). Los huecos se buscan de nuevo antes de montar: 00_huecos_por_buscar_v14.md en 05_Evidencias. Música por bloques y efectos, listos en 00_Plantilla_canal."
     },
     "8": {
       "estado": "hecho",
@@ -72,7 +72,7 @@
       "estado": "hecho",
       "plan": "2027-01-11",
       "real": "2026-12-29",
-      "nota": "Voz limpia (14:24) con tres audios reales en su pausa: Corte Suprema (comunicado del 16 de abril de 2026) en la entrada, Jorge Julio López (juicio de 2006) y Gaitán (1946). En 03_Voz/limpia y 03_Voz/audio_real del PC, con 23 md5 de audio iguales. Por confirmar con el creador: las tres frases y, de oído, «restos óseos» (3:35 de la previa) y «es tan sagrado» en la de Gaitán."
+      "nota": "Voz limpia (14:24) con tres audios reales en su pausa: Corte Suprema (16 de abril de 2026) en la entrada, Jorge Julio López (juicio de 2006) y Gaitán (1946). El creador aprobó las tres frases y las dos confirmaciones de oído el 29 de diciembre de 2026, 2:36 p. m., después de oír la previa. En 03_Voz/limpia y 03_Voz/audio_real del PC."
     },
     "10": {
       "estado": "pendiente",
@@ -179,6 +179,10 @@
     {
       "fecha": "2026-12-29",
       "texto": "29 de diciembre: limpieza de audio hecha. Tres frases de audio real ubicadas, confirmadas con dos transcriptores y puestas en la voz; créditos de 05_Evidencias con el segundo exacto de cada una."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "29 de diciembre: el creador aprobó el audio real; lista de cobertura v1 (59 % de los segundos con material real, 50 huecos) y títulos calificados (uno con 92)."
     }
   ]
 }
