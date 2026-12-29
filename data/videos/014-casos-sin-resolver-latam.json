@@ -39,16 +39,16 @@
       "nota": "Material real en 05_Evidencias del PC, con 75 renglones de créditos (28 de diciembre de 2026, tercera ronda): 18 capturas de páginas oficiales con la frase resaltada, de 14 casos; 21 videos reales de 13 casos (16 de canales oficiales o de archivos públicos: Corte Suprema, Poder Judicial de Chile, STJ, CNDH, Casa Rosada, Vatican News, Señal Memoria, Archivo Prisma y Biblioteca Cervantes; 5 con filtro de prensa: Todo Noticias, DiFilm, Canal Encuentro, TV Brasil y una emisión de Ecuavisa); y 36 fotos con licencia libre o en dominio público, de 15 casos. Sin video todavía: Colosio, Debanhi Escobar, Kremers y Froon y María Cash (YouTube pidió verificación en el PC después de 23 videos; sus enlaces están en 00_enlaces_para_descargar.md para que el creador los baje a _por_clasificar). María Cash no tiene foto ni video. Sin fuente oficial: Kremers y Froon, y la revocatoria del sobreseimiento en María Cash. Lo que falta está en 00_pendientes_paginas_oficiales.txt."
     },
     "4": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2027-01-03",
-      "real": null,
-      "nota": "Tabla de verificación hecha el 28 de diciembre de 2026 en la noche (video14_verificacion_de_hechos.md): los 17 casos, cada dato con su fuente abierta ese día o ya capturada en 05_Evidencias. Correcciones que salieron: la imputación de la JEP en el caso Gómez Hurtado es del 4 de agosto de 2026 (no del 2 de noviembre), Jorge Julio López tenía 76 años, los fiscales del caso Dalmasso fueron destituidos el 6 de mayo de 2026 y Matute Johns tenía 23 años. Quedó por fuera del guion lo que no tuvo fuente abierta. Falta copiar la tabla a 01_Investigacion del PC (esa noche el PC no estaba conectado) y, antes del estreno, revisar la sentencia del caso Neruda y la decisión del Tribunal Superior de Córdoba en el caso Dalmasso."
+      "real": "2026-12-29",
+      "nota": "Tabla de verificación del 28 de diciembre de 2026 (video14_verificacion_de_hechos.md, en 01_Investigacion del PC desde el 29): los 17 casos, cada dato con su fuente abierta ese día o ya capturada en 05_Evidencias. Correcciones que salieron: la imputación de la JEP en el caso Gómez Hurtado es del 4 de agosto de 2026, Jorge Julio López tenía 76 años, los fiscales del caso Dalmasso fueron destituidos el 6 de mayo de 2026 y Matute Johns tenía 23 años. Antes del estreno se revisan de nuevo la sentencia del caso Neruda y la decisión del Tribunal Superior de Córdoba en el caso Dalmasso."
     },
     "5": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2027-01-06",
-      "real": null,
-      "nota": "Guion v1 aprobado por el creador el 29 de diciembre de 2026, 6:13 a. m.: 17 casos en el orden de la lista aprobada, cierra Gaitán; cerca de 14 minutos. Quien no tiene condena va por su papel en el expediente, sin nombre. Tres espacios de audio real por ubicar en videos ya descargados. Falta copiarlo a 02_Guion del PC (no estaba conectado) y correr la revisión de carpetas para cerrarlo."
+      "real": "2026-12-29",
+      "nota": "Guion aprobado por el creador el 29 de diciembre de 2026, 6:13 a. m.: 17 casos en el orden de la lista aprobada, cierra Gaitán; cerca de 14 minutos. Quien no tiene condena va por su papel en el expediente, sin nombre. En 02_Guion del PC: el guion aprobado y el guion de voz para grabar (las cifras en letras y las etiquetas de la voz)."
     },
     "6": {
       "estado": "en_curso",
@@ -63,10 +63,10 @@
       "nota": ""
     },
     "8": {
-      "estado": "en_curso",
+      "estado": "hecho",
       "plan": "2027-01-10",
-      "real": null,
-      "nota": "Voz grabada y revisada el 29 de diciembre de 2026 con los créditos del plan Creator: 19 secciones (gancho, 17 casos y cierre), una toma por sección, Eleven v4 y la voz «David»; 14:02 de voz, 12.857 caracteres y 6.428 créditos, más 295 de parches. Revisión palabra por palabra con dos transcriptores: tres frases se corrigieron con parche empalmado en las pausas («Meses después…» en Neruda, «…por una sola razón» en Marita Verón y «…Y es nuestro» en Gaitán). Por confirmar de oído: «restos óseos» (minuto 3:31 de la previa), que los transcriptores oyen distinto también en las dos tomas del parche. La previa se le envió al creador. Falta copiar la voz a 03_Voz del PC (no estaba conectado) y, después, ubicar los tres audios reales y hacer la limpieza."
+      "real": "2026-12-29",
+      "nota": "Voz grabada y revisada el 29 de diciembre de 2026 con los créditos del plan Creator: 19 secciones (gancho, 17 casos y cierre), una toma por sección, Eleven v4 y la voz «David»; 14:02 de voz, 12.857 caracteres y 6.428 créditos, más 295 de parches. Revisión palabra por palabra con dos transcriptores: tres frases se corrigieron con parche empalmado en las pausas. Por confirmar de oído por el creador: «restos óseos» (minuto 3:31 de la previa). En 03_Voz del PC desde ese día (md5 verificado); los originales y los parches, en 99_Archivo_de_trabajo/voz_partes."
     },
     "9": {
       "estado": "pendiente",
@@ -171,6 +171,10 @@
     {
       "fecha": "2026-12-29",
       "texto": "Video 14: voz grabada y revisada (14:02) y voz de cuatro reels propios, con los créditos del plan Creator antes de su corte."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "Video 14: el PC volvió a conectarse y la verificación, el guion aprobado, la voz y la voz de los reels quedaron en sus carpetas (119 archivos con md5 igual); la biblioteca de efectos, en 00_Plantilla_canal/efectos_y_ambientes."
     }
   ]
 }
