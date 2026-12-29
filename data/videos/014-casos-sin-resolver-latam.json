@@ -66,7 +66,7 @@
       "estado": "en_curso",
       "plan": "2027-01-10",
       "real": null,
-      "nota": "Voz en grabación el 29 de diciembre de 2026 con los créditos del plan Creator (vence el 30 hacia las 7:35 a. m.): 19 secciones (gancho, 17 casos y cierre), una toma por sección, Eleven v4 y la voz «David», 12.857 caracteres (6.428 créditos). Sigue la revisión palabra por palabra con dos transcriptores."
+      "nota": "Voz grabada y revisada el 29 de diciembre de 2026 con los créditos del plan Creator: 19 secciones (gancho, 17 casos y cierre), una toma por sección, Eleven v4 y la voz «David»; 14:02 de voz, 12.857 caracteres y 6.428 créditos, más 295 de parches. Revisión palabra por palabra con dos transcriptores: tres frases se corrigieron con parche empalmado en las pausas («Meses después…» en Neruda, «…por una sola razón» en Marita Verón y «…Y es nuestro» en Gaitán). Por confirmar de oído: «restos óseos» (minuto 3:31 de la previa), que los transcriptores oyen distinto también en las dos tomas del parche. La previa se le envió al creador. Falta copiar la voz a 03_Voz del PC (no estaba conectado) y, después, ubicar los tres audios reales y hacer la limpieza."
     },
     "9": {
       "estado": "pendiente",
@@ -87,10 +87,10 @@
       "nota": ""
     },
     "12": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2027-01-14",
       "real": null,
-      "nota": ""
+      "nota": "Voz de cuatro reels propios grabada el 29 de diciembre de 2026 con los créditos del plan Creator (Colmenares, Neruda, Gaitán y Dalmasso; de 48 a 61 segundos, una toma por reel, 1.674 créditos), solo con hechos del guion aprobado. Cada una deja dos pausas para las frases de invitación ya grabadas. Falta el montaje, que va después del video largo, y la aprobación del creador antes de programar."
     },
     "13": {
       "estado": "pendiente",
@@ -167,6 +167,10 @@
     {
       "fecha": "2026-12-29",
       "texto": "Video 14: guion v1 aprobado por el creador (29 de diciembre, 6:13 a. m.) y voz en grabación con los créditos del plan Creator antes de su corte."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "Video 14: voz grabada y revisada (14:02) y voz de cuatro reels propios, con los créditos del plan Creator antes de su corte."
     }
   ]
 }
