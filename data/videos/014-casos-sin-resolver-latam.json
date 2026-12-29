@@ -69,10 +69,10 @@
       "nota": "Voz grabada y revisada el 29 de diciembre de 2026 con los créditos del plan Creator: 19 secciones (gancho, 17 casos y cierre), una toma por sección, Eleven v4 y la voz «David»; 14:02 de voz, 12.857 caracteres y 6.428 créditos, más 295 de parches. Revisión palabra por palabra con dos transcriptores: tres frases se corrigieron con parche empalmado en las pausas. Por confirmar de oído por el creador: «restos óseos» (minuto 3:31 de la previa). En 03_Voz del PC desde ese día (md5 verificado); los originales y los parches, en 99_Archivo_de_trabajo/voz_partes."
     },
     "9": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2027-01-11",
-      "real": null,
-      "nota": ""
+      "real": "2026-12-29",
+      "nota": "Voz limpia (14:24) con tres audios reales en su pausa: Corte Suprema (comunicado del 16 de abril de 2026) en la entrada, Jorge Julio López (juicio de 2006) y Gaitán (1946). En 03_Voz/limpia y 03_Voz/audio_real del PC, con 23 md5 de audio iguales. Por confirmar con el creador: las tres frases y, de oído, «restos óseos» (3:35 de la previa) y «es tan sagrado» en la de Gaitán."
     },
     "10": {
       "estado": "pendiente",
@@ -175,6 +175,10 @@
     {
       "fecha": "2026-12-29",
       "texto": "Video 14: el PC volvió a conectarse y la verificación, el guion aprobado, la voz y la voz de los reels quedaron en sus carpetas (119 archivos con md5 igual); la biblioteca de efectos, en 00_Plantilla_canal/efectos_y_ambientes."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "29 de diciembre: limpieza de audio hecha. Tres frases de audio real ubicadas, confirmadas con dos transcriptores y puestas en la voz; créditos de 05_Evidencias con el segundo exacto de cada una."
     }
   ]
 }
