@@ -144,18 +144,18 @@
     "short_s01_anterior_privado": "https://youtube.com/shorts/Yq7s1o4u8b0"
   },
   "metricas": {
-    "vistas": 56,
-    "ctr_pct": 9.2,
-    "retencion_pct": 61,
-    "actualizado": "2026-12-26",
-    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
-    "impresiones": 261,
-    "duracion_media": "8:42",
-    "horas_reproduccion": 5.5,
-    "suscriptores_ganados": 0,
+    "vistas": 85,
+    "ctr_pct": 10.2,
+    "retencion_pct": 68,
+    "actualizado": "2026-12-29",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (lectura del 29 de diciembre, 2:50 p. m.; datos al 28 de diciembre)",
+    "impresiones": 394,
+    "duracion_media": "9:43",
+    "horas_reproduccion": 8.8,
+    "suscriptores_ganados": 1,
     "comentarios": 1,
     "prueba_ab": "En ejecución, sin ganadora todavía.",
-    "restricciones": "Ninguna en la lista de contenido.",
+    "restricciones": "Ninguna en la lista de contenido (29 de diciembre).",
     "puntos_de_control": {
       "48h": {
         "fecha": "2026-12-23",
@@ -381,6 +381,10 @@
     {
       "fecha": "2026-12-26",
       "texto": "Análisis del canal: semana 1 registrada y paso 13 cerrado. El video suma 56 vistas (14 el 23 de diciembre): el comentario con el título en los cortes de TikTok e Instagram llevó público por búsqueda. «A un metro» va en 52.000 vistas en TikTok y 14.860 en Instagram."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "Análisis del canal: el video sigue creciendo después de la primera semana: de 56 a 85 vistas en tres días, 394 impresiones, CTR 10,2 %, duración media 9:43 (67,7 %, la mejor del canal), 8,8 horas y 1 suscriptor. En TikTok, «A un metro» va en 61.000 vistas y «¿Por qué ellos?» en 38.000; en Instagram, el reel del cementerio llegó a 16.558."
     }
   ],
   "contexto": "Sexto video: el creador aclaró el 1 de diciembre que no existe un video 10 y que este es el 6. Sale en la fecha del video 6, el jueves 17 de diciembre, doce días antes del aniversario (29 de diciembre). Decidido con el creador el 1 de diciembre: el cierre del video 5 anunciaba el atentado al DAS para ese día; esa frase se recortó en YouTube Studio el 1 de diciembre, con la confirmación del creador. Víctimas mayores de edad (22 y 19 años). Sin datos personales de la familia en este repositorio. Proceso en curso: capturados como presuntos responsables, caras difuminadas.",

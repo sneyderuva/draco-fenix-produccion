@@ -879,6 +879,207 @@
         "Rango exacto de la primera semana del video 6: se sumó de la tabla diaria (la duración media es aproximada).",
         "vidIQ: no se consultó."
       ]
+    },
+    {
+      "fecha": "2026-12-29",
+      "lectura": "29 de diciembre de 2026, 2:50 p. m. (Bogotá)",
+      "tipo": "Corrida programada de la tarea «Draco Fénix · Análisis del canal» (martes, 2:33 p. m.).",
+      "totales": {
+        "youtube": 2798,
+        "tiktok": 118400,
+        "instagram": 35023,
+        "facebook": 4100,
+        "total": 160321
+      },
+      "variacion": {
+        "desde": "2026-12-26",
+        "youtube": "+234 vistas (de 2.564 a 2.798)",
+        "tiktok": "+14.900 (de 103.500 a unas 118.400, suma de publicaciones públicas)",
+        "instagram": "+4.032 (de 30.991 a 35.023, 30 días)",
+        "facebook": "+700 (de 3.400 a unas 4.100, 30 días)",
+        "total": "de 140.455 a 160.321",
+        "suscriptores_youtube": "+2 (de 13 a 15)",
+        "horas_28_dias": "+6 (de 186,2 a 192,2)",
+        "horas_calificadas_socios": "+9 (de 152 a 161; datos del 22 al 24 de diciembre)",
+        "seguidores_tiktok": "+65 (de 297 a 362)",
+        "seguidores_instagram": "+12 (de 173 a 185)",
+        "seguidores_facebook": "+2 (de 3 a 5)"
+      },
+      "seguidores": {
+        "youtube": 15,
+        "tiktok": 362,
+        "instagram": 185,
+        "facebook": 5
+      },
+      "monetizacion_youtube": "15 de 500 suscriptores y 161 de 3.000 horas calificadas (datos al 24 de diciembre); 583 vistas de Shorts calificadas en 90 días.",
+      "redes": {
+        "tiktok": {
+          "vistas_7_dias": 144200,
+          "me_gusta_7_dias": 2400,
+          "comentarios_7_dias": 37,
+          "compartidos_7_dias": 171,
+          "vistas_perfil_7_dias": 674
+        },
+        "instagram": {
+          "vistas_30_dias": 35023,
+          "alcance_30_dias": 21700,
+          "interacciones_30_dias": 1100,
+          "seguidores_nuevos_30_dias": 186,
+          "no_seguidores_pct": 98.6,
+          "publico": "67,4 % hombres; grupos principales: 35 a 44 y 45 a 54 años"
+        },
+        "facebook": {
+          "vistas_30_dias": 4100,
+          "espectadores_30_dias": 3581,
+          "reproducciones_3s": 1400,
+          "tiempo_visto": "7 h 27 min"
+        }
+      },
+      "puntos_de_control": [
+        "Video 9 (Viuda Negra): «48h».",
+        "Video 7 (IA en el expediente): «semana_1»; paso 13 cerrado.",
+        "Video 2 (Top 7 de asesinos): «dia_28»."
+      ],
+      "videos": [
+        {
+          "id": "001",
+          "vistas": 318,
+          "impresiones": 8526,
+          "ctr_pct": 1.5,
+          "duracion_media": "11:32",
+          "visto_pct": 47,
+          "horas": 58.6
+        },
+        {
+          "id": "002",
+          "vistas": 626,
+          "impresiones": 4343,
+          "ctr_pct": 3.0,
+          "duracion_media": "10:54",
+          "visto_pct": 54,
+          "horas": 105.4
+        },
+        {
+          "id": "003",
+          "vistas": 54,
+          "impresiones": 779,
+          "ctr_pct": 3.9,
+          "duracion_media": "6:10",
+          "visto_pct": 33,
+          "horas": 4.9
+        },
+        {
+          "id": "004",
+          "vistas": 16,
+          "impresiones": 181,
+          "ctr_pct": 1.1,
+          "duracion_media": "6:11",
+          "visto_pct": 53,
+          "horas": 1.3
+        },
+        {
+          "id": "005",
+          "vistas": 20,
+          "impresiones": 76,
+          "ctr_pct": 13.2,
+          "duracion_media": "5:30",
+          "visto_pct": 38,
+          "horas": 1.4
+        },
+        {
+          "id": "006",
+          "vistas": 85,
+          "impresiones": 394,
+          "ctr_pct": 10.2,
+          "duracion_media": "9:43",
+          "visto_pct": 68,
+          "horas": 8.8
+        },
+        {
+          "id": "007",
+          "vistas": 69,
+          "impresiones": 686,
+          "ctr_pct": 2.3,
+          "duracion_media": "5:15",
+          "visto_pct": 35,
+          "horas": 2.1
+        },
+        {
+          "id": "008",
+          "vistas": 50,
+          "impresiones": 1444,
+          "ctr_pct": 2.5,
+          "duracion_media": "5:56",
+          "visto_pct": 45,
+          "horas": 4.1
+        },
+        {
+          "id": "009",
+          "vistas": 26,
+          "impresiones": 593,
+          "ctr_pct": 2.7,
+          "duracion_media": "6:55",
+          "visto_pct": 60,
+          "horas": 3.1
+        }
+      ],
+      "cortes": {
+        "tiktok": {
+          "A un metro / cementerio de Aguachica (21 dic)": 61000,
+          "¿Por qué ellos? (22 dic)": 38000,
+          "Esa voz es real (14 dic)": 6610,
+          "Nueve capturas (18 dic)": 2462,
+          "Florida y ChatGPT (23 dic)": 1249,
+          "Windsor (22 dic)": 1175,
+          "Falso servicio (26 dic)": 857,
+          "Bretón: parque (25 dic)": 487,
+          "Bretón: confesó (28 dic)": 408,
+          "Bretón: huesos (26 dic)": 378
+        },
+        "instagram": {
+          "Cementerio de Aguachica (21 dic)": 16558,
+          "Esa voz es real (14 dic)": 4071,
+          "Allanamientos (19 dic)": 2308,
+          "Condena (15 dic)": 1782,
+          "Bretón: confesó (28 dic)": 1728,
+          "¿Por qué ellos? (22 dic)": 1680
+        },
+        "youtube_shorts": {
+          "Escobar": 880,
+          "Bretón: confesó (28 dic)": 106,
+          "¿Por qué ellos?": 60,
+          "Cementerio de Aguachica": 35,
+          "¿A quién buscaba el sicario?": 35
+        }
+      },
+      "hallazgos": [
+        "La Viuda Negra (video 9, 11:30) arrancó con el mejor porcentaje visto a las 48 horas: 60,2 % (6:55), frente a 45,7 % de Bretón y 33 % del video de la IA. Recibió menos impresiones (593; Bretón llevaba 1.301) y 2,7 % de CTR; el 73 % llega por videos sugeridos, donde quien entra ve el 81 % del video.",
+        "El video de la familia Lora sigue creciendo solo: de 56 a 85 vistas en tres días, con 10,2 % de CTR, 67,7 % visto (9:43) y el primer suscriptor que deja un video desde el 21 de diciembre. Es el video de mejor calidad del canal y lo sostienen los cortes de TikTok (61.000 y 38.000 vistas).",
+        "Semana 1 del video 7 (IA, tres casos): 63 vistas, 663 impresiones, 2,1 % de CTR y cerca de 29 % visto. Tuvo cuatro veces más impresiones que la familia Lora y la mitad de retención: el formato de tres casos sin nombre conocido no convierte.",
+        "Día 28 del video 2: 623 vistas, 104,8 horas y 3 suscriptores. Aporta el 53 % de las horas del canal, pero el 86 % llegó entre el 4 y el 18 de diciembre; hoy suma una vista diaria. Ningún video posterior ha tomado su lugar en sugeridos.",
+        "Redes: TikTok sumó 144.200 vistas en 7 días y pasó de 297 a 362 seguidores; Instagram, 35.023 vistas en 30 días y 185 seguidores. De Bretón, el corte «Confesó doce años después» es el único que despega: 1.728 vistas en Instagram, 727 en Facebook, 408 en TikTok y 106 en YouTube en un día.",
+        "Curva de la Viuda Negra (muestra pequeña): cerca de la mitad del público se va en los primeros 35 segundos y el resto se queda hasta el minuto 8. La pérdida sigue en el arranque, no en el cuerpo.",
+        "Ritmo hacia la monetización: 161 de 3.000 horas calificadas y 15 de 500 suscriptores. Las horas calificadas crecen unas 3 al día (2,3 en la corrida anterior): a ese paso habría cerca de 275 el 31 de enero. Con dos suscriptores cada tres días, los 500 del nivel 1 quedan a más de un año; el salto depende de un video que YouTube sugiera como hizo con el video 2."
+      ],
+      "acciones": [
+        "Videos 14 y 13 (guion y montaje): los primeros 10 segundos muestran el caso con su nombre y su imagen real, como en la familia Lora (80 % a los 30 segundos); meta de 60 % a los 30 segundos frente al 40 a 45 % de la Viuda Negra.",
+        "Videos 16, 10 y 12 (programados): a las 48 horas de cada estreno se revisa el CTR en videos sugeridos (2,4 % en la Viuda Negra y 2,5 % en Bretón; meta, 4 %); si queda por debajo de 3 %, se le propone al creador una miniatura nueva para la prueba A/B con una sola imagen del caso y dos o tres palabras.",
+        "Cortes de los videos 9, 16 y 10 (del 29 de diciembre al 5 de enero): en cuanto uno pase de 5.000 vistas se propone ese mismo día el comentario con el título del video; los próximos reels propios se escogen de casos colombianos con impunidad o corrupción, que rinden de 2.400 a 61.000 vistas frente a 400 a 1.700 de los internacionales."
+      ],
+      "comentarios_por_aprobar": [],
+      "alertas": [
+        "La meta de anuncios antes del 1 de febrero no se alcanza al ritmo actual (161 de 4.000 horas y 15 de 1.000 suscriptores).",
+        "La prueba A/B del video 5 terminó el 27 de diciembre sin ganadora ni porcentajes a la vista, igual que la del video 4.",
+        "La prueba A/B del video 9 tiene el mismo título en las tres variantes: solo compara miniaturas.",
+        "Los videos 16, 10 y 12 siguen programados para el 31 de diciembre, el 3 y el 7 de enero, sin restricciones en la lista de contenido; sus 13 Shorts también están programados."
+      ],
+      "sin_leer": [
+        "TikTok: la suma de publicaciones públicas es aproximada (la lista se carga por tramos) y no se comprobó si «Esa voz es real» sigue con dos copias públicas.",
+        "Retención de cada reel y de cada TikTok, historias de Instagram y porcentaje por variante de las pruebas A/B.",
+        "Retención a los 30 segundos del video 9: estimada de la gráfica, con 26 vistas.",
+        "Primera semana del video 7: sumada de la tabla diaria (duración media aproximada).",
+        "vidIQ: no se consultó."
+      ]
     }
   ]
 }

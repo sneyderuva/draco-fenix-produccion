@@ -133,15 +133,15 @@
   "short_s02": "https://youtube.com/shorts/yvRGbUCO75o"
  },
  "metricas": {
-  "vistas": 317,
+  "vistas": 318,
   "ctr_pct": 1.5,
   "retencion_pct": 47,
-  "actualizado": "2026-12-26",
-  "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
-  "impresiones": 8516,
-  "duracion_media": "11:27",
+  "actualizado": "2026-12-29",
+  "fuente": "YouTube Studio, modo avanzado, desde que se publicó (lectura del 29 de diciembre, 2:50 p. m.; datos al 28 de diciembre)",
+  "impresiones": 8526,
+  "duracion_media": "11:32",
   "duracion_video": "24:20 (aprox., según el eje de YouTube Studio)",
-  "horas_reproduccion": 58.1,
+  "horas_reproduccion": 58.6,
   "suscriptores_ganados": 2,
   "me_gusta": 5,
   "comentarios": 0,
@@ -154,7 +154,7 @@
    "otras_pct": 3.5
   },
   "prueba_ab": "Terminada (6 al 19 de diciembre): ganó «Pasó el día despidiéndose…» con 52,4 % del tiempo de reproducción.",
-  "restricciones": "Ninguna visible en la lista de contenido.",
+  "restricciones": "Ninguna en la lista de contenido (29 de diciembre).",
   "shorts": {
    "short_s01": {
     "vistas": 23,

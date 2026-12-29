@@ -145,7 +145,55 @@
     "short_s03": "https://youtube.com/shorts/r_4j6kfqCbM",
     "short_s04": "https://youtube.com/shorts/jpdVC2ImzNc"
   },
-  "metricas": null,
+  "metricas": {
+    "vistas": 26,
+    "ctr_pct": 2.7,
+    "retencion_pct": 60,
+    "impresiones": 593,
+    "duracion_media": "6:55",
+    "horas_reproduccion": 3.1,
+    "suscriptores_ganados": 0,
+    "actualizado": "2026-12-29",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (lectura del 29 de diciembre, 2:50 p. m.; datos al 28 de diciembre)",
+    "restricciones": "Ninguna en la lista de contenido (29 de diciembre).",
+    "puntos_de_control": {
+      "48h": {
+        "fecha": "2026-12-29",
+        "lectura": "29 de diciembre de 2026, 2:50 p. m. (Bogotá)",
+        "nota": "Primera lectura después del estreno: 1 día y 21 horas.",
+        "vistas": 26,
+        "impresiones": 593,
+        "ctr_pct": 2.7,
+        "duracion_media": "6:55",
+        "visto_pct": 60.2,
+        "horas_reproduccion": 3.1,
+        "suscriptores_ganados": 0
+      }
+    },
+    "comentarios": 1,
+    "me_gusta": 0,
+    "usuarios_unicos": 18,
+    "duracion_video": "11:30",
+    "retencion_30s_pct": 45,
+    "retencion_nota": "Curva leída en la gráfica de YouTube Studio el 29 de diciembre (aproximada, con 26 vistas): empieza cerca de 90 %, baja a unos 40 % hacia el segundo 35, se sostiene ahí hasta cerca del minuto 8 y sigue en unos 30 % hasta el final. Quien pasa del primer medio minuto ve casi todo el video.",
+    "prueba_ab": "En ejecución (porcentaje de tiempo de reproducción). Las tres variantes llevan el mismo título: la prueba es solo de miniatura.",
+    "fuentes_trafico": {
+      "videos_sugeridos_pct": 73.1,
+      "directa_pct": 11.5,
+      "exploracion_pct": 7.7,
+      "canales_pct": 3.8,
+      "busqueda_youtube_pct": 3.8,
+      "nota": "En videos sugeridos, 549 impresiones con 2,4 % de CTR y 9:20 de duración media (81,2 %). En búsqueda, 28 impresiones y 3,6 %. El 88 % de las vistas es de Colombia. YouTube lo sugiere junto a videos de crimen real en español y también junto a noticias y fútbol."
+    },
+    "otras_redes": {
+      "instagram_carrusel": {
+        "vistas": 10,
+        "alcance": 6,
+        "publicado": "2026-12-27 6:30 p. m."
+      },
+      "nota": "Los cuatro cortes salen del 29 de diciembre al 2 de enero a las 7:00 p. m. (el del 2 de enero, a las 12:00 p. m. en TikTok); todavía sin cifras."
+    }
+  },
   "bitacora": [
     {
       "fecha": "2026-12-02",
@@ -214,6 +262,10 @@
     {
       "fecha": "2026-12-27",
       "texto": "Aprobado por el creador el 27 de diciembre de 2026, 10:18 p. m.: prueba A/B de miniaturas configurada en la v2 (Cet7CMlPFUw), «Solo miniatura», con A «La delató un seguro», B «3 muertes iguales» y C «¿Quién cobraba?»; YouTube Studio la muestra en ejecución, con unos 14 días estimados. Comentario del canal publicado y fijado en el video («Expediente 009 abierto…», con la pregunta sobre qué pesó más y el próximo expediente del jueves 31 de diciembre), desde la cuenta @Draco-fenix."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "Análisis del canal: punto «48h» registrado. 26 vistas, 593 impresiones, CTR 2,7 %, duración media 6:55 (60,2 %, el mejor porcentaje visto a las 48 horas del canal) y 3,1 horas; el 73 % llega por videos sugeridos. Sin restricciones; prueba A/B de miniatura en ejecución."
     }
   ],
   "contexto": "Noveno video, domingo 27 de diciembre de 2026. La investigación empieza a más tardar el 17 de diciembre. Caso con condena según la prensa (25 años por preacuerdo): se verifica con la Fiscalía y la sentencia. Víctimas adultas; las muertes se cuentan sin detalle gráfico (regla de anuncios). Sin datos personales de las víctimas en este repositorio.",

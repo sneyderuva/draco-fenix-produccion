@@ -383,18 +383,18 @@
     "short_s03": "https://youtube.com/shorts/GSfKp0p31GI"
   },
   "metricas": {
-    "vistas": 15,
-    "ctr_pct": 0.6,
-    "retencion_pct": 49,
-    "actualizado": "2026-12-26",
-    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
-    "impresiones": 164,
-    "duracion_media": "5:41",
-    "horas_reproduccion": 1.1,
+    "vistas": 16,
+    "ctr_pct": 1.1,
+    "retencion_pct": 53,
+    "actualizado": "2026-12-29",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (lectura del 29 de diciembre, 2:50 p. m.; datos al 28 de diciembre)",
+    "impresiones": 181,
+    "duracion_media": "6:11",
+    "horas_reproduccion": 1.3,
     "suscriptores_ganados": 0,
     "comentarios": 0,
     "prueba_ab": "Finalizada (10 al 24 de diciembre). YouTube Studio no muestra porcentajes ni ganadora: las tres variantes llevan el mismo título.",
-    "restricciones": "Ninguna visible en la lista de contenido.",
+    "restricciones": "Ninguna en la lista de contenido (29 de diciembre).",
     "puntos_de_control": {
       "semana_1": {
         "fecha": "2026-12-23",

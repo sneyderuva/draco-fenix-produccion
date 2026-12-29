@@ -244,18 +244,18 @@
     "short_s04": "https://youtube.com/shorts/iwF3xwPb2T4"
   },
   "metricas": {
-    "vistas": 19,
-    "ctr_pct": 13.8,
-    "retencion_pct": 34,
-    "actualizado": "2026-12-26",
-    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
-    "impresiones": 65,
-    "duracion_media": "4:53",
-    "horas_reproduccion": 1.1,
+    "vistas": 20,
+    "ctr_pct": 13.2,
+    "retencion_pct": 38,
+    "actualizado": "2026-12-29",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (lectura del 29 de diciembre, 2:50 p. m.; datos al 28 de diciembre)",
+    "impresiones": 76,
+    "duracion_media": "5:30",
+    "horas_reproduccion": 1.4,
     "suscriptores_ganados": 0,
     "comentarios": 0,
     "prueba_ab": "En curso, sin ganador todavía.",
-    "restricciones": "Ninguna visible en la lista de contenido.",
+    "restricciones": "Ninguna en la lista de contenido (29 de diciembre).",
     "puntos_de_control": {
       "semana_1": {
         "fecha": "2026-12-23",

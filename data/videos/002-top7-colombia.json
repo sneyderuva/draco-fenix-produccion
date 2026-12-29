@@ -99,15 +99,15 @@
     "short_s03": "https://youtube.com/shorts/Yns0XdkIFo8"
   },
   "metricas": {
-    "vistas": 624,
-    "ctr_pct": 3,
+    "vistas": 626,
+    "ctr_pct": 3.0,
     "retencion_pct": 54,
-    "actualizado": "2026-12-26",
-    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
-    "impresiones": 4323,
+    "actualizado": "2026-12-29",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (lectura del 29 de diciembre, 2:50 p. m.; datos al 28 de diciembre)",
+    "impresiones": 4343,
     "duracion_media": "10:54",
     "duracion_video": "20:13",
-    "horas_reproduccion": 105.1,
+    "horas_reproduccion": 105.4,
     "usuarios_unicos": 501,
     "suscriptores_ganados": 3,
     "me_gusta": 7,
@@ -121,7 +121,7 @@
       "otras_pct": 1.8
     },
     "prueba_ab": "Terminada (29 de noviembre al 13 de diciembre).",
-    "restricciones": "Ninguna visible en la lista de contenido.",
+    "restricciones": "Ninguna en la lista de contenido (29 de diciembre).",
     "shorts": {
       "short_s01": {
         "vistas": 880,
@@ -199,6 +199,19 @@
           "El top de casos colombianos conocidos es el formato largo que más horas ha dado.",
           "El 82 % sigue en el segundo 30: el gancho con el error del asesino funciona."
         ]
+      },
+      "dia_28": {
+        "fecha": "2026-12-29",
+        "lectura": "29 de diciembre de 2026, 2:50 p. m. (Bogotá)",
+        "nota": "Primeros 28 días (29 de noviembre al 26 de diciembre), sumados de la tabla diaria del modo avanzado.",
+        "vistas": 623,
+        "impresiones": 4326,
+        "ctr_pct": 3.0,
+        "duracion_media": "10:54",
+        "visto_pct": 53.9,
+        "horas_reproduccion": 104.8,
+        "suscriptores_ganados": 3,
+        "comparacion": "Es el video con más vistas y horas del canal: aporta el 53 % de las horas de reproducción. El 86 % de las vistas llegó entre el 4 y el 18 de diciembre, cuando YouTube lo sugirió junto a Pozzetto; desde el 19 de diciembre suma una o dos vistas diarias."
       }
     },
     "retencion_nota": "Leída en YouTube Studio: baja suave y sin escalones bruscos hasta los últimos minutos."
@@ -375,6 +388,10 @@
     {
       "fecha": "2026-12-23",
       "texto": "Análisis del canal: semana 1 registrada y paso 13 cerrado. Hoy suma 621 vistas."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "Análisis del canal: punto «dia_28» registrado. En 28 días, 623 vistas, 4.326 impresiones, CTR 3,0 %, duración media 10:54 (53,9 %), 104,8 horas y 3 suscriptores. Sigue siendo el video con más horas del canal (53 %)."
     }
   ],
   "contexto": "Segundo video del canal, una semana después del piloto (caso Pozzetto, 4 de diciembre). El formato de lista busca público amplio y lo lleva al documental largo; cada caso sirve después como Short.",

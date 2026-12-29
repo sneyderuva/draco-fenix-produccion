@@ -84,10 +84,10 @@
       "nota": "Cuatro cortes verticales v1 (rediseño aprobado el 2 de diciembre, 5:44 a. m.), aprobados por el creador el 3 de diciembre con sus fechas y programados a la misma hora en YouTube Shorts, TikTok Studio y reels de Facebook e Instagram (Business Suite): S01 «No era su hija» el lunes 21 y S02 «Su novia era una IA» el martes 22 de diciembre a las 7:00 p. m.; S03 «La Fiscalía investiga a ChatGPT» el miércoles 23 y S04 «La nueva arma de los extorsionistas» el sábado 26 a las 12:00 p. m. Shorts de YouTube: S01 EiHGb_8dws0, S02 GV7be-IgmHM, S03 yJYiLxIQ1HA y S04 Ddj7QURBocA, con el enlace al video completo en la descripción. TikTok: público, con comentarios y etiqueta de contenido generado por IA; nada de este video en vidIQ. Instagram (solo @dracofenix_), domingo 20 de diciembre: historia «hoy» a las 12:00 p. m., carrusel de 7 láminas a las 6:30 p. m. e historia «ya en YouTube» a las 8:00 p. m. Todo verificado el 3 de diciembre en las listas de programados de YouTube Studio, TikTok Studio y Business Suite, con su texto completo. Pendiente el 20 de diciembre, con el video largo ya público: «Video relacionado» en los cuatro Shorts. Prueba de hora aprobada por el creador el 5 de diciembre de 2026: en YouTube, el Short S01 pasó de las 7:00 p. m. a las 7:00 a. m. del lunes 21 de diciembre (verificado en YouTube Studio); el reel de Instagram y Facebook y el TikTok de ese corte siguen a su hora. Publicado el 20 de diciembre a las 6:00 p. m.; prueba A/B en curso. «Video relacionado» puesto en los cuatro Shorts el 23 de diciembre."
     },
     "13": {
-      "estado": "pendiente",
+      "estado": "hecho",
       "plan": "2026-12-27",
-      "real": null,
-      "nota": "Lo hace la tarea única «Draco Fénix · Análisis del canal» (martes y sábados, 2:33 p. m.): registra las primeras 48 horas, cierra este paso en la primera corrida con 7 días cumplidos desde el estreno (cifras de la primera semana, comparación con los dos videos anteriores y tres lecciones) y vuelve al día 28."
+      "real": "2026-12-29",
+      "nota": "Primera semana (20 al 26 de diciembre): 63 vistas, 663 impresiones, CTR 2,1 %, duración media cercana a 4:18 (unos 29 %) y 1,6 horas; 1 suscriptor. 63 vistas y 663 impresiones en la semana, frente a 40 y 149 del video 6 y 12 y 36 del video 5. Tuvo cuatro veces más impresiones que la familia Lora, pero con 2,1 % de CTR (10,7 %) y cerca de la mitad del porcentaje visto (unos 29 % frente a 54,5 %). Lecciones: 1) El formato de tres casos sin un nombre que la gente reconozca no arranca: 42 % a los 27 segundos y 2,1 % de CTR. El caso único y conocido retiene casi el doble (80 % en la familia Lora) y va primero en el calendario. 2) El tema internacional de actualidad (IA) no trae búsqueda ni sugeridos: el 70 % de las vistas llegó por exploración y casi todas en dos días (22 y 23 de diciembre); desde el 24 suma unas tres vistas diarias. Los temas se escogen por el caso que el público colombiano ya busca. 3) Los cortes del video rindieron entre 989 y 1.249 vistas en TikTok y entre 809 y 1.001 en Instagram, y ninguno llevó público al video largo: sin un corte por encima de 5.000 vistas no hay arrastre hacia YouTube. Falta el punto del día 28, que se registra sin reabrir este paso."
     }
   },
   "fuentes": [
@@ -118,18 +118,18 @@
     "short_s04": "https://youtube.com/shorts/Ddj7QURBocA"
   },
   "metricas": {
-    "vistas": 63,
-    "ctr_pct": 2,
+    "vistas": 69,
+    "ctr_pct": 2.3,
     "retencion_pct": 35,
-    "actualizado": "2026-12-26",
-    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (datos al 25 de diciembre)",
-    "impresiones": 653,
-    "duracion_media": "5:12",
-    "horas_reproduccion": 1.8,
+    "actualizado": "2026-12-29",
+    "fuente": "YouTube Studio, modo avanzado, desde que se publicó (lectura del 29 de diciembre, 2:50 p. m.; datos al 28 de diciembre)",
+    "impresiones": 686,
+    "duracion_media": "5:15",
+    "horas_reproduccion": 2.1,
     "suscriptores_ganados": 1,
     "comentarios": 0,
     "prueba_ab": "En ejecución, sin ganadora todavía.",
-    "restricciones": "Ninguna en la lista de contenido.",
+    "restricciones": "Ninguna en la lista de contenido (29 de diciembre).",
     "puntos_de_control": {
       "48h": {
         "fecha": "2026-12-23",
@@ -142,6 +142,24 @@
         "visto_pct": 33,
         "horas_reproduccion": 1.2,
         "suscriptores_ganados": 1
+      },
+      "semana_1": {
+        "fecha": "2026-12-29",
+        "lectura": "29 de diciembre de 2026, 2:50 p. m. (Bogotá)",
+        "nota": "Primeros 7 días (20 al 26 de diciembre), sumados de la tabla diaria del modo avanzado. La duración media es el promedio ponderado de los días con dato (aproximada).",
+        "vistas": 63,
+        "impresiones": 663,
+        "ctr_pct": 2.1,
+        "duracion_media": "4:18",
+        "visto_pct": 28.6,
+        "horas_reproduccion": 1.6,
+        "suscriptores_ganados": 1,
+        "comparacion": "63 vistas y 663 impresiones en la semana, frente a 40 y 149 del video 6 y 12 y 36 del video 5. Tuvo cuatro veces más impresiones que la familia Lora, pero con 2,1 % de CTR (10,7 %) y cerca de la mitad del porcentaje visto (unos 29 % frente a 54,5 %).",
+        "lecciones": [
+          "El formato de tres casos sin un nombre que la gente reconozca no arranca: 42 % a los 27 segundos y 2,1 % de CTR. El caso único y conocido retiene casi el doble (80 % en la familia Lora) y va primero en el calendario.",
+          "El tema internacional de actualidad (IA) no trae búsqueda ni sugeridos: el 70 % de las vistas llegó por exploración y casi todas en dos días (22 y 23 de diciembre); desde el 24 suma unas tres vistas diarias. Los temas se escogen por el caso que el público colombiano ya busca.",
+          "Los cortes del video rindieron entre 989 y 1.249 vistas en TikTok y entre 809 y 1.001 en Instagram, y ninguno llevó público al video largo: sin un corte por encima de 5.000 vistas no hay arrastre hacia YouTube."
+        ]
       }
     },
     "me_gusta": 2,
@@ -302,6 +320,10 @@
     {
       "fecha": "2026-12-26",
       "texto": "Análisis del canal: 63 vistas, 653 impresiones y 2,0 % de CTR. La curva muestra 42 % de retención a los 27 segundos. La semana 1 se registra en la próxima corrida (cumple 7 días el 27 de diciembre, 6:00 p. m.)."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "Análisis del canal: semana 1 registrada y paso 13 cerrado. Primera semana: 63 vistas, 663 impresiones y 2,1 % de CTR; el video suma 69 vistas y 2,1 horas. El formato de tres casos sin nombre conocido retiene la mitad que el caso único."
     }
   ],
   "contexto": "Séptimo video. Idea traída por el creador el 1 de diciembre (reel de @evolving.ai) y escogida para el video 7 el 2 de diciembre de 2026. Cuidados del canal: del tiroteo de FSU (dos muertos y seis heridos) nada del momento del ataque; quien no tiene condena se nombra «acusado» o «presunto responsable»; el suicidio solo se nombra de paso y sin detalle. Sin datos personales de víctimas en este repositorio."
