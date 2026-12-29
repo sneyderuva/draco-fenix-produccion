@@ -36,7 +36,7 @@
       "estado": "en_curso",
       "plan": "2026-12-31",
       "real": null,
-      "nota": "Material real en 05_Evidencias del PC, con 102 renglones de créditos (29 de diciembre de 2026, cuarta ronda): 35 capturas de páginas oficiales con la frase resaltada, 21 videos reales de 13 casos y 46 fotos con licencia libre o en dominio público. La cuarta ronda sumó 10 fotos de los lugares que nombra la voz (Congreso argentino, Universidad de los Andes, Palacio de Justicia de Bogotá, Boquete, La Plata, Córdoba, río Biobío y Quito) y 17 capturas con el párrafo exacto (Corte Suprema, MPF argentino, JEP, Poder Judicial de Chile, Córdoba y Presidencia de México). Sin video todavía: Colosio, Debanhi Escobar, Kremers y Froon y María Cash (enlaces en 00_enlaces_para_descargar.md para que el creador los baje a _por_clasificar). Lo que falta está en 00_huecos_por_buscar_v14.md."
+      "nota": "Material real en 05_Evidencias del PC, con 109 renglones de créditos (29 de diciembre de 2026, cuarta ronda): 42 capturas de páginas oficiales con la frase resaltada, 21 videos reales de 13 casos y 46 fotos con licencia libre o en dominio público. La cuarta ronda sumó 10 fotos de los lugares que nombra la voz (Congreso argentino, Universidad de los Andes, Palacio de Justicia de Bogotá, Boquete, La Plata, Córdoba, río Biobío y Quito) y 24 capturas con el párrafo exacto (Corte Suprema, MPF argentino, JEP, Poder Judicial de Chile, Córdoba, Presidencia de México, CIDH y la ficha oficial de María Cash, que es su primera imagen en el video). Sin video todavía: Colosio, Debanhi Escobar, Kremers y Froon y María Cash (enlaces en 00_enlaces_para_descargar.md para que el creador los baje a _por_clasificar). Lo que falta está en 00_huecos_por_buscar_v14.md."
     },
     "4": {
       "estado": "hecho",
@@ -60,7 +60,7 @@
       "estado": "en_curso",
       "plan": "2027-01-09",
       "real": null,
-      "nota": "Lista de cobertura v2 con el guion aprobado (29 de diciembre de 2026): 223 frases, 864 s. Con material real, el 68 % de los segundos y de las frases: video 194 s, fotos 235 s, páginas 159 s, gráficos 122 s (14 %) y 31 huecos (154 s). La v1 de la tarde tenía 59 % y 50 huecos. Bloques más flojos: Kremers y Froon (27 %), María Cash (36 %), Colosio (42 %), Ayotzinapa (55 %) y Romero (57 %): les faltan los videos de los enlaces pendientes y páginas oficiales de 2024 a 2026. Música por bloques y efectos, listos en 00_Plantilla_canal."
+      "nota": "Lista de cobertura v2 con el guion aprobado (29 de diciembre de 2026): 223 frases, 864 s. Con material real, el 70 % de los segundos y el 71 % de las frases: video 196 s, fotos 235 s, páginas 178 s, gráficos 122 s (14 %) y 25 huecos (134 s). La v1 de la tarde tenía 59 % y 50 huecos. Bloques más flojos: Kremers y Froon (27 %), Colosio (42 %) y Ayotzinapa (55 %): les faltan los videos de los enlaces pendientes y las páginas oficiales de 2024 a 2026. Música por bloques y efectos, listos en 00_Plantilla_canal."
     },
     "8": {
       "estado": "hecho",
@@ -187,6 +187,10 @@
     {
       "fecha": "2026-12-29",
       "texto": "29 de diciembre: cuarta ronda de material real (10 fotos libres y 17 capturas); la cobertura pasó de 59 % a 68 % de los segundos."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "29 de diciembre: la cuarta ronda cerró con 24 capturas y 10 fotos; cobertura en 70 % de los segundos, 25 huecos."
     }
   ]
 }
