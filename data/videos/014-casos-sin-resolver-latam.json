@@ -45,10 +45,10 @@
       "nota": "Tabla de verificación hecha el 28 de diciembre de 2026 en la noche (video14_verificacion_de_hechos.md): los 17 casos, cada dato con su fuente abierta ese día o ya capturada en 05_Evidencias. Correcciones que salieron: la imputación de la JEP en el caso Gómez Hurtado es del 4 de agosto de 2026 (no del 2 de noviembre), Jorge Julio López tenía 76 años, los fiscales del caso Dalmasso fueron destituidos el 6 de mayo de 2026 y Matute Johns tenía 23 años. Quedó por fuera del guion lo que no tuvo fuente abierta. Falta copiar la tabla a 01_Investigacion del PC (esa noche el PC no estaba conectado) y, antes del estreno, revisar la sentencia del caso Neruda y la decisión del Tribunal Superior de Córdoba en el caso Dalmasso."
     },
     "5": {
-      "estado": "espera",
+      "estado": "en_curso",
       "plan": "2027-01-06",
       "real": null,
-      "nota": "Guion v1 enviado al creador el 28 de diciembre de 2026 en la noche, para aprobación: 17 casos en el orden de la lista aprobada, cierra Gaitán; 11.355 caracteres de voz (unas 1.970 palabras, cerca de 14 minutos). Quien no tiene condena va por su papel en el expediente, sin nombre. Tres espacios de audio real por ubicar en videos ya descargados. La voz se graba apenas lo apruebe: los créditos del plan Creator vencen el 30 de diciembre hacia las 7:35 a. m. Falta copiarlo a 02_Guion del PC."
+      "nota": "Guion v1 aprobado por el creador el 29 de diciembre de 2026, 6:13 a. m.: 17 casos en el orden de la lista aprobada, cierra Gaitán; cerca de 14 minutos. Quien no tiene condena va por su papel en el expediente, sin nombre. Tres espacios de audio real por ubicar en videos ya descargados. Falta copiarlo a 02_Guion del PC (no estaba conectado) y correr la revisión de carpetas para cerrarlo."
     },
     "6": {
       "estado": "en_curso",
@@ -63,10 +63,10 @@
       "nota": ""
     },
     "8": {
-      "estado": "pendiente",
+      "estado": "en_curso",
       "plan": "2027-01-10",
       "real": null,
-      "nota": ""
+      "nota": "Voz en grabación el 29 de diciembre de 2026 con los créditos del plan Creator (vence el 30 hacia las 7:35 a. m.): 19 secciones (gancho, 17 casos y cierre), una toma por sección, Eleven v4 y la voz «David», 12.857 caracteres (6.428 créditos). Sigue la revisión palabra por palabra con dos transcriptores."
     },
     "9": {
       "estado": "pendiente",
@@ -163,6 +163,10 @@
     {
       "fecha": "2026-12-28",
       "texto": "Video 14: verificación de los 17 casos y guion v1 enviado al creador para aprobación (pedido del creador: «avanza más rápido para alcanzar a usar los créditos»)."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "Video 14: guion v1 aprobado por el creador (29 de diciembre, 6:13 a. m.) y voz en grabación con los créditos del plan Creator antes de su corte."
     }
   ]
 }
