@@ -1,169 +1,173 @@
 {
- "id": "013-mataviejitas",
- "numero": 13,
- "caso": "Juana Barraza Samperio, «la Mataviejitas» (Ciudad de México)",
- "titulo_trabajo": "La Mataviejitas: la investigación",
- "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
- "angulo": "Expediente de un solo caso, contado desde la investigación: la serie de asesinatos de mujeres mayores en Ciudad de México, las pistas y los perfiles que siguió la policía, la captura y la condena, con lo que se probó en el juicio y lo que sigue en debate. Todos los datos, por verificar en los pasos 2 a 4.",
- "duracion_objetivo_min": 15,
- "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
- "demanda": "vidIQ, 28 de noviembre de 2026: «la mataviejitas», unas 23.100 búsquedas al mes en YouTube (competencia 56 de 100), y «juana barraza samperio», unas 6.800 al mes y en aumento (+45 %, competencia 39).",
- "fecha_publicacion_plan": "2027-01-10",
- "pasos": {
-  "1": {
-   "estado": "hecho",
-   "plan": "2026-12-31",
-   "real": "2026-12-04",
-   "nota": "Tema aprobado por el creador el 4 de diciembre de 2026: la Mataviejitas (Juana Barraza Samperio), Ciudad de México. Propuesto el 28 de noviembre."
+  "id": "013-mataviejitas",
+  "numero": 13,
+  "caso": "Juana Barraza Samperio, «la Mataviejitas» (Ciudad de México)",
+  "titulo_trabajo": "La Mataviejitas: la investigación",
+  "titulo_nota": "Título de trabajo provisional; los títulos se proponen y se califican en el paso 6.",
+  "angulo": "Expediente de un solo caso, contado desde la investigación: la serie de asesinatos de mujeres mayores en Ciudad de México, las pistas y los perfiles que siguió la policía, la captura y la condena, con lo que se probó en el juicio y lo que sigue en debate. Todos los datos, por verificar en los pasos 2 a 4.",
+  "duracion_objetivo_min": 15,
+  "formato": "Expediente de un caso: gancho de 30 segundos con material real, «Abramos el expediente», bloques con su ficha (CONFIRMADO, EN DEBATE o ¿PURA CARRETA?) y cierre. Material real primero; archivo solo donde no exista.",
+  "demanda": "vidIQ, 28 de noviembre de 2026: «la mataviejitas», unas 23.100 búsquedas al mes en YouTube (competencia 56 de 100), y «juana barraza samperio», unas 6.800 al mes y en aumento (+45 %, competencia 39).",
+  "fecha_publicacion_plan": "2027-01-10",
+  "pasos": {
+    "1": {
+      "estado": "hecho",
+      "plan": "2026-12-31",
+      "real": "2026-12-04",
+      "nota": "Tema aprobado por el creador el 4 de diciembre de 2026: la Mataviejitas (Juana Barraza Samperio), Ciudad de México. Propuesto el 28 de noviembre."
+    },
+    "2": {
+      "estado": "en_curso",
+      "plan": "2027-01-01",
+      "real": null,
+      "nota": "Investigación iniciada el 4 de diciembre de 2026, a pedido del creador. Primera pasada lista ese día en el documento del video: ficha, cronología, la investigación (perfil de «hombre vestido de mujer», más de 64 retratos con CaraMex, el busto, las detenciones de mujeres trans y de Araceli Vázquez), la captura del 25 de enero de 2006, la sentencia del 31 de marzo de 2008 (Juzgado 67 Penal, 759 años), cifras en disputa con sus fichas, material real, ángulo y gancho propuestos. Pendiente: abrir tres notas de La Jornada (la lectura pidió una aprobación que no se respondió), el desglose exacto de la sentencia, la huella de julio de 2005, la situación de Araceli Vázquez y el material de 2026 (video de la diputada Rebeca Peralta, SSC)."
+    },
+    "3": {
+      "estado": "pendiente",
+      "plan": "2027-01-02",
+      "real": null,
+      "nota": ""
+    },
+    "4": {
+      "estado": "pendiente",
+      "plan": "2027-01-03",
+      "real": null,
+      "nota": ""
+    },
+    "5": {
+      "estado": "hecho",
+      "plan": "2027-01-04",
+      "real": "2026-12-30",
+      "nota": "Guion aprobado por el creador el 30 de diciembre de 2026, 10:50 a. m. Título: «El caso de la Mataviejitas: la luchadora que engañó a la policía» (88 en vidIQ). Los datos sin confirmar quedaron fuera."
+    },
+    "6": {
+      "estado": "pendiente",
+      "plan": "2027-01-05",
+      "real": null,
+      "nota": ""
+    },
+    "7": {
+      "estado": "pendiente",
+      "plan": "2027-01-06",
+      "real": null,
+      "nota": ""
+    },
+    "8": {
+      "estado": "hecho",
+      "plan": "2027-01-07",
+      "real": "2026-12-30",
+      "nota": "Voz grabada el 30 de diciembre de 2026: 10 secciones, 9:04, 8.170 créditos. Revisada con dos transcriptores, sin palabras cambiadas claras; dos puntos por confirmar de oído. Falta copiarla a 03_Voz del PC."
+    },
+    "9": {
+      "estado": "pendiente",
+      "plan": "2027-01-08",
+      "real": null,
+      "nota": ""
+    },
+    "10": {
+      "estado": "pendiente",
+      "plan": "2027-01-09",
+      "real": null,
+      "nota": ""
+    },
+    "11": {
+      "estado": "pendiente",
+      "plan": "2027-01-09",
+      "real": null,
+      "nota": ""
+    },
+    "12": {
+      "estado": "pendiente",
+      "plan": "2027-01-10",
+      "real": null,
+      "nota": ""
+    },
+    "13": {
+      "estado": "pendiente",
+      "plan": "2027-01-17",
+      "real": null,
+      "nota": ""
+    }
   },
-  "2": {
-   "estado": "en_curso",
-   "plan": "2027-01-01",
-   "real": null,
-   "nota": "Investigación iniciada el 4 de diciembre de 2026, a pedido del creador. Primera pasada lista ese día en el documento del video: ficha, cronología, la investigación (perfil de «hombre vestido de mujer», más de 64 retratos con CaraMex, el busto, las detenciones de mujeres trans y de Araceli Vázquez), la captura del 25 de enero de 2006, la sentencia del 31 de marzo de 2008 (Juzgado 67 Penal, 759 años), cifras en disputa con sus fichas, material real, ángulo y gancho propuestos. Pendiente: abrir tres notas de La Jornada (la lectura pidió una aprobación que no se respondió), el desglose exacto de la sentencia, la huella de julio de 2005, la situación de Araceli Vázquez y el material de 2026 (video de la diputada Rebeca Peralta, SSC)."
+  "fuentes": [
+    {
+      "titulo": "AP: captura y presentación de Juana Barraza (enero de 2006)",
+      "url": "https://banderasnews.com/0601/nr-serialkiller.htm",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "AP, Julie Watson: Mexico City Detains Two Serial Killers (26 de enero de 2006)",
+      "url": "https://banderasnews.com/0601/nr-mexcitykillers.htm",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "Reuters en NZ Herald: Woman wrestler 'Old Lady Killer' (enero de 2006)",
+      "url": "https://nzherald.co.nz/world/woman-wrestler-old-lady-killer/NXQACX42XAJINP44LNXMGDC4LE",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "Taipei Times: la investigación a finales de 2005",
+      "url": "https://www.taipeitimes.com/News/world/archives/2005/12/13/2003284240",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "Reforma, Arturo Sierra: Esperan 300 años para 'mataviejitas' (31 de marzo de 2008)",
+      "url": "https://vlex.com.mx/vid/esperan-300-x00b1-mataviejitas-202198651",
+      "nota": "Leída (parcial, muro de pago)"
+    },
+    {
+      "titulo": "AP: Mexican Serial Killer Sentenced (31 de marzo de 2008)",
+      "url": "https://banderasnews.com/0804/nr-mexkiller.htm",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "La Razón, Laura Almaraz: Araceli Vázquez (29 de julio de 2023)",
+      "url": "https://www.razon.com.mx/mexico/araceli-vazquez-historia-mataviejitas-falsa-espera-justicia-en-la-carcel-538125/",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "La Crónica, Bertha Hernández: Crímenes del nuevo siglo (21 de enero de 2023)",
+      "url": "https://www.cronica.com.mx/nacional/crimenes-nuevo-siglo-juana-barraza-mataviejitas.html",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "BBC News Mundo: Susana Vargas y Feggy Ostrosky (2021), en Prensa Libre",
+      "url": "https://www.prensalibre.com/?p=8752254",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "Vargas Cervantes (2024): La mirada de un/a asesino/a serial, Cuicuilco 31(90)",
+      "url": "https://www.redalyc.org/articulo.oa?id=529582154010",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "RÉCORD: hospitalización de Juana Barraza (25 de mayo de 2026)",
+      "url": "https://www.record.com.mx/historia/que-le-paso-a-la-mataviejitas-y-por-que-salio-de-prision-2026052600555490139",
+      "nota": "Leída"
+    },
+    {
+      "titulo": "Expansión, Carlos Vargas: ¿Qué fue de 'La Mataviejitas'? (14 de septiembre de 2026)",
+      "url": "https://politica.expansion.mx/mexico/2026/09/14/que-fue-de-la-mataviejitas",
+      "nota": "Leída"
+    }
+  ],
+  "enlaces": {
+    "documento": "https://claude.ai/artifact/7jP2j62ZLRjbaWTjuqdR5p"
   },
-  "3": {
-   "estado": "pendiente",
-   "plan": "2027-01-02",
-   "real": null,
-   "nota": ""
-  },
-  "4": {
-   "estado": "pendiente",
-   "plan": "2027-01-03",
-   "real": null,
-   "nota": ""
-  },
-  "5": {
-   "estado": "pendiente",
-   "plan": "2027-01-04",
-   "real": null,
-   "nota": ""
-  },
-  "6": {
-   "estado": "pendiente",
-   "plan": "2027-01-05",
-   "real": null,
-   "nota": ""
-  },
-  "7": {
-   "estado": "pendiente",
-   "plan": "2027-01-06",
-   "real": null,
-   "nota": ""
-  },
-  "8": {
-   "estado": "pendiente",
-   "plan": "2027-01-07",
-   "real": null,
-   "nota": ""
-  },
-  "9": {
-   "estado": "pendiente",
-   "plan": "2027-01-08",
-   "real": null,
-   "nota": ""
-  },
-  "10": {
-   "estado": "pendiente",
-   "plan": "2027-01-09",
-   "real": null,
-   "nota": ""
-  },
-  "11": {
-   "estado": "pendiente",
-   "plan": "2027-01-09",
-   "real": null,
-   "nota": ""
-  },
-  "12": {
-   "estado": "pendiente",
-   "plan": "2027-01-10",
-   "real": null,
-   "nota": ""
-  },
-  "13": {
-   "estado": "pendiente",
-   "plan": "2027-01-17",
-   "real": null,
-   "nota": ""
-  }
- },
- "fuentes": [
-  {
-   "titulo": "AP: captura y presentación de Juana Barraza (enero de 2006)",
-   "url": "https://banderasnews.com/0601/nr-serialkiller.htm",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "AP, Julie Watson: Mexico City Detains Two Serial Killers (26 de enero de 2006)",
-   "url": "https://banderasnews.com/0601/nr-mexcitykillers.htm",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "Reuters en NZ Herald: Woman wrestler 'Old Lady Killer' (enero de 2006)",
-   "url": "https://nzherald.co.nz/world/woman-wrestler-old-lady-killer/NXQACX42XAJINP44LNXMGDC4LE",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "Taipei Times: la investigación a finales de 2005",
-   "url": "https://www.taipeitimes.com/News/world/archives/2005/12/13/2003284240",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "Reforma, Arturo Sierra: Esperan 300 años para 'mataviejitas' (31 de marzo de 2008)",
-   "url": "https://vlex.com.mx/vid/esperan-300-x00b1-mataviejitas-202198651",
-   "nota": "Leída (parcial, muro de pago)"
-  },
-  {
-   "titulo": "AP: Mexican Serial Killer Sentenced (31 de marzo de 2008)",
-   "url": "https://banderasnews.com/0804/nr-mexkiller.htm",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "La Razón, Laura Almaraz: Araceli Vázquez (29 de julio de 2023)",
-   "url": "https://www.razon.com.mx/mexico/araceli-vazquez-historia-mataviejitas-falsa-espera-justicia-en-la-carcel-538125/",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "La Crónica, Bertha Hernández: Crímenes del nuevo siglo (21 de enero de 2023)",
-   "url": "https://www.cronica.com.mx/nacional/crimenes-nuevo-siglo-juana-barraza-mataviejitas.html",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "BBC News Mundo: Susana Vargas y Feggy Ostrosky (2021), en Prensa Libre",
-   "url": "https://www.prensalibre.com/?p=8752254",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "Vargas Cervantes (2024): La mirada de un/a asesino/a serial, Cuicuilco 31(90)",
-   "url": "https://www.redalyc.org/articulo.oa?id=529582154010",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "RÉCORD: hospitalización de Juana Barraza (25 de mayo de 2026)",
-   "url": "https://www.record.com.mx/historia/que-le-paso-a-la-mataviejitas-y-por-que-salio-de-prision-2026052600555490139",
-   "nota": "Leída"
-  },
-  {
-   "titulo": "Expansión, Carlos Vargas: ¿Qué fue de 'La Mataviejitas'? (14 de septiembre de 2026)",
-   "url": "https://politica.expansion.mx/mexico/2026/09/14/que-fue-de-la-mataviejitas",
-   "nota": "Leída"
-  }
- ],
- "enlaces": {
-  "documento": "https://claude.ai/artifact/7jP2j62ZLRjbaWTjuqdR5p"
- },
- "metricas": null,
- "bitacora": [
-  {
-   "fecha": "2026-12-04",
-   "texto": "El creador aprueba para el video 13 el caso de la Mataviejitas y pide empezar la investigación."
-  },
-  {
-   "fecha": "2026-12-04",
-   "texto": "Video 13: primera pasada de la investigación en su documento (ficha, cronología, investigación, sentencia, puntos en disputa, material real, ángulo y gancho propuestos)."
-  }
- ],
- "contexto": "Decimotercer video, domingo 10 de enero de 2027. La investigación empezó el 4 de diciembre de 2026, a pedido del creador. Víctimas adultas mayores: las muertes se cuentan sin detalle gráfico (regla de anuncios). Condena y número de casos, por verificar con fuentes judiciales y oficiales. Sin datos personales de las víctimas en este repositorio."
+  "metricas": null,
+  "bitacora": [
+    {
+      "fecha": "2026-12-04",
+      "texto": "El creador aprueba para el video 13 el caso de la Mataviejitas y pide empezar la investigación."
+    },
+    {
+      "fecha": "2026-12-04",
+      "texto": "Video 13: primera pasada de la investigación en su documento (ficha, cronología, investigación, sentencia, puntos en disputa, material real, ángulo y gancho propuestos)."
+    },
+    {
+      "fecha": "2026-12-30",
+      "texto": "30 de diciembre: guion aprobado y voz grabada (9:04)."
+    }
+  ],
+  "contexto": "Decimotercer video, domingo 10 de enero de 2027. La investigación empezó el 4 de diciembre de 2026, a pedido del creador. Víctimas adultas mayores: las muertes se cuentan sin detalle gráfico (regla de anuncios). Condena y número de casos, por verificar con fuentes judiciales y oficiales. Sin datos personales de las víctimas en este repositorio."
 }
