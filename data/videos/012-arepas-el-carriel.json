@@ -215,6 +215,10 @@
     {
       "fecha": "2026-12-28",
       "texto": "Corrección del proyecto de Filmora (pedido del creador: «maneja el computador y abre Filmora»): la primera versión respondía «Unable to open project». La causa: las fechas del proyecto no se pueden cambiar respecto a la base (y la biblioteca de medios iba incompleta). El generador se corrigió y arepas_el_carriel_v1.wfp ya abre en Filmora 16.2: 3840 × 2160, 30 fps, 11:04, los 152 planos en Video 1 y voz, música y efectos en Audio 1 a 3. Comprobado abriéndolo en el PC, sin guardar nada; la versión que no abría quedó en 99_Archivo_de_trabajo/filmora_pruebas."
+    },
+    {
+      "fecha": "2027-01-02",
+      "texto": "Los tres reels de TikTok se reprogramaron en vidIQ con los ajustes de publicación directa, en la misma fecha y hora (7, 8 y 9 de enero, 7:00 p. m.). Van públicos, con comentarios, etiqueta de IA y confirmación de música (aprobado por el creador)."
     }
   ]
 }
